@@ -1,6 +1,6 @@
 ---
 slug: lesson-5
-title: Lekce 5 – Závěr a teorie
+title: "Lekce 5: Závěr a teorie"
 description: "Lekce 5 minikurzu (45 min): teorie Node-RED a MQTT, cesta zprávy od senzoru k výstupu a závěrečný projekt, v němž LED pásek reaguje na teplotu a pohyb."
 ---
 
@@ -46,7 +46,7 @@ Node-RED je vizuální prostředí pro „tokové“ programování, které se �
   - retenční zprávy (retained messages): poslední zpráva může být uložena a noví odběratelé ji dostanou hned při přihlášení
 - Bezpečnost: ověřování, šifrování komunikace, pečlivá správa klíčů a tokenů.
 
-## 4. Jak vše do sebe zapadá – architektura
+## 4. Jak vše do sebe zapadá: architektura {#4-jak-vše-do-sebe-zapadá--architektura}
 
 Zjednodušeně putuje zpráva ve vašich projektech takto:
 
