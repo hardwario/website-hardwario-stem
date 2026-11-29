@@ -8,6 +8,15 @@ const darkCodeTheme = themes.dracula;
 // the click); see the file.
 const youtubeFacade = require('./src/remark/youtube-facade');
 
+// The footer's copyright line per locale, with the year of the build. The Czech one lives here, not in
+// i18n/cs/docusaurus-theme-classic/footer.json: a translation file cannot compute the year, and its 2026
+// would have stayed in the Czech footer after New Year.
+const COPYRIGHT_YEAR = new Date().getFullYear();
+const COPYRIGHT = {
+  en: `<nav aria-label="Other HARDWARIO websites" style="margin-bottom:8px"><span class="footer-sites-label">Other HARDWARIO websites:</span> <a href="https://www.hardwario.com/" target="_blank" rel="noopener noreferrer">Homepage</a> · <a href="https://hardwario.engineering/" target="_blank" rel="noopener noreferrer">Engineering</a> · <a href="https://hardwario.studio/" target="_blank" rel="noopener noreferrer">Studio</a> · <a href="https://hardwario.academy/" target="_blank" rel="noopener noreferrer">Academy</a> · <a href="https://docs.hardwario.com/" target="_blank" rel="noopener noreferrer">Docs</a></nav>Copyright © ${COPYRIGHT_YEAR} HARDWARIO a.s.`,
+  cs: `<nav aria-label="Další weby HARDWARIO" style="margin-bottom:8px"><span class="footer-sites-label">Další weby HARDWARIO:</span> <a href="https://www.hardwario.com/cs/" target="_blank" rel="noopener noreferrer">Hlavní stránka</a> · <a href="https://hardwario.engineering/cs/" target="_blank" rel="noopener noreferrer">Engineering</a> · <a href="https://hardwario.studio/cs/" target="_blank" rel="noopener noreferrer">Studio</a> · <a href="https://hardwario.academy/cs/" target="_blank" rel="noopener noreferrer">Academy</a> · <a href="https://docs.hardwario.com/cs/" target="_blank" rel="noopener noreferrer">Docs</a></nav>Copyright © ${COPYRIGHT_YEAR} HARDWARIO a.s.`,
+};
+
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'HARDWARIO STEM',
@@ -265,7 +274,7 @@ const config = {
             ],
           },
         ],
-        copyright: `<nav aria-label="Other HARDWARIO websites" style="margin-bottom:8px"><span class="footer-sites-label">Other HARDWARIO websites:</span> <a href="https://www.hardwario.com/" target="_blank" rel="noopener noreferrer">Homepage</a> · <a href="https://hardwario.engineering/" target="_blank" rel="noopener noreferrer">Engineering</a> · <a href="https://hardwario.studio/" target="_blank" rel="noopener noreferrer">Studio</a> · <a href="https://hardwario.academy/" target="_blank" rel="noopener noreferrer">Academy</a> · <a href="https://docs.hardwario.com/" target="_blank" rel="noopener noreferrer">Docs</a></nav>Copyright © ${new Date().getFullYear()} HARDWARIO a.s.`,
+        copyright: COPYRIGHT.en,
       },
       prism: {
         theme: lightCodeTheme,
@@ -306,7 +315,7 @@ module.exports = () => {
     ...config,
     themeConfig: {
       ...config.themeConfig,
-      footer: { ...footer, links: [...footer.links, legalColumn(locale)] },
+      footer: { ...footer, copyright: COPYRIGHT[locale], links: [...footer.links, legalColumn(locale)] },
     },
   };
 };
