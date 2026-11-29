@@ -308,6 +308,14 @@ function legalColumn(locale) {
   };
 }
 
+// The Sites column in the visitor's language: www serves Czech under /cs/, the store under /cz/.
+function localColumn(column, locale) {
+  if (locale !== 'cs' || column.title !== 'Sites') return column;
+  const czech = (href) =>
+    href.replace(/^https:\/\/www\.hardwario\.com\/?$/, 'https://www.hardwario.com/cs/').replace(/^https:\/\/www\.hardwario\.store\/?$/, 'https://www.hardwario.store/cz/');
+  return { ...column, items: column.items.map((item) => (item.href ? { ...item, href: czech(item.href) } : item)) };
+}
+
 module.exports = () => {
   const locale = process.env.DOCUSAURUS_CURRENT_LOCALE === 'cs' ? 'cs' : 'en';
   const footer = config.themeConfig.footer;
@@ -315,7 +323,7 @@ module.exports = () => {
     ...config,
     themeConfig: {
       ...config.themeConfig,
-      footer: { ...footer, copyright: COPYRIGHT[locale], links: [...footer.links, legalColumn(locale)] },
+      footer: { ...footer, copyright: COPYRIGHT[locale], links: [...footer.links.map((column) => localColumn(column, locale)), legalColumn(locale)] },
     },
   };
 };
