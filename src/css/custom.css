@@ -6,14 +6,38 @@
 
 /* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: rgba(227, 4, 39, 1);
-  --ifm-color-primary-dark: rgb(33, 175, 144);
-  --ifm-color-primary-darker: rgb(31, 165, 136);
-  --ifm-color-primary-darkest: rgb(26, 136, 112);
-  --ifm-color-primary-light: rgb(70, 203, 174);
-  --ifm-color-primary-lighter: rgb(102, 212, 189);
-  --ifm-color-primary-lightest: rgb(146, 224, 208);
+  /* Red and its shades as on docs (the shades were the template's teal, so hovered buttons
+     turned green). */
+  --ifm-color-primary: #e30427; /* Red */
+  --ifm-color-primary-dark: #cc0423;
+  --ifm-color-primary-darker: #c10321;
+  --ifm-color-primary-darkest: #9e0219;
+  --ifm-color-primary-light: #f50a30;
+  --ifm-color-primary-lighter: #ff3a55;
+  --ifm-color-primary-lightest: #ff5c70;
   --ifm-code-font-size: 95%;
+  /* Sidebar: the current page in Red with a Red marker on White (4.9:1), as on docs, instead
+     of Red on a grey chip (4.3:1). */
+  --ifm-menu-color-background-active: transparent;
+}
+
+/* Dark mode as on docs: the light Red on the dark ground #16161d (4.9:1; brand Red on the
+   default grey ground was 3.5:1 for links, the navbar and the sidebar). */
+[data-theme='dark'] {
+  --ifm-background-color: #16161d;
+  --ifm-navbar-background-color: #16161d;
+  --ifm-color-primary: #f43f5e; /* light red */
+  --ifm-color-primary-dark: #f22a4c;
+  --ifm-color-primary-darker: #f11f43;
+  --ifm-color-primary-darkest: #d60d30;
+  --ifm-color-primary-light: #f65470;
+  --ifm-color-primary-lighter: #f75f79;
+  --ifm-color-primary-lightest: #f98094;
+}
+
+.theme-doc-sidebar-menu .menu__link--active:not(.menu__link--sublist) {
+  box-shadow: inset 2px 0 0 var(--ifm-menu-color-active);
+  border-radius: 0 var(--ifm-menu-link-border-radius, 0.25rem) var(--ifm-menu-link-border-radius, 0.25rem) 0;
 }
 
 .docusaurus-highlight-code-line {
@@ -45,8 +69,14 @@ html[data-theme='dark'] .docusaurus-highlight-code-line {
   color: white; /* Changes color of text */
 }
 
+/* The hero stays brand Red in dark mode too: White on Red is 4.9:1 (a light grey subtitle
+   gave 3.6:1). */
+[data-theme='dark'] .hero--primary {
+  --ifm-hero-background-color: #e30427;
+}
+
 [data-theme='dark'] .hero__subtitle {
-  color: rgb(221, 221, 221); /* Slightly different shade for subtitle */
+  color: #ffffff;
 }
 
 .row {
