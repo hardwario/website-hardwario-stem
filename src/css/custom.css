@@ -40,6 +40,11 @@
   border-radius: 0 var(--ifm-menu-link-border-radius, 0.25rem) var(--ifm-menu-link-border-radius, 0.25rem) 0;
 }
 
+/* A category whose own page is open: no grey chip either (Red on it was 4.3:1, light Red 4.1:1). */
+.theme-doc-sidebar-menu .menu__list-item-collapsible--active {
+  background: transparent;
+}
+
 .docusaurus-highlight-code-line {
   background-color: rgb(37, 37, 50);
   display: block;
