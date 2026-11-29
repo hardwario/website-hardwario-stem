@@ -27,7 +27,7 @@ V experimentu budeme přenášet počet impulzů, které snímá **LED** nebo **
 
 <div class="container">
   <div class="row">
-    <Image img={require('./modules-canvas.webp')} alt="Díly senzorové sestavy: Core Module, Mini Battery Module, Sensor Module se svorkovnicí, kryt, baterie, O-kroužky, krabička"/>
+    <Image img={require('./modules-canvas.webp')} loading="eager" alt="Díly senzorové sestavy: Core Module, Mini Battery Module, Sensor Module se svorkovnicí, kryt, baterie, O-kroužky, krabička"/>
   </div>
 </div>
 

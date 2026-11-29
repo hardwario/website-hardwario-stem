@@ -20,7 +20,7 @@ Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte
 2. Do modulu Core Module nahrajte speciální firmware **twr-radio-move-detector-x-axis** (najdete ho v Playgroundu mezi ostatními firmwary). Díky němu bude krabička reagovat na pohyb. 👌
 3. Modul Core Module spárujte s USB donglem. Hned po spárování uvidíte, že se jeho Alias změnil na **x-axis-detector**.
 
-<div class="container"> <div class="row"> <Image img={require('./img/catch-the-mist/catch-the-mist-1.webp')} alt="Záložka Devices v Playgroundu se spárovaným Core Module pod aliasem x-axis-detector:0"/> </div> </div>
+<div class="container"> <div class="row"> <Image img={require('./img/catch-the-mist/catch-the-mist-1.webp')} loading="eager" alt="Záložka Devices v Playgroundu se spárovaným Core Module pod aliasem x-axis-detector:0"/> </div> </div>
 
 ## Rozjeďte to v Node-RED
 

@@ -24,7 +24,7 @@ You only need a **box with a button** and a **Radio Dongle**, so the basic HARDW
 
 <div class="container">
   <div class="row">
-    <Image img={require('./img/safe-drawer/safe-drawer-1.webp')} alt="Playground Devices tab: the paired device row with alias x-axis-detector:0 highlighted"/>
+    <Image img={require('./img/safe-drawer/safe-drawer-1.webp')} loading="eager" alt="Playground Devices tab: the paired device row with alias x-axis-detector:0 highlighted"/>
   </div>
 </div>
 

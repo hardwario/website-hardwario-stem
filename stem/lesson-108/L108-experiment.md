@@ -26,7 +26,7 @@ In this experiment, we will transmit the number of pulses picked up by an **LED*
 
 <div class="container">
   <div class="row">
-    <Image img={require('./modules-canvas.webp')} alt="Sensor Set parts: Core Module, Mini Battery Module, Sensor Module with terminal block, cover, batteries, O-rings, enclosure"/>
+    <Image img={require('./modules-canvas.webp')} loading="eager" alt="Sensor Set parts: Core Module, Mini Battery Module, Sensor Module with terminal block, cover, batteries, O-rings, enclosure"/>
   </div>
 </div>
 

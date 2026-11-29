@@ -24,7 +24,7 @@ In this experiment, we will learn:
 
 <div class="container">
   <div class="row">
-    <Image img={require('./push-button-canvas.webp')} alt="Parts of the wireless button: Core Module, Mini Battery Module with batteries, Push Button Module, and 3D-printed case"/>
+    <Image img={require('./push-button-canvas.webp')} loading="eager" alt="Parts of the wireless button: Core Module, Mini Battery Module with batteries, Push Button Module, and 3D-printed case"/>
   </div>
 </div>
 

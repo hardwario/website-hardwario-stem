@@ -22,7 +22,7 @@ Stačí vám k tomu základní [**Sada Start**](https://www.hardwario.store/cz/p
 
 <div class="container">
   <div class="row">
-    <Image img={require('./img/apology-to-teachers/apology-to-teachers-1.webp')} alt="Paleta Node-RED se zvýrazněným uzlem mqtt in a uzlem mqtt umístěným na ploše"/>
+    <Image img={require('./img/apology-to-teachers/apology-to-teachers-1.webp')} loading="eager" alt="Paleta Node-RED se zvýrazněným uzlem mqtt in a uzlem mqtt umístěným na ploše"/>
   </div>
 </div>
 

@@ -23,7 +23,7 @@ You only need a **box with a button** and a **Radio Dongle**, so the basic HARDW
 
 <div class="container">
   <div class="row">
-    <Image img={require('./img/kung-fu-master/kung-fu-master-1.webp')} alt="Playground Devices tab with the paired Core Module renamed to still-position-detector:0"/>
+    <Image img={require('./img/kung-fu-master/kung-fu-master-1.webp')} loading="eager" alt="Playground Devices tab with the paired Core Module renamed to still-position-detector:0"/>
   </div>
 </div>
 

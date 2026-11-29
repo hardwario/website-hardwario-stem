@@ -22,7 +22,7 @@ All you need is the basic HARDWARIO [**Start Set**](https://www.hardwario.store/
 
 <div class="container">
   <div class="row">
-    <Image img={require('./img/apology-to-teachers/apology-to-teachers-1.webp')} alt="Node-RED palette with the mqtt in node highlighted and an mqtt node placed on the flow canvas"/>
+    <Image img={require('./img/apology-to-teachers/apology-to-teachers-1.webp')} loading="eager" alt="Node-RED palette with the mqtt in node highlighted and an mqtt node placed on the flow canvas"/>
   </div>
 </div>
 
