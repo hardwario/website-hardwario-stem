@@ -8,7 +8,7 @@ import Image from '@theme/IdealImage';
 
 **Časová dotace**: 10 min. 
 
-## Experiment 1 - Stavíme si sestavy TOWER
+## Experiment 1: Stavíme si sestavy TOWER {#experiment-1---stavíme-si-sestavy-tower}
 
 **Časová dotace**: 5 min. 
 
@@ -16,7 +16,7 @@ import Image from '@theme/IdealImage';
 
 Několik týmů studentů postaví ze stavebnice HARDWARIO vzorové sestavy. Jejich přehled najdete v [e-shopu](https://www.hardwario.store/cz/tower).
 
-## Experiment 2 - Tvoříme flow v aplikaci Playground
+## Experiment 2: Tvoříme flow v aplikaci Playground {#experiment-2---tvoříme-flow-v-aplikaci-playground}
 
 **Časová dotace**: 5 min. 
 

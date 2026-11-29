@@ -6,7 +6,7 @@ title_meta: "Experiment (L105: monitor vnitřního klimatu)"
 ---
 import Image from '@theme/IdealImage';
 
-## Experiment 1 - Monitor kvality vnitřního klimatu
+## Experiment 1: Monitor kvality vnitřního klimatu {#experiment-1---monitor-kvality-vnitřního-klimatu}
 
 **Časová dotace**: 15 min.
 
@@ -99,7 +99,7 @@ Postavte si jednotku podle [videonávodu](https://www.youtube.com/watch?v=jGxjl5
 **Čím vysvětlíte rozdíly v naměřených hodnotách?**
 
 
-## Experiment 2 - Integrace monitoru kvality ovzduší s Tabulkami Google
+## Experiment 2: Integrace monitoru kvality ovzduší s Tabulkami Google {#experiment-2---integrace-monitoru-kvality-ovzduší-s-tabulkami-google}
 
 **Časová dotace**: 15 min.
 

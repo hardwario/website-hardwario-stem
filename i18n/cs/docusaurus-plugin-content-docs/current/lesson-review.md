@@ -24,7 +24,7 @@ Teoretická příprava pro experimenty a samostatnou práci studentů. Hlavní s
 
 **Časová dotace**: 10 min.
 
-## Experiment – praktická příprava
+## Experiment: praktická příprava {#experiment--praktická-příprava}
 
 ### Anotace
 
@@ -32,7 +32,7 @@ Praktická příprava pro samostatnou práci studentů. Lektor vede experimenty 
 
 **Časová dotace**: 10 min. 
 
-## Apply – projekty studentů
+## Apply: projekty studentů {#apply--projekty-studentů}
 
 ### Anotace
 
@@ -40,7 +40,7 @@ Týmová práce studentů na zvolených IoT projektech. Lektor působí jako men
 
 **Časová dotace**: 10 min.
 
-## Reflect – prezentace projektů
+## Reflect: prezentace projektů {#reflect--prezentace-projektů}
 
 ### Anotace
 
