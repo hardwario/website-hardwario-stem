@@ -22,8 +22,9 @@
 }
 
 /* Dark mode as on docs: the light Red on the dark ground #16161d (4.9:1; brand Red on the
-   default grey ground was 3.5:1 for links, the navbar and the sidebar). */
-[data-theme='dark'] {
+   default grey ground was 3.5:1 for links, the navbar and the sidebar). `html[...]`, as Infima writes its own
+   dark values: with the bare attribute selector Infima won and the page stayed on #1b1b1d. */
+html[data-theme='dark'] {
   --ifm-background-color: #16161d;
   --ifm-navbar-background-color: #16161d;
   --ifm-color-primary: #f43f5e; /* light red */
