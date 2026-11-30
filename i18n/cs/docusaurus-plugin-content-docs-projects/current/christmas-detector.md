@@ -18,7 +18,7 @@ Pokud máte Sadu Start, budete k ní potřebovat ještě [PIR Module](https://ww
 
 1. Sestavte sadu. Do modulu Core Module potřebujete firmware **twr-radio-motion-detector**.
 
-   <div class="container"> <div class="row"> <Image img={require('./img/christmas-detector/christmas-detector-1.webp')} alt="Záložka Firmware v Playgroundu s vybraným firmwarem twr-radio-motion-detector k nahrání"/> </div> </div>
+   <div class="container"> <div class="row"> <Image img={require('./img/christmas-detector/christmas-detector-1.webp')} loading="eager" alt="Záložka Firmware v Playgroundu s vybraným firmwarem twr-radio-motion-detector k nahrání"/> </div> </div>
 
 2. Pokud se firmware nahrál správně, uvidíte v Playgroundu na záložce Devices alias **motion-detector**.
 <div class="container"> <div class="row"> <Image img={require('./img/christmas-detector/christmas-detector-2.webp')} alt="Záložka Devices v Playgroundu se spárovaným zařízením pod aliasem motion-detector:0"/> </div> </div>

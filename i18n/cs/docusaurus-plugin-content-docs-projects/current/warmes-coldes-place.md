@@ -82,7 +82,7 @@ Klepněte na něj. Teď nastavíme dashboard, na kterém se bude zobrazovat nam�
 
 2. Tlačítkem **+** nebo klepnutím kamkoli na plochu přidáte nový graf nebo jiný prvek dashboardu. Teď použijeme **Gauge**.
 
-![Widget Box v aplikaci Blynk IoT se zvýrazněným widgetem Gauge](./img/warmes-coldes-place/blynk-gauge.png)
+![Widget Box v aplikaci Blynk IoT se zvýrazněným widgetem Gauge](./img/warmes-coldes-place/blynk-gauge.webp)
 
 3. Klepnutím na přidaný widget otevřete jeho nastavení. Nejdůležitější je vybrat ***Datastream*** ze své šablony pro zvolený virtuální pin. Můžete také doplnit název a změnit barvu.
 

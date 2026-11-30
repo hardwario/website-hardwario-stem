@@ -24,7 +24,7 @@ Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte
 
 <div class="container">
   <div class="row">
-    <Image img={require('./img/safe-drawer/safe-drawer-1.webp')} alt="Záložka Devices v Playgroundu: řádek spárovaného zařízení se zvýrazněným aliasem x-axis-detector:0"/>
+    <Image img={require('./img/safe-drawer/safe-drawer-1.webp')} loading="eager" alt="Záložka Devices v Playgroundu: řádek spárovaného zařízení se zvýrazněným aliasem x-axis-detector:0"/>
   </div>
 </div>
 

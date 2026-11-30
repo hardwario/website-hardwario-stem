@@ -20,7 +20,7 @@ All you need is the **box with a button** and the **USB dongle**, so the basic H
 2. Upload the special **twr-radio-move-detector-x-axis** firmware to the Core Module (you'll find it in Playground among the other firmware). It makes the box react to movement. 👌
 3. Pair the Core Module with the USB dongle. Right after pairing, you'll see that its Alias has changed to **x-axis-detector**.
 
-<div class="container"> <div class="row"> <Image img={require('./img/catch-the-mist/catch-the-mist-1.webp')} alt="Playground Devices tab with the paired Core Module listed under the alias x-axis-detector:0"/> </div> </div>
+<div class="container"> <div class="row"> <Image img={require('./img/catch-the-mist/catch-the-mist-1.webp')} loading="eager" alt="Playground Devices tab with the paired Core Module listed under the alias x-axis-detector:0"/> </div> </div>
 
 ## Get it started in Node-RED
 

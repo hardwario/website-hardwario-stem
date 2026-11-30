@@ -25,7 +25,7 @@ Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte
 
 <div class="container">
   <div class="row">
-    <Image img={require('./img/kung-fu-master/kung-fu-master-1.webp')} alt="Záložka Devices v Playgroundu se spárovaným modulem Core Module, který má nově alias still-position-detector:0"/>
+    <Image img={require('./img/kung-fu-master/kung-fu-master-1.webp')} loading="eager" alt="Záložka Devices v Playgroundu se spárovaným modulem Core Module, který má nově alias still-position-detector:0"/>
   </div>
 </div>
 

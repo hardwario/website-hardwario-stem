@@ -19,7 +19,7 @@ V rámci experimentu pochopíme:
 
 <div class="container">
   <div class="row">
-    <Image img={require('./stem-soil-sensor.avif')} alt="Senzor půdní vlhkosti se stupnicí hloubky zapíchnutý v květináči s kvetoucí rostlinou"/>
+    <Image img={require('./stem-soil-sensor.avif')} loading="eager" alt="Senzor půdní vlhkosti se stupnicí hloubky zapíchnutý v květináči s kvetoucí rostlinou"/>
   </div>
 </div>
 

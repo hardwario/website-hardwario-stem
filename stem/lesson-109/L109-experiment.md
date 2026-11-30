@@ -19,7 +19,7 @@ In this experiment, we will learn:
 
 <div class="container">
   <div class="row">
-    <Image img={require('./stem-soil-sensor.avif')} alt="Soil moisture sensor with a depth scale inserted in a potted flowering plant"/>
+    <Image img={require('./stem-soil-sensor.avif')} loading="eager" alt="Soil moisture sensor with a depth scale inserted in a potted flowering plant"/>
   </div>
 </div>
 

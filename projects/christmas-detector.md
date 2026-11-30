@@ -19,7 +19,7 @@ If you have the Start Set, you'll also need the [PIR Module](https://www.hardwar
 
 1. Assemble the set. The Core Module needs the **twr-radio-motion-detector** firmware.
 
-   <div class="container"> <div class="row"> <Image img={require('./img/christmas-detector/christmas-detector-1.webp')} alt="Playground Firmware tab with the twr-radio-motion-detector firmware selected for flashing"/> </div> </div>
+   <div class="container"> <div class="row"> <Image img={require('./img/christmas-detector/christmas-detector-1.webp')} loading="eager" alt="Playground Firmware tab with the twr-radio-motion-detector firmware selected for flashing"/> </div> </div>
 
 2. If the firmware uploaded correctly, you'll see the alias **motion-detector** on the Devices tab in Playground.
 

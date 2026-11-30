@@ -180,6 +180,9 @@ const config = {
         disableInDev: false,
       },
     ],
+    // WebP and AVIF sources for <Image img={require('x.webp')} />: the plugin above resizes PNG and JPEG
+    // only; this adds their pixel size so src/theme/IdealImage reserves their space.
+    require.resolve('./src/plugins/webp-image-size'),
     require.resolve("docusaurus-plugin-image-zoom"),
   ],
 

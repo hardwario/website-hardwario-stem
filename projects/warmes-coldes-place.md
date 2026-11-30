@@ -82,7 +82,7 @@ Tap it. Now let's set up the dashboard that will show the measured value:
 
 2. Use the **+** button, or tap anywhere on the canvas, to add a new chart or another dashboard element. We'll use a **Gauge** now.
 
-![Widget Box in the Blynk IoT app with the Gauge widget highlighted](./img/warmes-coldes-place/blynk-gauge.png)
+![Widget Box in the Blynk IoT app with the Gauge widget highlighted](./img/warmes-coldes-place/blynk-gauge.webp)
 
 3. Tap the added widget to open its settings. The most important thing is to choose the ***Datastream*** from your template for the virtual pin you picked. You can also add a name and change the color.
 

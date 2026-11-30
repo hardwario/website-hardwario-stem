@@ -20,7 +20,7 @@ You will need the **box with a button and a USB dongle**, so the basic HARDWARIO
 
 Once the firmware is uploaded, you'll see that the Alias of your device on the Devices tab has changed to **Future teller**.
 
-<div class="container"> <div class="row"> <Image img={require('./img/crystal-ball/crystal-ball-1.webp')} alt="Playground Devices tab with the paired device listed under the alias future-teller:0"/> </div> </div>
+<div class="container"> <div class="row"> <Image img={require('./img/crystal-ball/crystal-ball-1.webp')} loading="eager" alt="Playground Devices tab with the paired device listed under the alias future-teller:0"/> </div> </div>
 
 2. In Playground, click the **Functions tab**, where you'll find the programming workspace.
 

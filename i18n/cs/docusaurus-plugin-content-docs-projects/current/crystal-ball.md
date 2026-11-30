@@ -20,7 +20,7 @@ Budete potřebovat **krabičku s tlačítkem a USB dongle**. Vystačíte si tedy
 
 Po nahrání firmwaru uvidíte, že se Alias vašeho zařízení na záložce Devices změnil na **Future teller**.
 
-<div class="container"> <div class="row"> <Image img={require('./img/crystal-ball/crystal-ball-1.webp')} alt="Záložka Devices v Playgroundu se spárovaným zařízením pod aliasem future-teller:0"/> </div> </div>
+<div class="container"> <div class="row"> <Image img={require('./img/crystal-ball/crystal-ball-1.webp')} loading="eager" alt="Záložka Devices v Playgroundu se spárovaným zařízením pod aliasem future-teller:0"/> </div> </div>
 
 2. V Playgroundu klikněte na **záložku Functions**, kde je programovací plocha.
 3. Na plochu umístěte uzel **mqtt in** ze sekce **network**.
