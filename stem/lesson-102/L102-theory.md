@@ -19,7 +19,7 @@ import Image from '@theme/IdealImage';
 * An open-source approach that allows integration with other platforms: [GitHub](https://github.com/hardwario)
 * Sample firmware ready to use: [GitHub](https://github.com/hardwario)
 * A wide range of enclosure models for 3D printing, including a 3D printing service ([store](https://www.hardwario.store/enclosures))
-* Detailed guides and technical support that help customers work with the kit ([documentation](https://docs.hardwario.com/tower/) and [forum](https://forum.hardwario.com/))
+* Detailed guides and technical support that help customers work with the kit ([documentation](https://docs.hardwario.com/tower/))
 
 ### Communication options
 

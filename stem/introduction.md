@@ -27,7 +27,7 @@ HARDWARIO offers carefully prepared lessons for active STEM learning with a cons
   </div>
 </div>
 
-Our pedagogical framework makes it much easier to prepare, run and assess lessons, because it keeps the set learning goals in focus throughout. Active STEM lessons with HARDWARIO are built on the HARDWARIO TOWER kit, from which students can easily build IoT devices for their projects. Technical and professional support for teachers is an equally important part of the HARDWARIO system: detailed guides, online documentation, webinars, a technical support form and a community forum.
+Our pedagogical framework makes it much easier to prepare, run and assess lessons, because it keeps the set learning goals in focus throughout. Active STEM lessons with HARDWARIO are built on the HARDWARIO TOWER kit, from which students can easily build IoT devices for their projects. Technical and professional support for teachers is an equally important part of the HARDWARIO system: detailed guides, online documentation, webinars and a technical support form.
 
 ## Sample active STEM lessons from HARDWARIO
 

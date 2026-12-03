@@ -260,10 +260,6 @@ const config = {
             title: 'Community',
             items: [
               {
-                label: 'Forum',
-                href: 'https://forum.hardwario.com',
-              },
-              {
                 label: 'LinkedIn',
                 href: 'https://www.linkedin.com/company/hardwario/',
               },

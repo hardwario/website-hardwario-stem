@@ -29,7 +29,7 @@ HARDWARIO nabízí detailně připravené lekce pro aktivní STEM výuku s jedno
   </div>
 </div>
 
-Náš pedagogický rámec výrazně usnadňuje přípravu, vedení i hodnocení lekcí, protože se po celou dobu drží stanovených vzdělávacích cílů. Základem aktivních STEM lekcí HARDWARIO je stavebnice HARDWARIO TOWER, ze které studenti snadno sestaví IoT zařízení pro své projekty. Stejně důležitou součástí systému HARDWARIO je technická a odborná podpora učitelů: podrobné návody, online dokumentace, webináře, formulář technické podpory a komunitní fórum.
+Náš pedagogický rámec výrazně usnadňuje přípravu, vedení i hodnocení lekcí, protože se po celou dobu drží stanovených vzdělávacích cílů. Základem aktivních STEM lekcí HARDWARIO je stavebnice HARDWARIO TOWER, ze které studenti snadno sestaví IoT zařízení pro své projekty. Stejně důležitou součástí systému HARDWARIO je technická a odborná podpora učitelů: podrobné návody, online dokumentace, webináře a formulář technické podpory.
 
 ## Vzorové lekce aktivní STEM výuky HARDWARIO
 

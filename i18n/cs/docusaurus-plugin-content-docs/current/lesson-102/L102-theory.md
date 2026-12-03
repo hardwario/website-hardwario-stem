@@ -19,7 +19,7 @@ import Image from '@theme/IdealImage';
 * Otevřený (open-source) přístup, který umožňuje integraci s dalšími platformami: [GitHub](https://github.com/hardwario)
 * Vzorový firmware k okamžitému použití: [GitHub](https://github.com/hardwario)
 * Široká nabídka modelů krabiček pro 3D tisk, včetně služby 3D tisku ([e-shop](https://www.hardwario.store/cz/enclosures))
-* Podrobné návody a technická podpora, které pomáhají zákazníkům při práci se stavebnicí ([dokumentace](https://docs.hardwario.com/tower/) a [fórum](https://forum.hardwario.com/))
+* Podrobné návody a technická podpora, které pomáhají zákazníkům při práci se stavebnicí ([dokumentace](https://docs.hardwario.com/tower/))
 
 ### Komunikační možnosti
 
