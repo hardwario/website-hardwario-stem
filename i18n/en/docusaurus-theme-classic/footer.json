@@ -15,10 +15,6 @@
     "message": "Homepage",
     "description": "The label of footer link with label=Homepage linking to https://www.hardwario.com"
   },
-  "link.item.label.Forum": {
-    "message": "Forum",
-    "description": "The label of footer link with label=Forum linking to https://forum.hardwario.com"
-  },
   "link.item.label.LinkedIn": {
     "message": "LinkedIn",
     "description": "The label of footer link with label=LinkedIn linking to https://www.linkedin.com/company/hardwario"
