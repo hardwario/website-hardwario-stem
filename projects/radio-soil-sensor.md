@@ -40,17 +40,17 @@ This guide walks you through the **Radio Soil Sensor** project. You'll view, sto
 
 ## Requirements
 
-* Either the [**Soil Sensor Set**](https://www.hardwario.store/p/soil-sensor-set) or these individual components:
+* Either the [**Soil Sensor Set**](https://www.hardwario.store/tower/soil-sensor-set) or these individual components:
 
-  * 1x [**Soil Moisture Sensor**](https://www.hardwario.store/p/soil-sensor)
-  * 1x [**Sensor Module**](https://www.hardwario.store/p/sensor-module)
-  * 1x [**Core Module**](https://www.hardwario.store/p/core-module)
-  * 1x [**Battery Module**](https://www.hardwario.store/p/battery-module)
-  * 1x [**Radio Dongle**](https://www.hardwario.store/p/radio-dongle)
+  * 1x [**Soil Moisture Sensor**](https://www.hardwario.store/accessories/soil-sensor)
+  * 1x [**Sensor Module**](https://www.hardwario.store/tower/sensor-module)
+  * 1x [**Core Module**](https://www.hardwario.store/tower/core-module)
+  * 1x [**Battery Module**](https://www.hardwario.store/tower/battery-module)
+  * 1x [**Radio Dongle**](https://www.hardwario.store/tower/radio-dongle)
 
 * You'll need a **Raspberry Pi** with the **HARDWARIO Raspbian** distribution installed. See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/server-raspberry-pi/) for instructions.
 
-The measured data is stored and visualized in Grafana on the [**Raspberry Pi**](https://www.hardwario.store/p/raspberry-pi-cm4108016). You can also use your computer instead; just follow [**Playground Installation**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/).
+The measured data is stored and visualized in Grafana on the [**Raspberry Pi**](https://www.hardwario.store/raspberry-pi/cm4108016). You can also use your computer instead; just follow [**Playground Installation**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/).
 
 ## Connecting to the Raspberry Pi
 
@@ -98,7 +98,7 @@ Your firmware is now uploaded.
 
 ## Hardware Assembly
 
-#### Step 1: Start with the [**Battery Module**](https://www.hardwario.store/p/battery-module)
+#### Step 1: Start with the [**Battery Module**](https://www.hardwario.store/tower/battery-module)
 
 
 :::warning
@@ -107,11 +107,11 @@ Check that there are no batteries in the **Battery Module**.
 
 :::
 
-#### Step 2: Plug the [**Core Module**](https://www.hardwario.store/p/core-module) onto the [**Battery Module**](https://www.hardwario.store/p/battery-module)
+#### Step 2: Plug the [**Core Module**](https://www.hardwario.store/tower/core-module) onto the [**Battery Module**](https://www.hardwario.store/tower/battery-module)
 
-#### Step 3: Plug the [**Sensor Module**](https://www.hardwario.store/p/sensor-module) onto the [**Core Module**](https://www.hardwario.store/p/core-module)
+#### Step 3: Plug the [**Sensor Module**](https://www.hardwario.store/tower/sensor-module) onto the [**Core Module**](https://www.hardwario.store/tower/core-module)
 
-#### Step 4: Plug the [**Soil Moisture Sensor**](https://www.hardwario.store/p/soil-sensor) connector into the [**Sensor Module**](https://www.hardwario.store/p/sensor-module)
+#### Step 4: Plug the [**Soil Moisture Sensor**](https://www.hardwario.store/accessories/soil-sensor) connector into the [**Sensor Module**](https://www.hardwario.store/tower/sensor-module)
 
 ## Radio Pairing
 
@@ -189,7 +189,7 @@ If you have a suitable enclosure, you can put the assembly into it.
 
 :::info
 
-You'll find enclosures for TOWER kits in the [**Enclosures**](https://www.hardwario.store/enclosures) category of the HARDWARIO Store.
+You'll find enclosures for TOWER kits in the [**Enclosures**](https://www.hardwario.store/accessories/enclosures) category of the HARDWARIO Store.
 
 :::
 

@@ -21,7 +21,7 @@ In this guide, you'll build a simple project with a button that sends a push not
 
 ## Build the hardware
 
-You'll need the [Push Set](https://www.hardwario.store/p/push-set) and a [Radio Dongle](https://www.hardwario.store/p/radio-dongle).
+You'll need the [Push Set](https://www.hardwario.store/tower/push-set) and a [Radio Dongle](https://www.hardwario.store/tower/radio-dongle).
 
 #### Step 1: Assembly
 
@@ -55,7 +55,7 @@ In this step, you'll run the **Playground** app. It manages the Radio Dongle and
   </div>
 </div>
 
-#### Step 2: Connect the [Radio Dongle](https://www.hardwario.store/p/radio-dongle) to your computer
+#### Step 2: Connect the [Radio Dongle](https://www.hardwario.store/tower/radio-dongle) to your computer
 
 <div class="container">
   <div class="row">

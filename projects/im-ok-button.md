@@ -11,7 +11,7 @@ Do your parents call you every day to check whether you're home from school yet?
 
 In this project, you will learn **how to send a message to your parents' phone with a button**. 👩👱
 
-All you need is the **box with a button** and the **USB dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/p/start-set/) will do.
+All you need is the **box with a button** and the **USB dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/tower/start-set) will do.
 
 
 ## Get it started in Node-RED

@@ -11,7 +11,7 @@ Do you keep a diary, poems or a top-secret government document in your drawer? I
 
 In this project, you will learn to build a **drawer detector that alerts your phone when someone opens the drawer**. 👈
 
-You only need a **box with a button** and a **Radio Dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/p/start-set/) is all you need.
+You only need a **box with a button** and a **Radio Dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/tower/start-set) is all you need.
 
 
 ## Download the new firmware

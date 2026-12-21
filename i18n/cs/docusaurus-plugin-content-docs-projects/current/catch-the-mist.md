@@ -11,12 +11,12 @@ Určitě to znáte. V lednici si schováváte poslední kousek dortu z narozenin
 
 V tomto projektu se naučíte vyrobit **detektor otevírání ledničky**. 👈
 
-Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte si tedy se základní [**Sadou Start**](https://www.hardwario.store/cz/p/start-set) od HARDWARIO.
+Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte si tedy se základní [**Sadou Start**](https://www.hardwario.store/cs/tower/start-set) od HARDWARIO.
 
 
 ## Stáhněte si nový firmware
 
-1. Pokud jste to ještě neudělali, sestavte [Sadu Start](https://www.hardwario.store/cz/p/start-set).
+1. Pokud jste to ještě neudělali, sestavte [Sadu Start](https://www.hardwario.store/cs/tower/start-set).
 2. Do modulu Core Module nahrajte speciální firmware **twr-radio-move-detector-x-axis** (najdete ho v Playgroundu mezi ostatními firmwary). Díky němu bude krabička reagovat na pohyb. 👌
 3. Modul Core Module spárujte s USB donglem. Hned po spárování uvidíte, že se jeho Alias změnil na **x-axis-detector**.
 

@@ -11,12 +11,12 @@ You know how it goes. You've saved the last piece of birthday cake in the fridge
 
 In this project, you will learn to build a **fridge door detector**. 👈
 
-All you need is the **box with a button** and the **USB dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/p/start-set/) will do.
+All you need is the **box with a button** and the **USB dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/tower/start-set) will do.
 
 
 ## Download new firmware
 
-1. If you haven't done it yet, assemble the [Start Set](https://www.hardwario.store/p/start-set/).
+1. If you haven't done it yet, assemble the [Start Set](https://www.hardwario.store/tower/start-set).
 2. Upload the special **twr-radio-move-detector-x-axis** firmware to the Core Module (you'll find it in Playground among the other firmware). It makes the box react to movement. 👌
 3. Pair the Core Module with the USB dongle. Right after pairing, you'll see that its Alias has changed to **x-axis-detector**.
 

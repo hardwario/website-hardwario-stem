@@ -19,12 +19,12 @@ Tento návod vás provede projektem **Bezdrátový monitor klimatu**. V prostře
 
 ### Požadavky {#requirements}
 
-* Buď [Sada Clime](https://www.hardwario.store/cz/p/clime-set), nebo jednotlivé komponenty:
+* Buď [Sada Clime](https://www.hardwario.store/cs/tower/clime-set), nebo jednotlivé komponenty:
 
-  * 1x [Climate Module](https://www.hardwario.store/cz/p/climate-module)
-  * 1x [Core Module](https://www.hardwario.store/cz/p/core-module)
-  * 1x [Mini Battery Module](https://www.hardwario.store/cz/p/mini-battery-module)
-  * 1x [Radio Dongle](https://www.hardwario.store/cz/p/radio-dongle)
+  * 1x [Climate Module](https://www.hardwario.store/cs/tower/climate-module)
+  * 1x [Core Module](https://www.hardwario.store/cs/tower/core-module)
+  * 1x [Mini Battery Module](https://www.hardwario.store/cs/tower/mini-battery-module)
+  * 1x [Radio Dongle](https://www.hardwario.store/cs/tower/radio-dongle)
 
 * Jedna z těchto možností:
 
@@ -213,7 +213,7 @@ Pokud máte vhodnou krabičku, můžete do ní sestavu vložit.
 
 :::info
 
-Krabičky pro sestavy TOWER najdete v e-shopu v kategorii [**Krabičky**](https://www.hardwario.store/cz/enclosures).
+Krabičky pro sestavy TOWER najdete v e-shopu v kategorii [**Krabičky**](https://www.hardwario.store/cs/accessories/enclosures).
 
 :::
 

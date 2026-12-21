@@ -13,7 +13,7 @@ V tomto projektu se naučíte **uložit nejvyšší naměřenou hodnotu, nastavi
 
 Základní verzi projektu najdete tady: [IoT párty hra: máte v sobě dračí oheň, nebo mrazivý dech?](/cs/projects/dragons-fire/)
 
-I tentokrát vám stačí základní [**Sada Start**](https://www.hardwario.store/cz/p/start-set) od HARDWARIO.
+I tentokrát vám stačí základní [**Sada Start**](https://www.hardwario.store/cs/tower/start-set) od HARDWARIO.
 
 
 ## Připravte si Node-RED

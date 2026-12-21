@@ -12,4 +12,4 @@ Cílem lekce **Co je to internet věcí (IoT)** je během jedné vyučovací hod
 
 * Počítač s nainstalovanou aplikací [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases)
 * Projektor nebo větší monitor
-* [Sadu Start](https://www.hardwario.store/cz/p/start-set) IoT stavebnice HARDWARIO TOWER
+* [Sadu Start](https://www.hardwario.store/cs/tower/start-set) IoT stavebnice HARDWARIO TOWER

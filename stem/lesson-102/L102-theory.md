@@ -18,7 +18,7 @@ import Image from '@theme/IdealImage';
 * A wireless solution with very low power consumption, so installation is easy and units can run on batteries for several years
 * An open-source approach that allows integration with other platforms: [GitHub](https://github.com/hardwario)
 * Sample firmware ready to use: [GitHub](https://github.com/hardwario)
-* A wide range of enclosure models for 3D printing, including a 3D printing service ([store](https://www.hardwario.store/enclosures))
+* A wide range of enclosure models for 3D printing, including a 3D printing service ([store](https://www.hardwario.store/accessories/enclosures))
 * Detailed guides and technical support that help customers work with the kit ([documentation](https://docs.hardwario.com/tower/))
 
 ### Communication options

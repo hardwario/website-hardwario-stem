@@ -11,7 +11,7 @@ S touhle hrou se s kamarády nudit nebudete. Nastavte si Sadu Start tak, aby roz
 
 V tomto projektu se naučíte vytvořit takzvaný **still position detector**, tedy **detektor pohybu**. 👈
 
-Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte si proto se základní [**Sadou Start**](https://www.hardwario.store/cz/p/start-set).
+Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte si proto se základní [**Sadou Start**](https://www.hardwario.store/cs/tower/start-set).
 
 
 ## Stáhněte si nový firmware

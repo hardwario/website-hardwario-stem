@@ -26,16 +26,16 @@ This guide walks you through the **Radio VOC sensor** project. At the end, you'l
 
 * Required components
 
-  * 1x [**Core Module**](https://www.hardwario.store/p/core-module)
-  * 1x [**VOC Tag**](https://www.hardwario.store/p/voc-tag)
-  * 1x [**Battery Module**](https://www.hardwario.store/p/battery-module)
-  * 1x [**Radio Dongle**](https://www.hardwario.store/p/radio-dongle)
+  * 1x [**Core Module**](https://www.hardwario.store/tower/core-module)
+  * 1x [**VOC Tag**](https://www.hardwario.store/tower/voc-tag)
+  * 1x [**Battery Module**](https://www.hardwario.store/tower/battery-module)
+  * 1x [**Radio Dongle**](https://www.hardwario.store/tower/radio-dongle)
 * Optional components
 
-  * 1x [**LCD Module**](https://www.hardwario.store/p/lcd-module-bg)
-  * 1x [**Tag Module**](https://www.hardwario.store/p/tag-module)
-  * 1x [**Temperature Tag**](https://www.hardwario.store/p/temperature-tag)
-  * 1x [**Humidity Tag**](https://www.hardwario.store/p/humidity-tag)
+  * 1x [**LCD Module**](https://www.hardwario.store/tower/lcd-module-bg)
+  * 1x [**Tag Module**](https://www.hardwario.store/tower/tag-module)
+  * 1x [**Temperature Tag**](https://www.hardwario.store/tower/temperature-tag)
+  * 1x [**Humidity Tag**](https://www.hardwario.store/tower/humidity-tag)
 * One of the following:
 
     * **HARDWARIO Playground** installed (recommended)
@@ -96,7 +96,7 @@ Check that there are no batteries in the **Battery Module** yet.
 
 ### Full Hardware
 
-The firmware also supports [**LCD Module**](https://www.hardwario.store/p/lcd-module-bg), [**Tag Module**](https://www.hardwario.store/p/tag-module), [**Temperature Tag**](https://www.hardwario.store/p/temperature-tag) and [**Humidity Tag**](https://www.hardwario.store/p/humidity-tag). All values are shown as clear graphs on the display and also sent over the HARDWARIO radio network to the [**Radio Dongle**](https://www.hardwario.store/p/radio-dongle).
+The firmware also supports [**LCD Module**](https://www.hardwario.store/tower/lcd-module-bg), [**Tag Module**](https://www.hardwario.store/tower/tag-module), [**Temperature Tag**](https://www.hardwario.store/tower/temperature-tag) and [**Humidity Tag**](https://www.hardwario.store/tower/humidity-tag). All values are shown as clear graphs on the display and also sent over the HARDWARIO radio network to the [**Radio Dongle**](https://www.hardwario.store/tower/radio-dongle).
 
 <div class="container">
   <div class="row">

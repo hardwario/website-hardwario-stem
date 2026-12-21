@@ -18,12 +18,12 @@ This guide walks you through the **Radio LCD Thermostat** project. With this gad
 
 ## Requirements
 
-* Either the [Display Set](https://www.hardwario.store/p/display-set) or these individual components:
+* Either the [Display Set](https://www.hardwario.store/tower/display-set) or these individual components:
 
-  * 1x [LCD Module](https://www.hardwario.store/p/lcd-module-bg)
-  * 1x [Core Module](https://www.hardwario.store/p/core-module)
-  * 1x [Mini Battery Module](https://www.hardwario.store/p/mini-battery-module)
-  * 1x [Radio Dongle](https://www.hardwario.store/p/radio-dongle)
+  * 1x [LCD Module](https://www.hardwario.store/tower/lcd-module-bg)
+  * 1x [Core Module](https://www.hardwario.store/tower/core-module)
+  * 1x [Mini Battery Module](https://www.hardwario.store/tower/mini-battery-module)
+  * 1x [Radio Dongle](https://www.hardwario.store/tower/radio-dongle)
 
 * One of the following:
 

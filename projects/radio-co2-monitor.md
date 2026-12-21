@@ -20,15 +20,15 @@ This guide walks you through the **Radio CO₂ Monitor** project. At the end, yo
 
 ## Requirements
 
-* Either the [CO₂ Monitor Kit](https://www.hardwario.store/p/co2-monitor-kit) or these individual components:
+* Either the [CO₂ Monitor Kit](https://www.hardwario.store/tower/co2-monitor-kit) or these individual components:
 
-  * 1x [Core Module](https://www.hardwario.store/p/core-module)
-  * 1x [Temperature Tag](https://www.hardwario.store/p/temperature-tag)
-  * 1x [Humidity Tag](https://www.hardwario.store/p/humidity-tag)
-  * 1x [Barometer Tag](https://www.hardwario.store/p/barometer-tag)
-  * 1x [CO₂ Module](https://www.hardwario.store/p/co2-module)
-  * 1x [Battery Module](https://www.hardwario.store/p/battery-module)
-  * 1x [Radio Dongle](https://www.hardwario.store/p/radio-dongle)
+  * 1x [Core Module](https://www.hardwario.store/tower/core-module)
+  * 1x [Temperature Tag](https://www.hardwario.store/tower/temperature-tag)
+  * 1x [Humidity Tag](https://www.hardwario.store/tower/humidity-tag)
+  * 1x [Barometer Tag](https://www.hardwario.store/tower/barometer-tag)
+  * 1x [CO₂ Module](https://www.hardwario.store/tower/co2-module)
+  * 1x [Battery Module](https://www.hardwario.store/tower/battery-module)
+  * 1x [Radio Dongle](https://www.hardwario.store/tower/radio-dongle)
 
 * One of the following:
 

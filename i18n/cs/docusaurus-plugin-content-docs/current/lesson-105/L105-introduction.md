@@ -13,5 +13,5 @@ Studenti si sami sestaví a naprogramují zařízení k měření koncentrace CO
 
 * Počítač s nainstalovanou aplikací [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases)
 * Projektor nebo větší monitor
-* [Sadu Start](https://www.hardwario.store/cz/p/start-set) IoT stavebnice HARDWARIO TOWER
-* [Sadu Clime XL](https://www.hardwario.store/cz/p/clime-xl-set) stavebnice HARDWARIO TOWER
+* [Sadu Start](https://www.hardwario.store/cs/tower/start-set) IoT stavebnice HARDWARIO TOWER
+* [Sadu Clime XL](https://www.hardwario.store/cs/tower/clime-xl-set) stavebnice HARDWARIO TOWER

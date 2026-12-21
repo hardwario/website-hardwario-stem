@@ -8,7 +8,7 @@ description: "Párty hra se Sadou Start: teplotu krabičky zobrazíte na budíku
 
 Užijte si s kamarády zábavu s IoT. Kdo z vás bude mít nejžhavější, nebo nejchladnější dech? Čím si k vítězství pomůžete, je na vás. Povoleno je všechno. 😱
 
-V tomto projektu se naučíte **měřit teplotu pomocí IoT**. Stačí vám základní [**Sada Start**](https://www.hardwario.store/cz/p/start-set) od HARDWARIO.
+V tomto projektu se naučíte **měřit teplotu pomocí IoT**. Stačí vám základní [**Sada Start**](https://www.hardwario.store/cs/tower/start-set) od HARDWARIO.
 
 
 ## Připravte si krabičku

@@ -13,7 +13,7 @@ V tomto projektu se naučíte **nastavit různé zprávy pro různou denní dobu
 
 Základní verzi projektu najdete tady: [Vyrobte si IoT tlačítko, kterým vás máma zavolá k večeři](/cs/projects/button-for-parents/).
 
-Budete potřebovat **krabičku s tlačítkem** a **USB dongle**. Vystačíte si tedy se základní [**Sadou Start**](https://www.hardwario.store/cz/p/start-set) od HARDWARIO.
+Budete potřebovat **krabičku s tlačítkem** a **USB dongle**. Vystačíte si tedy se základní [**Sadou Start**](https://www.hardwario.store/cs/tower/start-set) od HARDWARIO.
 
 
 ## Připravte si Node-RED

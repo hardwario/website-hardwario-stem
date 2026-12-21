@@ -13,7 +13,7 @@ In this project, you will learn how to **save the highest measured value, set up
 
 You'll find the basic version of the project here: [IoT party game: do you have dragon fire or frosty breath inside you?](/projects/dragons-fire/)
 
-Once again, the basic HARDWARIO [**Start Set**](https://www.hardwario.store/p/start-set) is all you need.
+Once again, the basic HARDWARIO [**Start Set**](https://www.hardwario.store/tower/start-set) is all you need.
 
 
 ## Prepare Node-RED

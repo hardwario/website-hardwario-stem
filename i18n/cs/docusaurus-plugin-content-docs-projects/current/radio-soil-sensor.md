@@ -40,17 +40,17 @@ Tento návod vás provede projektem **Bezdrátový půdní senzor**. Vlhkost pů
 
 ## Požadavky
 
-* Buď [**Sada Soil Sensor**](https://www.hardwario.store/cz/p/soil-sensor-set), nebo jednotlivé komponenty:
+* Buď [**Sada Soil Sensor**](https://www.hardwario.store/cs/tower/soil-sensor-set), nebo jednotlivé komponenty:
   
-  * 1x [**Soil Sensor**](https://www.hardwario.store/cz/p/soil-sensor)
-  * 1x [**Sensor Module**](https://www.hardwario.store/cz/p/sensor-module)
-  * 1x [**Core Module**](https://www.hardwario.store/cz/p/core-module)
-  * 1x [**Battery Module**](https://www.hardwario.store/cz/p/battery-module)
-  * 1x [**Radio Dongle**](https://www.hardwario.store/cz/p/radio-dongle)
+  * 1x [**Soil Sensor**](https://www.hardwario.store/cs/accessories/soil-sensor)
+  * 1x [**Sensor Module**](https://www.hardwario.store/cs/tower/sensor-module)
+  * 1x [**Core Module**](https://www.hardwario.store/cs/tower/core-module)
+  * 1x [**Battery Module**](https://www.hardwario.store/cs/tower/battery-module)
+  * 1x [**Radio Dongle**](https://www.hardwario.store/cs/tower/radio-dongle)
 
 * Budete potřebovat **Raspberry Pi** s nainstalovanou distribucí **HARDWARIO Raspbian**. Postup najdete v dokumentu [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/).
 
-Naměřená data se budou ukládat a zobrazovat v Grafaně na [**Raspberry Pi**](https://www.hardwario.store/cz/p/raspberry-pi-cm4108016). Můžete použít i svůj počítač, stačí postupovat podle dokumentu [**Instalace aplikace HARDWARIO Playground**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/).
+Naměřená data se budou ukládat a zobrazovat v Grafaně na [**Raspberry Pi**](https://www.hardwario.store/cs/raspberry-pi/cm4108016). Můžete použít i svůj počítač, stačí postupovat podle dokumentu [**Instalace aplikace HARDWARIO Playground**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/).
 
 ## Připojení k Raspberry Pi
 
@@ -98,7 +98,7 @@ Firmware je úspěšně nahraný.
 
 ## Sestavení hardwaru
 
-#### Krok 1: Začněte modulem [**Battery Module**](https://www.hardwario.store/cz/p/battery-module)
+#### Krok 1: Začněte modulem [**Battery Module**](https://www.hardwario.store/cs/tower/battery-module)
 
 :::warning
 
@@ -106,11 +106,11 @@ Zkontrolujte, že v modulu **Battery Module** nejsou vložené baterie.
 
 :::
 
-#### Krok 2: Nasaďte [**Core Module**](https://www.hardwario.store/cz/p/core-module) na [**Battery Module**](https://www.hardwario.store/cz/p/battery-module)
+#### Krok 2: Nasaďte [**Core Module**](https://www.hardwario.store/cs/tower/core-module) na [**Battery Module**](https://www.hardwario.store/cs/tower/battery-module)
 
-#### Krok 3: Nasaďte [**Sensor Module**](https://www.hardwario.store/cz/p/sensor-module) na [**Core Module**](https://www.hardwario.store/cz/p/core-module)
+#### Krok 3: Nasaďte [**Sensor Module**](https://www.hardwario.store/cs/tower/sensor-module) na [**Core Module**](https://www.hardwario.store/cs/tower/core-module)
 
-#### Krok 4: Zapojte konektor senzoru [**Soil Sensor**](https://www.hardwario.store/cz/p/soil-sensor) do modulu [**Sensor Module**](https://www.hardwario.store/cz/p/sensor-module)
+#### Krok 4: Zapojte konektor senzoru [**Soil Sensor**](https://www.hardwario.store/cs/accessories/soil-sensor) do modulu [**Sensor Module**](https://www.hardwario.store/cs/tower/sensor-module)
 
 ## Rádiové párování
 
@@ -189,7 +189,7 @@ Pokud máte vhodnou krabičku, můžete do ní sestavu vložit.
 
 :::info
 
-Krabičky pro sestavy TOWER najdete v e-shopu v kategorii [**Krabičky**](https://www.hardwario.store/cz/enclosures).
+Krabičky pro sestavy TOWER najdete v e-shopu v kategorii [**Krabičky**](https://www.hardwario.store/cs/accessories/enclosures).
 
 :::
 

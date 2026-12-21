@@ -13,5 +13,5 @@ Students build and program a device for measuring the CO2 concentration themselv
 
 * A computer with the [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases) application installed
 * A projector or large monitor
-* [Start Set](https://www.hardwario.store/p/start-set) from the HARDWARIO TOWER IoT kit
-* [Clime XL Set](https://www.hardwario.store/p/clime-xl-set) from the HARDWARIO TOWER kit
+* [Start Set](https://www.hardwario.store/tower/start-set) from the HARDWARIO TOWER IoT kit
+* [Clime XL Set](https://www.hardwario.store/tower/clime-xl-set) from the HARDWARIO TOWER kit

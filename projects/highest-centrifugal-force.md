@@ -11,7 +11,7 @@ Do you remember spinning tops? You might have had a wooden or plastic one, but w
 
 In this project, you will learn **to measure how fast the box spins**. 👈
 
-All you need is the **box with a button** and the **USB dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/p/start-set/) will do.
+All you need is the **box with a button** and the **USB dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/tower/start-set) will do.
 
 
 ## Download new firmware

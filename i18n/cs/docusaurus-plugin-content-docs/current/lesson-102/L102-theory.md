@@ -18,7 +18,7 @@ import Image from '@theme/IdealImage';
 * Bezdrátové řešení s velmi nízkou spotřebou energie, díky čemuž je instalace snadná a jednotky vydrží běžet z baterií i několik let
 * Otevřený (open-source) přístup, který umožňuje integraci s dalšími platformami: [GitHub](https://github.com/hardwario)
 * Vzorový firmware k okamžitému použití: [GitHub](https://github.com/hardwario)
-* Široká nabídka modelů krabiček pro 3D tisk, včetně služby 3D tisku ([e-shop](https://www.hardwario.store/cz/enclosures))
+* Široká nabídka modelů krabiček pro 3D tisk, včetně služby 3D tisku ([e-shop](https://www.hardwario.store/cs/accessories/enclosures))
 * Podrobné návody a technická podpora, které pomáhají zákazníkům při práci se stavebnicí ([dokumentace](https://docs.hardwario.com/tower/))
 
 ### Komunikační možnosti

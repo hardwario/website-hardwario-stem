@@ -325,7 +325,7 @@ function legalColumn(locale) {
 function localColumn(column, locale) {
   if (locale !== 'cs' || column.title !== 'Sites') return column;
   const czech = (href) =>
-    href.replace(/^https:\/\/www\.hardwario\.com\/?$/, 'https://www.hardwario.com/cs/').replace(/^https:\/\/www\.hardwario\.store\/?$/, 'https://www.hardwario.store/cz/');
+    href.replace(/^https:\/\/www\.hardwario\.com\/?$/, 'https://www.hardwario.com/cs/').replace(/^https:\/\/www\.hardwario\.store\/?$/, 'https://www.hardwario.store/cs');
   return { ...column, items: column.items.map((item) => (item.href ? { ...item, href: czech(item.href) } : item)) };
 }
 

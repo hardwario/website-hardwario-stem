@@ -9,7 +9,7 @@ description: "School game with the Start Set: follow the temperature on a Blynk 
 
 This project will reveal all your school's secrets, whether someone is hunting ghosts or looking for a hot spot for their next date. Measure the temperature in different corners of the school with your class and try to discover the biggest extreme. 😱
 
-With this project, you'll learn to **measure temperature with IoT and show it on your phone**. The basic HARDWARIO set, the [**Start Set**](https://www.hardwario.store/p/start-set/), is all you need.
+With this project, you'll learn to **measure temperature with IoT and show it on your phone**. The basic HARDWARIO set, the [**Start Set**](https://www.hardwario.store/tower/start-set), is all you need.
 
 **Suggest the game to your physics teacher** to liven up a lesson, or just play it with friends after school.
 

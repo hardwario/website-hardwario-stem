@@ -20,15 +20,15 @@ Tento návod vás provede projektem **Bezdrátový CO₂ monitor**. V prostřed�
 
 ## Požadavky
 
-* Buď sada [CO₂ Monitor Kit](https://www.hardwario.store/cz/p/co2-monitor-kit), nebo jednotlivé komponenty:
+* Buď sada [CO₂ Monitor Kit](https://www.hardwario.store/cs/tower/co2-monitor-kit), nebo jednotlivé komponenty:
   
-	* 1× [Core Module](https://www.hardwario.store/cz/p/core-module)
-	* 1× [Temperature Tag](https://www.hardwario.store/cz/p/temperature-tag)
-	* 1× [Humidity Tag](https://www.hardwario.store/cz/p/humidity-tag)
-	* 1× [Barometer Tag](https://www.hardwario.store/cz/p/barometer-tag)
-	* 1× [CO₂ Module](https://www.hardwario.store/cz/p/co2-module)
-	* 1× [Battery Module](https://www.hardwario.store/cz/p/battery-module)
-	* 1× [Radio Dongle](https://www.hardwario.store/cz/p/radio-dongle)
+	* 1× [Core Module](https://www.hardwario.store/cs/tower/core-module)
+	* 1× [Temperature Tag](https://www.hardwario.store/cs/tower/temperature-tag)
+	* 1× [Humidity Tag](https://www.hardwario.store/cs/tower/humidity-tag)
+	* 1× [Barometer Tag](https://www.hardwario.store/cs/tower/barometer-tag)
+	* 1× [CO₂ Module](https://www.hardwario.store/cs/tower/co2-module)
+	* 1× [Battery Module](https://www.hardwario.store/cs/tower/battery-module)
+	* 1× [Radio Dongle](https://www.hardwario.store/cs/tower/radio-dongle)
   
 * Jedna z následujících možností:
   

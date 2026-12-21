@@ -11,7 +11,7 @@ Zvyšte rodinné pračce IQ. 🤖 S krabičkou IoT naprogramujete upozornění, 
 
 V tomto projektu se naučíte **nastavit krabičku tak, aby poznala, kdy pračka dopere**, a poslala o tom **upozornění na mobil**. 📱 👈
 
-Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte si proto se základní [**Sadou Start**](https://www.hardwario.store/cz/p/start-set/).
+Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte si proto se základní [**Sadou Start**](https://www.hardwario.store/cs/tower/start-set).
 
 
 ## Stáhněte si nový firmware

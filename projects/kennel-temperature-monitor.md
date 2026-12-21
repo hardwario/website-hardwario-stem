@@ -7,7 +7,7 @@ description: "Track the temperature in your dog's kennel with the Start Set: cha
 
 Is it the kind of cold you wouldn't send a dog out in? Keep your best friend comfortable and track the temperature in their kennel. 🐶
 
-This project teaches you to **measure temperature with IoT and show it on a chart**. All you need is the basic HARDWARIO set, the [Start Set](https://www.hardwario.store/p/start-set/). Your dog might thank you by making less mess. Or something like that. 🐩
+This project teaches you to **measure temperature with IoT and show it on a chart**. All you need is the basic HARDWARIO set, the [Start Set](https://www.hardwario.store/tower/start-set). Your dog might thank you by making less mess. Or something like that. 🐩
 
 
 ## Prepare the box

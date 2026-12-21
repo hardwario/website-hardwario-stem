@@ -18,12 +18,12 @@ This guide walks you through the **Radio Climate Monitor** project. At the end, 
 
 ### Requirements {#requirements}
 
-* Either the [Clime Set](https://www.hardwario.store/p/clime-set) or these individual components:
+* Either the [Clime Set](https://www.hardwario.store/tower/clime-set) or these individual components:
   
-  * 1x [Climate Module](https://www.hardwario.store/p/climate-module)
-  * 1x [Core Module](https://www.hardwario.store/p/core-module)
-  * 1x [Mini Battery Module](https://www.hardwario.store/p/mini-battery-module)
-  * 1x [Radio Dongle](https://www.hardwario.store/p/radio-dongle)
+  * 1x [Climate Module](https://www.hardwario.store/tower/climate-module)
+  * 1x [Core Module](https://www.hardwario.store/tower/core-module)
+  * 1x [Mini Battery Module](https://www.hardwario.store/tower/mini-battery-module)
+  * 1x [Radio Dongle](https://www.hardwario.store/tower/radio-dongle)
   
 * One of the following:
   
@@ -215,7 +215,7 @@ If you have a suitable enclosure, you can put the assembly into it.
 
 :::info
 
-You'll find enclosures for TOWER kits in the [**Enclosures**](https://www.hardwario.store/enclosures) category of the HARDWARIO Store.
+You'll find enclosures for TOWER kits in the [**Enclosures**](https://www.hardwario.store/accessories/enclosures) category of the HARDWARIO Store.
 
 :::
 

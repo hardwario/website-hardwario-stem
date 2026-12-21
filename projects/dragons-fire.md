@@ -8,7 +8,7 @@ description: "Party game with the Start Set: show the box's temperature on a Nod
 
 Have some IoT fun with your friends. Which of you has the hottest breath, and which the coldest? How you help yourself win is up to you. Anything goes. 😱
 
-In this project, you will learn **how to measure temperature with IoT**. All you need is the basic HARDWARIO [**Start Set**](https://www.hardwario.store/p/start-set/).
+In this project, you will learn **how to measure temperature with IoT**. All you need is the basic HARDWARIO [**Start Set**](https://www.hardwario.store/tower/start-set).
 
 
 ## Prepare the box

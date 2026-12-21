@@ -18,12 +18,12 @@ Tento návod vás provede projektem **Bezdrátový LCD termostat**. S tímto za�
 
 ## Požadavky
 
-* Buď [Sada Display](https://www.hardwario.store/cz/p/display-set), nebo jednotlivé komponenty:
+* Buď [Sada Display](https://www.hardwario.store/cs/tower/display-set), nebo jednotlivé komponenty:
 
-  * 1x [LCD Module](https://www.hardwario.store/cz/p/lcd-module-bg)
-  * 1x [Core Module](https://www.hardwario.store/cz/p/core-module)
-  * 1x [Mini Battery Module](https://www.hardwario.store/cz/p/mini-battery-module)
-  * 1x [Radio Dongle](https://www.hardwario.store/cz/p/radio-dongle)
+  * 1x [LCD Module](https://www.hardwario.store/cs/tower/lcd-module-bg)
+  * 1x [Core Module](https://www.hardwario.store/cs/tower/core-module)
+  * 1x [Mini Battery Module](https://www.hardwario.store/cs/tower/mini-battery-module)
+  * 1x [Radio Dongle](https://www.hardwario.store/cs/tower/radio-dongle)
   
 * Jedna z těchto možností:
   

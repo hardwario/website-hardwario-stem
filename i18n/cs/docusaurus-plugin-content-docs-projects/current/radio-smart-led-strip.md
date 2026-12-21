@@ -20,18 +20,18 @@ Tento návod vás provede projektem **Bezdrátový chytrý LED pásek**. LED pá
 
 ### Požadavky {#requirements}
 
-* Buď [**Sada Control**](https://www.hardwario.store/cz/p/control-set), nebo jednotlivé komponenty:
+* Buď [**Sada Control**](https://www.hardwario.store/cs/tower/control-set), nebo jednotlivé komponenty:
 
-  * 1x [**Cover Module**](https://www.hardwario.store/cz/p/cover-module)
-  * 1x [**Core Module**](https://www.hardwario.store/cz/p/core-module)
-  * 1x [**Power Module**](https://www.hardwario.store/cz/p/power-module)
+  * 1x [**Cover Module**](https://www.hardwario.store/cs/tower/cover-module)
+  * 1x [**Core Module**](https://www.hardwario.store/cs/tower/core-module)
+  * 1x [**Power Module**](https://www.hardwario.store/cs/tower/power-module)
   * 1× **AC/DC adaptér 5 V/4 A** (nebo s vyšším proudem)
   * 1× 3D tištěná krabička BCE301
   
 * Ostatní komponenty:
-  * 1× [**Radio Dongle**](https://www.hardwario.store/cz/p/radio-dongle) (není součástí sady)
-  * 1× [**Digitální LED pásek RGB nebo RGBW**](https://www.hardwario.store/cz/led-strips) (není součástí sady)
-  * [**Kabel Micro USB**](https://www.hardwario.store/cz/p/usb2-0-cable-am-b) (není součástí sady)
+  * 1× [**Radio Dongle**](https://www.hardwario.store/cs/tower/radio-dongle) (není součástí sady)
+  * 1× [**Digitální LED pásek RGB nebo RGBW**](https://www.hardwario.store/cs/accessories/led-strips) (není součástí sady)
+  * [**Kabel Micro USB**](https://www.hardwario.store/cs/accessories/usb2-0-cable-am-b) (není součástí sady)
   
 * Jedna z následujících možností:
   

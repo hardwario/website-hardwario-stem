@@ -204,7 +204,7 @@ If you have a suitable enclosure, you can put the assembly into it.
 
 :::info
 
-You'll find enclosures for TOWER kits in the [**Enclosures**](https://www.hardwario.store/enclosures) category of the HARDWARIO Store.
+You'll find enclosures for TOWER kits in the [**Enclosures**](https://www.hardwario.store/accessories/enclosures) category of the HARDWARIO Store.
 
 :::
 

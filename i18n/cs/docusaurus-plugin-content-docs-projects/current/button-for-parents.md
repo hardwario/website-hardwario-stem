@@ -10,7 +10,7 @@ Znáte to: zrovna hrajete hry nebo posloucháte hudbu naplno, a když vás máma
 
 V tomto projektu se naučíte, **jak tlačítkem poslat zprávu do mobilu** odkudkoli v domě. 👌
 
-Budete potřebovat krabičku s **tlačítkem** a **USB dongle**. Vystačíte si tedy se základní [**Sadou Start**](https://www.hardwario.store/cz/p/start-set) od HARDWARIO.
+Budete potřebovat krabičku s **tlačítkem** a **USB dongle**. Vystačíte si tedy se základní [**Sadou Start**](https://www.hardwario.store/cs/tower/start-set) od HARDWARIO.
 
 
 ## Rozjeďte to v Node-RED

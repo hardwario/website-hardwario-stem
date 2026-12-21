@@ -13,9 +13,9 @@ Studenti si ze sady Sensor sami sestaví a naprogramují zařízení, které po�
 
 * Počítač s nainstalovanou aplikací [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases)
 * Projektor nebo větší monitor
-* [Sadu Start](https://www.hardwario.store/cz/p/start-set) IoT stavebnice HARDWARIO TOWER (použijete z ní Radio Dongle)
-* [Sadu Sensor](https://www.hardwario.store/cz/p/sensor-set) IoT stavebnice HARDWARIO TOWER
+* [Sadu Start](https://www.hardwario.store/cs/tower/start-set) IoT stavebnice HARDWARIO TOWER (použijete z ní Radio Dongle)
+* [Sadu Sensor](https://www.hardwario.store/cs/tower/sensor-set) IoT stavebnice HARDWARIO TOWER
 * Snímače impulzů:
-  * [Snímač LED impulzů](https://www.hardwario.store/cz/p/led-pulse-sensor) nebo
-  * [Snímač magnetických impulzů](https://www.hardwario.store/cz/p/magnetic-pulse-sensor) nebo 
+  * [Snímač LED impulzů](https://www.hardwario.store/cs/accessories/led-pulse-sensor) nebo
+  * [Snímač magnetických impulzů](https://www.hardwario.store/cs/accessories/magnetic-pulse-sensor) nebo 
   * Snímač magnetických impulzů pro vodoměry

@@ -14,4 +14,4 @@ Během lekce studenti sestaví a naprogramují senzor teploty a vlhkosti a namě
 
 * Počítač s nainstalovanou aplikací [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases)
 * Projektor nebo větší monitor
-* [Sadu Bridge](https://www.hardwario.store/cz/p/bridge-set) IoT stavebnice HARDWARIO TOWER
+* [Sadu Bridge](https://www.hardwario.store/cs/tower/bridge-set) IoT stavebnice HARDWARIO TOWER

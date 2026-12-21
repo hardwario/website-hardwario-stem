@@ -12,4 +12,4 @@ The goal of the **What Is the Internet of Things (IoT)** lesson is to show, with
 
 * A computer with the [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases) application installed
 * A projector or large monitor
-* [Start Set](https://www.hardwario.store/p/start-set) from the HARDWARIO TOWER IoT kit
+* [Start Set](https://www.hardwario.store/tower/start-set) from the HARDWARIO TOWER IoT kit

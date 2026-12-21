@@ -11,7 +11,7 @@ Young programmers want to know what the future holds too. The box will tell you.
 
 In this project, you will learn to turn the box into a fortune-telling ball, also known as a **magic 8-ball**. ️🎱 You'll set it up to pick one of several answers at random when you shake it.
 
-You will need the **box with a button and a USB dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/p/start-set/) is all you need.
+You will need the **box with a button and a USB dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/tower/start-set) is all you need.
 
 
 ## Make it happen in Node-RED

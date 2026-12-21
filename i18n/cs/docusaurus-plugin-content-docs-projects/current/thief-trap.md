@@ -11,7 +11,7 @@ Leze vám mladší bratr do pokoje? Jedete na dovolenou a bojíte se, že vám n
 
 V tomto projektu se naučíte vytvořit **detektor cizí přítomnosti, který vám pošle upozornění na mobil**. 👁️
 
-Pokud máte Sadu Start, budete k ní potřebovat ještě [**PIR Module**](https://www.hardwario.store/cz/p/pir-module). Kompletní výbavu najdete v [Sadě Motion](https://www.hardwario.store/cz/p/motion-set).
+Pokud máte Sadu Start, budete k ní potřebovat ještě [**PIR Module**](https://www.hardwario.store/cs/tower/pir-module). Kompletní výbavu najdete v [Sadě Motion](https://www.hardwario.store/cs/tower/motion-set).
 
 
 ## Stáhněte si nový firmware

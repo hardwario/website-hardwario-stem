@@ -26,16 +26,16 @@ Tento návod vás provede projektem **Bezdrátový senzor VOC**. V prostředí *
 
 * Potřebné komponenty
 
-  * 1x [**Core Module**](https://www.hardwario.store/cz/p/core-module)
-  * 1x [**VOC Tag**](https://www.hardwario.store/cz/p/voc-tag)
-  * 1x [**Battery Module**](https://www.hardwario.store/cz/p/battery-module)
-  * 1x [**Radio Dongle**](https://www.hardwario.store/cz/p/radio-dongle)
+  * 1x [**Core Module**](https://www.hardwario.store/cs/tower/core-module)
+  * 1x [**VOC Tag**](https://www.hardwario.store/cs/tower/voc-tag)
+  * 1x [**Battery Module**](https://www.hardwario.store/cs/tower/battery-module)
+  * 1x [**Radio Dongle**](https://www.hardwario.store/cs/tower/radio-dongle)
   
 * Volitelné komponenty
-  * 1x [**LCD Module**](https://www.hardwario.store/cz/p/lcd-module-bg)
-  * 1x [**Tag Module**](https://www.hardwario.store/cz/p/tag-module)
-  * 1x [**Temperature Tag**](https://www.hardwario.store/cz/p/temperature-tag)
-  * 1x [**Humidity Tag**](https://www.hardwario.store/cz/p/humidity-tag)
+  * 1x [**LCD Module**](https://www.hardwario.store/cs/tower/lcd-module-bg)
+  * 1x [**Tag Module**](https://www.hardwario.store/cs/tower/tag-module)
+  * 1x [**Temperature Tag**](https://www.hardwario.store/cs/tower/temperature-tag)
+  * 1x [**Humidity Tag**](https://www.hardwario.store/cs/tower/humidity-tag)
 
 * Jedna z následujících možností:
     * Nainstalovaný **HARDWARIO Playground** (doporučeno)
@@ -98,7 +98,7 @@ Zkontrolujte, že v modulu **Battery Module** zatím nejsou vložené baterie.
 
 ### Kompletní hardware
 
-Firmware také podporuje [**LCD Module**](https://www.hardwario.store/cz/p/lcd-module-bg), [**Tag Module**](https://www.hardwario.store/cz/p/tag-module), [**Temperature Tag**](https://www.hardwario.store/cz/p/temperature-tag) a [**Humidity Tag**](https://www.hardwario.store/cz/p/humidity-tag). Všechny hodnoty se zobrazují v přehledném grafu na displeji a zároveň se odesílají rádiovou sítí HARDWARIO do donglu [**Radio Dongle**](https://www.hardwario.store/cz/p/radio-dongle).
+Firmware také podporuje [**LCD Module**](https://www.hardwario.store/cs/tower/lcd-module-bg), [**Tag Module**](https://www.hardwario.store/cs/tower/tag-module), [**Temperature Tag**](https://www.hardwario.store/cs/tower/temperature-tag) a [**Humidity Tag**](https://www.hardwario.store/cs/tower/humidity-tag). Všechny hodnoty se zobrazují v přehledném grafu na displeji a zároveň se odesílají rádiovou sítí HARDWARIO do donglu [**Radio Dongle**](https://www.hardwario.store/cs/tower/radio-dongle).
 
 <div class="container">
   <div class="row">

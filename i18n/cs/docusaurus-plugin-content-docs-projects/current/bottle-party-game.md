@@ -12,7 +12,7 @@ Nastavte si Sadu Start tak, aby náhodně vybrala jednoho člena skupiny, ať u�
 
 V tomto projektu se naučíte nastavit krabičku tak, aby **náhodně vybrala jednoho člena** vaší skupiny. 😱
 
-Budete potřebovat **krabičku s tlačítkem** a **USB dongle**. Stačí vám tedy základní [Sada Start](https://www.hardwario.store/cz/p/start-set) od HARDWARIO.
+Budete potřebovat **krabičku s tlačítkem** a **USB dongle**. Stačí vám tedy základní [Sada Start](https://www.hardwario.store/cs/tower/start-set) od HARDWARIO.
 
 ## Rozjeďte to v Node-RED
 

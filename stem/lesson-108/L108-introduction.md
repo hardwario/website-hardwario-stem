@@ -13,9 +13,9 @@ Students build and program their own device from the Sensor Set. It counts the m
 
 * A computer with the [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases) application installed
 * A projector or large monitor
-* [Start Set](https://www.hardwario.store/p/start-set) from the HARDWARIO TOWER IoT kit (you will use its Radio Dongle)
-* [Sensor Set](https://www.hardwario.store/p/sensor-set) from the HARDWARIO TOWER IoT kit
+* [Start Set](https://www.hardwario.store/tower/start-set) from the HARDWARIO TOWER IoT kit (you will use its Radio Dongle)
+* [Sensor Set](https://www.hardwario.store/tower/sensor-set) from the HARDWARIO TOWER IoT kit
 * Pulse sensors:
-  * [LED Pulse Sensor](https://www.hardwario.store/p/led-pulse-sensor), or
-  * [Magnetic Pulse Sensor](https://www.hardwario.store/p/magnetic-pulse-sensor), or
+  * [LED Pulse Sensor](https://www.hardwario.store/accessories/led-pulse-sensor), or
+  * [Magnetic Pulse Sensor](https://www.hardwario.store/accessories/magnetic-pulse-sensor), or
   * Magnetic pulse sensor for water meters

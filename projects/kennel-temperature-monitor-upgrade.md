@@ -13,7 +13,7 @@ In this project, you will learn to set up the box to **send you a message when t
 
 You'll find the basic version of this project here: [A temperature watch for your furry watchman: check the temperature in your dog's kennel](/projects/kennel-temperature-monitor/).
 
-Once again, the basic HARDWARIO set is all you need: the [**Start Set**](https://www.hardwario.store/p/start-set/).
+Once again, the basic HARDWARIO set is all you need: the [**Start Set**](https://www.hardwario.store/tower/start-set).
 
 
 ## Prepare Node-RED

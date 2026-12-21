@@ -12,5 +12,5 @@ The goal of the **HARDWARIO TOWER IoT Kit** lesson is to show, within a single c
 
 * A computer with the [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases) application installed
 * A projector or large monitor
-* [Start Set](https://www.hardwario.store/p/start-set) from the HARDWARIO TOWER IoT kit
+* [Start Set](https://www.hardwario.store/tower/start-set) from the HARDWARIO TOWER IoT kit
 * Optionally, [other sets](https://www.hardwario.store/tower) from the HARDWARIO TOWER IoT kit

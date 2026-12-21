@@ -11,7 +11,7 @@ With this game, you and your friends won't get bored. Set up your Start Set to n
 
 In this project, you will learn to build a so-called **still position detector**, in other words a **motion detector**. 👈
 
-You only need a **box with a button** and a **Radio Dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/p/start-set/) is all you need.
+You only need a **box with a button** and a **Radio Dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/tower/start-set) is all you need.
 
 
 ## Download the new firmware

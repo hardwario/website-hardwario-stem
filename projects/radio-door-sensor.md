@@ -43,10 +43,10 @@ The enclosure can take a magnet, so it is easy to mount, and the sensor runs on 
 
 ## Requirements
 
-* [**Radio Dongle**](https://www.hardwario.store/p/radio-dongle)
-* [**Core Module**](https://www.hardwario.store/p/core-module)
-* [**Battery Module**](https://www.hardwario.store/p/battery-module)
-* [**Sensor Module**](https://www.hardwario.store/p/sensor-module)
+* [**Radio Dongle**](https://www.hardwario.store/tower/radio-dongle)
+* [**Core Module**](https://www.hardwario.store/tower/core-module)
+* [**Battery Module**](https://www.hardwario.store/tower/battery-module)
+* [**Sensor Module**](https://www.hardwario.store/tower/sensor-module)
 * **Magnetic Switch** \(SA-201-A for screw mounting, self-adhesive SA-203\)
 * A computer running **Windows**, **Linux** or **macOS**
 
@@ -67,7 +67,7 @@ Download the latest [HARDWARIO Playground](https://github.com/hardwario/hardwari
   </div>
 </div><br></br>
 
-Now make sure the modules run the latest firmware: flash both the [**Radio Dongle**](https://www.hardwario.store/p/radio-dongle) and the [**Core Module**](https://www.hardwario.store/p/core-module) of the remote node.
+Now make sure the modules run the latest firmware: flash both the [**Radio Dongle**](https://www.hardwario.store/tower/radio-dongle) and the [**Core Module**](https://www.hardwario.store/tower/core-module) of the remote node.
 
 ## Flash the Door Sensor Firmware
 
@@ -93,7 +93,7 @@ Disconnect the **Door Sensor** from your computer. Remove the batteries and leav
 
 #### Step 1: Connect the dongle
 
-Connect **only** the [Radio Dongle](https://www.hardwario.store/p/radio-dongle) to a USB port on your computer.
+Connect **only** the [Radio Dongle](https://www.hardwario.store/tower/radio-dongle) to a USB port on your computer.
 
 #### Step 2: Flash the firmware
 
@@ -107,7 +107,7 @@ In Playground, open the **Firmware** tab, select the `hardwario/twr-gateway-radi
 
 #### Step 3: Keep the dongle connected
 
-Leave the [**Radio Dongle**](https://www.hardwario.store/p/radio-dongle) connected to your computer.
+Leave the [**Radio Dongle**](https://www.hardwario.store/tower/radio-dongle) connected to your computer.
 
 ## Start the Gateway
 

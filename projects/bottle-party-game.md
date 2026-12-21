@@ -12,7 +12,7 @@ Set up your Start Set to pick one member of your group at random, whether at a p
 
 In this project, you will learn how to set up the box so that it **picks one member** of your group at random. 😱
 
-You will need **the box with the button** and the **USB dongle**, so the basic HARDWARIO [Start Set](https://www.hardwario.store/p/start-set) is all you need.
+You will need **the box with the button** and the **USB dongle**, so the basic HARDWARIO [Start Set](https://www.hardwario.store/tower/start-set) is all you need.
 
 ## Make it happen in Node-RED
 

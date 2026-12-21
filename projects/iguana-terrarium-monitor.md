@@ -12,7 +12,7 @@ Whether you keep an iguana, a turtle, a snake or a gecko, you want it to feel as
 
 In this project, you will learn to **measure four climate values and show them in charts**: temperature, humidity, illuminance and air pressure. As a reward, your green friends might tell you a few stories about their dinosaur ancestors. 🦖 Or something like that.
 
-If you already have the Start Set, you will also need the [Climate Module](https://www.hardwario.store/p/climate-module/). The [Clime Set](https://www.hardwario.store/p/clime-set) has **everything** you need.
+If you already have the Start Set, you will also need the [Climate Module](https://www.hardwario.store/tower/climate-module). The [Clime Set](https://www.hardwario.store/tower/clime-set) has **everything** you need.
 
 
 ## Prepare the box

@@ -12,6 +12,6 @@ The **IoT Light Monitor** lesson introduces students to the benefits of smart li
 
 * A computer with the [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases) application installed
 * A projector or large monitor
-* [Start Set](https://www.hardwario.store/p/start-set) from the HARDWARIO TOWER IoT kit
-* [Control Set](https://www.hardwario.store/p/control-set) from the HARDWARIO TOWER IoT kit
-* An [LED strip](https://www.hardwario.store/p/led-strip-rgbw-1m) with 144 LEDs
+* [Start Set](https://www.hardwario.store/tower/start-set) from the HARDWARIO TOWER IoT kit
+* [Control Set](https://www.hardwario.store/tower/control-set) from the HARDWARIO TOWER IoT kit
+* An [LED strip](https://www.hardwario.store/accessories/led-strip-rgbw-1m) with 144 LEDs

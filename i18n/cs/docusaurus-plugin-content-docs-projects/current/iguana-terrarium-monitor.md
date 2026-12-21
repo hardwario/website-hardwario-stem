@@ -13,7 +13,7 @@ Ať už máte doma leguána, želvu, hada nebo gekona, určitě chcete, aby se u
 
 S tímto projektem se naučíte **měřit čtyři klimatické veličiny a zobrazit je v grafech**: teplotu, vlhkost, osvětlenost a tlak vzduchu. Za odměnu vám možná vaši zelení kamarádi povyprávějí historky svých dinosauřích předků. 🦖 Nebo něco takového.
 
-Pokud máte Sadu Start, budete k ní potřebovat ještě [Climate Module](https://www.hardwario.store/cz/p/climate-module/). **Kompletní** výbavu najdete v [Sadě Clime](https://www.hardwario.store/cz/p/clime-set).
+Pokud máte Sadu Start, budete k ní potřebovat ještě [Climate Module](https://www.hardwario.store/cs/tower/climate-module). **Kompletní** výbavu najdete v [Sadě Clime](https://www.hardwario.store/cs/tower/clime-set).
 
 
 ## Připravte si krabičku

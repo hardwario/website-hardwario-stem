@@ -43,10 +43,10 @@ Krabičku můžete opatřit magnetem, takže ji snadno připevníte, a na bateri
 
 ## Požadavky
 
-* [**Radio Dongle**](https://www.hardwario.store/cz/p/radio-dongle)
-* [**Core Module**](https://www.hardwario.store/cz/p/core-module)
-* [**Battery Module**](https://www.hardwario.store/cz/p/battery-module)
-* [**Sensor Module**](https://www.hardwario.store/cz/p/sensor-module)
+* [**Radio Dongle**](https://www.hardwario.store/cs/tower/radio-dongle)
+* [**Core Module**](https://www.hardwario.store/cs/tower/core-module)
+* [**Battery Module**](https://www.hardwario.store/cs/tower/battery-module)
+* [**Sensor Module**](https://www.hardwario.store/cs/tower/sensor-module)
 * **Magnetický kontakt** \(SA-201-A k přišroubování, samolepicí SA-203\)
 * Budete potřebovat počítač s operačním systémem **Windows**, **Linux** nebo **macOS**.
 
@@ -67,7 +67,7 @@ Stáhněte si nejnovější verzi [HARDWARIO Playground](https://github.com/hard
   </div>
 </div><br></br>
 
-Teď nahrajte nejnovější firmware do donglu [**Radio Dongle**](https://www.hardwario.store/cz/p/radio-dongle) i do vzdáleného uzlu [**Core Module**](https://www.hardwario.store/cz/p/core-module).
+Teď nahrajte nejnovější firmware do donglu [**Radio Dongle**](https://www.hardwario.store/cs/tower/radio-dongle) i do vzdáleného uzlu [**Core Module**](https://www.hardwario.store/cs/tower/core-module).
 
 ## Nahrání firmwaru do dveřního senzoru
 
@@ -93,7 +93,7 @@ Odpojte **dveřní senzor** od počítače. Vyjměte baterie a nechte senzor bez
 
 #### Krok 1: Připojte dongle
 
-K USB portu počítače připojte **jen** [Radio Dongle](https://www.hardwario.store/cz/p/radio-dongle).
+K USB portu počítače připojte **jen** [Radio Dongle](https://www.hardwario.store/cs/tower/radio-dongle).
 
 #### Krok 2: Nahrajte firmware
 
@@ -107,7 +107,7 @@ V aplikaci Playground přejděte na záložku **Firmware**, vyberte firmware `ha
 
 #### Krok 3: Nechte dongle připojený
 
-Nechte [**Radio Dongle**](https://www.hardwario.store/cz/p/radio-dongle) připojený k počítači.
+Nechte [**Radio Dongle**](https://www.hardwario.store/cs/tower/radio-dongle) připojený k počítači.
 
 ## Spuštění brány
 

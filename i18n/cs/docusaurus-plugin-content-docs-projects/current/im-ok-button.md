@@ -11,7 +11,7 @@ Rodiče vám každý den volají, jestli už jste ze školy doma? Je to sice otr
 
 V tomto projektu se naučíte, **jak tlačítkem poslat zprávu do mobilu rodičů**. 👩👱
 
-Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte si se základní [**Sadou Start**](https://www.hardwario.store/cz/p/start-set) od HARDWARIO.
+Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte si se základní [**Sadou Start**](https://www.hardwario.store/cs/tower/start-set) od HARDWARIO.
 
 
 ## Rozjeďte to v Node-RED

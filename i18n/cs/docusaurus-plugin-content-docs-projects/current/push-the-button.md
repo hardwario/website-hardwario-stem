@@ -20,7 +20,7 @@ V tomto návodu vytvoříte jednoduchý projekt s tlačítkem, které vám po ka
 
 ## Sestavení hardwaru
 
-Budete potřebovat [Sadu Push](https://www.hardwario.store/cz/p/push-set) a [Radio Dongle](https://www.hardwario.store/cz/p/radio-dongle).
+Budete potřebovat [Sadu Push](https://www.hardwario.store/cs/tower/push-set) a [Radio Dongle](https://www.hardwario.store/cs/tower/radio-dongle).
 
 #### Krok 1: Sestavení
 
@@ -52,7 +52,7 @@ V tomto kroku spustíte aplikaci **Playground**. Ta spravuje Radio Dongle a tla�
   </div>
 </div>
 
-#### Krok 2: Připojte [Radio Dongle](https://www.hardwario.store/cz/p/radio-dongle) k počítači
+#### Krok 2: Připojte [Radio Dongle](https://www.hardwario.store/cs/tower/radio-dongle) k počítači
 
 <div class="container">
   <div class="row">

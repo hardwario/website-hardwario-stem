@@ -11,7 +11,7 @@ Even a mobile phone isn't perfect! Sometimes it lets you down and doesn't wake y
 
 In this project, you will learn **how to send a notification with a smart button**. 📩
 
-All you need is the basic HARDWARIO [**Start Set**](https://www.hardwario.store/p/start-set).
+All you need is the basic HARDWARIO [**Start Set**](https://www.hardwario.store/tower/start-set).
 
 
 ## Make it happen in Node-RED

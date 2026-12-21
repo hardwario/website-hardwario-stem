@@ -11,7 +11,7 @@ I mladí programátoři chtějí vědět, co je v budoucnu čeká. Krabička vá
 
 V tomto projektu se naučíte udělat z krabičky věšteckou kouli neboli **magic 8-ball**. ️🎱 Nastavíte ji tak, aby při zatřesení náhodně zvolila jednu z možností.
 
-Budete potřebovat **krabičku s tlačítkem a USB dongle**. Vystačíte si tedy se základní [**Sadou Start**](https://www.hardwario.store/cz/p/start-set) od HARDWARIO.
+Budete potřebovat **krabičku s tlačítkem a USB dongle**. Vystačíte si tedy se základní [**Sadou Start**](https://www.hardwario.store/cs/tower/start-set) od HARDWARIO.
 
 
 ## Rozjeďte to v Node-RED

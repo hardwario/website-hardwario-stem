@@ -14,7 +14,7 @@ import Image from '@theme/IdealImage';
 
 ### Popis experimentu
 
-Několik týmů studentů postaví ze stavebnice HARDWARIO vzorové sestavy. Jejich přehled najdete v [e-shopu](https://www.hardwario.store/cz/tower).
+Několik týmů studentů postaví ze stavebnice HARDWARIO vzorové sestavy. Jejich přehled najdete v [e-shopu](https://www.hardwario.store/cs/tower).
 
 ## Experiment 2: Tvoříme flow v aplikaci Playground {#experiment-2---tvoříme-flow-v-aplikaci-playground}
 

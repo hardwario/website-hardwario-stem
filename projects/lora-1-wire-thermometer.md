@@ -13,11 +13,11 @@ To receive the data, you can use The Things Network, a community network.
 
 ## What You Will Need
 
-* [Core Module](https://www.hardwario.store/p/core-module)
-* [LoRa Module](https://www.hardwario.store/p/lora-module)
-* [Mini Battery Module](https://www.hardwario.store/p/mini-battery-module)
-* [Sensor Module](https://www.hardwario.store/p/sensor-module)
-* [DS18B20 Temperature Sensor](https://www.hardwario.store/p/temperature-sensor-ds18b20-2m)
+* [Core Module](https://www.hardwario.store/tower/core-module)
+* [LoRa Module](https://www.hardwario.store/tower/lora-module)
+* [Mini Battery Module](https://www.hardwario.store/tower/mini-battery-module)
+* [Sensor Module](https://www.hardwario.store/tower/sensor-module)
+* [DS18B20 Temperature Sensor](https://www.hardwario.store/accessories/temperature-sensor-ds18b20-2m)
 
 ## Firmware Upload
 

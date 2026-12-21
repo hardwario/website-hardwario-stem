@@ -20,18 +20,18 @@ This guide walks you through the **Radio Smart LED Strip** project. You'll contr
 
 ### Requirements {#requirements}
 
-* Either the [Control Set](https://www.hardwario.store/p/control-set) or these individual components:
+* Either the [Control Set](https://www.hardwario.store/tower/control-set) or these individual components:
 
-  * 1x [Cover Module](https://www.hardwario.store/p/cover-module)
-  * 1x [Core Module](https://www.hardwario.store/p/core-module)
-  * 1x [Power Module](https://www.hardwario.store/p/power-module)
+  * 1x [Cover Module](https://www.hardwario.store/tower/cover-module)
+  * 1x [Core Module](https://www.hardwario.store/tower/core-module)
+  * 1x [Power Module](https://www.hardwario.store/tower/power-module)
   * 1x AC/DC adapter 5 V/4 A \(or a higher current rating\)
   * 1x 3D-printed enclosure BCE301
 
 * Other components:
-  * 1x [Radio Dongle](https://www.hardwario.store/p/radio-dongle) \(not included in the kit\)
-  * 1x [RGB or RGBW digital LED strip](https://www.hardwario.store/led-strips) \(not included in the kit\)
-  * [Micro USB cable](https://www.hardwario.store/p/usb2-0-cable-am-b) \(not included in the kit\)
+  * 1x [Radio Dongle](https://www.hardwario.store/tower/radio-dongle) \(not included in the kit\)
+  * 1x [RGB or RGBW digital LED strip](https://www.hardwario.store/accessories/led-strips) \(not included in the kit\)
+  * [Micro USB cable](https://www.hardwario.store/accessories/usb2-0-cable-am-b) \(not included in the kit\)
 
 * One of the following:
 

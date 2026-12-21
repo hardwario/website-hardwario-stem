@@ -13,11 +13,11 @@ K příjmu dat můžete použít komunitní síť The Things Network.
 
 ## Co budete potřebovat
 
-* [Core Module](https://www.hardwario.store/cz/p/core-module)
-* [LoRa Module](https://www.hardwario.store/cz/p/lora-module)
-* [Mini Battery Module](https://www.hardwario.store/cz/p/mini-battery-module)
-* [Sensor Module](https://www.hardwario.store/cz/p/sensor-module)
-* [Teplotní senzor DS18B20](https://www.hardwario.store/cz/p/temperature-sensor-ds18b20-2m)
+* [Core Module](https://www.hardwario.store/cs/tower/core-module)
+* [LoRa Module](https://www.hardwario.store/cs/tower/lora-module)
+* [Mini Battery Module](https://www.hardwario.store/cs/tower/mini-battery-module)
+* [Sensor Module](https://www.hardwario.store/cs/tower/sensor-module)
+* [Teplotní senzor DS18B20](https://www.hardwario.store/cs/accessories/temperature-sensor-ds18b20-2m)
 
 ## Nahrání firmwaru
 

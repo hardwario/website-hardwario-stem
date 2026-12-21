@@ -12,7 +12,7 @@ Santa is a very secretive character, but with IoT you can catch him right in the
 
 In this project, you will learn how to **detect movement in another room**. That way you can find out whether it's Santa, Baby Jesus, Grandfather Frost or someone else entirely who visits your home. 😲
 
-If you have the Start Set, you'll also need the [PIR Module](https://www.hardwario.store/p/pir-module/). The [Motion Set](https://www.hardwario.store/p/motion-set) contains **everything you need**.
+If you have the Start Set, you'll also need the [PIR Module](https://www.hardwario.store/tower/pir-module). The [Motion Set](https://www.hardwario.store/tower/motion-set) contains **everything you need**.
 
 
 ## Prepare the box

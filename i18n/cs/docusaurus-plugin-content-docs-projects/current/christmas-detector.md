@@ -11,7 +11,7 @@ Ježíšek je nesmírně tajemná bytost, ale s IoT ho můžete načapat přímo
 
 V tomto projektu se naučíte **zaznamenat pohyb ve vzdálené místnosti**. Díky tomu si můžete ověřit, jestli k vám domů chodí Santa, Ježíšek, Děda Mráz, nebo někdo úplně jiný. 😲
 
-Pokud máte Sadu Start, budete k ní potřebovat ještě [PIR Module](https://www.hardwario.store/cz/p/pir-module). **Kompletní výbavu** najdete v [Sadě Motion](https://www.hardwario.store/cz/p/motion-set).
+Pokud máte Sadu Start, budete k ní potřebovat ještě [PIR Module](https://www.hardwario.store/cs/tower/pir-module). **Kompletní výbavu** najdete v [Sadě Motion](https://www.hardwario.store/cs/tower/motion-set).
 
 
 ## Připravte si krabičku

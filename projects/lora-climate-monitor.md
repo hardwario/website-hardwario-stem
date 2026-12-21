@@ -12,10 +12,10 @@ To receive the data, you can use The Things Network, a community network.
 
 ## What You Will Need
 
-* [Core Module](https://www.hardwario.store/p/core-module)
-* [LoRa Module](https://www.hardwario.store/p/lora-module)
-* [Mini Battery Module](https://www.hardwario.store/p/mini-battery-module)
-* [Climate Module](https://www.hardwario.store/p/climate-module)
+* [Core Module](https://www.hardwario.store/tower/core-module)
+* [LoRa Module](https://www.hardwario.store/tower/lora-module)
+* [Mini Battery Module](https://www.hardwario.store/tower/mini-battery-module)
+* [Climate Module](https://www.hardwario.store/tower/climate-module)
 
 ## Firmware Upload
 

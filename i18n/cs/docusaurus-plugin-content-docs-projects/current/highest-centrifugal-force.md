@@ -11,7 +11,7 @@ Pamatujete si ještě na káču? Možná jste měli dřevěnou nebo plastovou, a
 
 V tomto projektu se naučíte **měřit rychlé otáčení krabičky**. 👈
 
-Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte si tedy se základní [**Sadou Start**](https://www.hardwario.store/cz/p/start-set) od HARDWARIO.
+Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte si tedy se základní [**Sadou Start**](https://www.hardwario.store/cs/tower/start-set) od HARDWARIO.
 
 
 ## Stáhněte si nový firmware

@@ -14,7 +14,7 @@ In this project, you will learn how to **set different messages for different ti
 
 You'll find the basic version of the project here: [Build an IoT button your mum can use to call you for dinner](/projects/button-for-parents/).
 
-You will need the **box with a button** and the **USB dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/p/start-set/) is all you need.
+You will need the **box with a button** and the **USB dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/tower/start-set) is all you need.
 
 
 ## Prepare Node-RED

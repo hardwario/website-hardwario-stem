@@ -11,7 +11,7 @@ You know the feeling: you're deep in a game or listening to loud music, and when
 
 In this project, you will learn **how to send a message to a phone with a button**, from anywhere in the house. 👌
 
-You will need the **box with a button** and the **USB dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/p/start-set/) is all you need.
+You will need the **box with a button** and the **USB dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/tower/start-set) is all you need.
 
 
 ## Get it started in Node-RED

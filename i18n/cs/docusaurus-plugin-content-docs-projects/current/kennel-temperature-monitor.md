@@ -9,7 +9,7 @@ description: "Monitor teploty psí boudy se Sadou Start: teplotu zobrazíte v gr
 Zima, že by ani psa nevyhnal? Hlídejte teplotní pohodlí svého nejlepšího přítele a sledujte teplotu v jeho boudě. 🐶
 
 
-S tímto projektem se naučíte **měřit teplotu pomocí IoT a zobrazit ji v grafu**. Stačí vám základní sada HARDWARIO, tedy [**Sada Start**](https://www.hardwario.store/cz/p/start-set/). Pes se vám možná odvděčí tím, že nadělá méně nepořádku. Nebo tak nějak. 🐩
+S tímto projektem se naučíte **měřit teplotu pomocí IoT a zobrazit ji v grafu**. Stačí vám základní sada HARDWARIO, tedy [**Sada Start**](https://www.hardwario.store/cs/tower/start-set). Pes se vám možná odvděčí tím, že nadělá méně nepořádku. Nebo tak nějak. 🐩
 
 
 ## Připravte si krabičku

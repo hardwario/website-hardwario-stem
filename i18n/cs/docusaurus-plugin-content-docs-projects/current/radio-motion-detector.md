@@ -19,11 +19,11 @@ Tento návod vás provede projektem **Bezdrátový detektor pohybu**. S detektor
 
 ## Požadavky
 
-* Buď [**Sada Motion**](https://www.hardwario.store/cz/p/motion-set), nebo jednotlivé komponenty:
-  * 1x [**PIR Module**](https://www.hardwario.store/cz/p/pir-module)
-  * 1x [**Core Module**](https://www.hardwario.store/cz/p/core-module)
-  * 1x [**Mini Battery Module**](https://www.hardwario.store/cz/p/mini-battery-module)
-  * 1x [**Radio Dongle**](https://www.hardwario.store/cz/p/radio-dongle)
+* Buď [**Sada Motion**](https://www.hardwario.store/cs/tower/motion-set), nebo jednotlivé komponenty:
+  * 1x [**PIR Module**](https://www.hardwario.store/cs/tower/pir-module)
+  * 1x [**Core Module**](https://www.hardwario.store/cs/tower/core-module)
+  * 1x [**Mini Battery Module**](https://www.hardwario.store/cs/tower/mini-battery-module)
+  * 1x [**Radio Dongle**](https://www.hardwario.store/cs/tower/radio-dongle)
   
 * Jedna z následujících možností:
 
@@ -205,7 +205,7 @@ Pokud máte vhodnou krabičku, můžete do ní sestavu vložit.
 
 :::info
 
-Krabičky pro sestavy TOWER najdete v e-shopu v kategorii [**Krabičky**](https://www.hardwario.store/cz/enclosures).
+Krabičky pro sestavy TOWER najdete v e-shopu v kategorii [**Krabičky**](https://www.hardwario.store/cs/accessories/enclosures).
 
 :::
 

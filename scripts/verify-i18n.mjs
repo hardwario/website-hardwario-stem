@@ -66,7 +66,7 @@ function linkTargets(text, fileDir) {
 /**
  * A translated page may link to the same thing in its own language, so these
  * differences are not drift and are folded away before comparing:
- * - the store's Czech storefront (www.hardwario.store/cz/…; it has /cz/ and /de/ only),
+ * - the store's page in the locale (www.hardwario.store/cs/…),
  * - www.hardwario.com's page in the locale (/cs/…),
  * - a Wikipedia article in the reader's language (the title is localized too, so any
  *   Wikipedia link stands for any other),
@@ -75,7 +75,7 @@ function linkTargets(text, fileDir) {
  */
 function sameTarget(url, locale) {
   let u = url
-    .replace(new RegExp(`^(https://www\\.hardwario\\.store)/(?:cz|de)(?=[/?#]|$)`), '$1')
+    .replace(new RegExp(`^(https://www\\.hardwario\\.store)/${locale}(?=[/?#]|$)`), '$1')
     .replace(new RegExp(`^(https://www\\.hardwario\\.com)/${locale}(?=[/?#]|$)`), '$1')
     .replace(new RegExp(`^/${locale}(?=/)`), '');
   if (/^https?:\/\/[a-z-]+\.(?:m\.)?wikipedia\.org\/wiki\//i.test(u)) return 'wikipedia';

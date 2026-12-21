@@ -11,7 +11,7 @@ Ani mobilní telefon není neomylný! Občas vás může zradit a nevzbudit. Kdy
 
 V tomto projektu se naučíte, **jak chytrým tlačítkem odeslat oznámení**. 📩
 
-Stačí vám k tomu základní [**Sada Start**](https://www.hardwario.store/cz/p/start-set) od HARDWARIO.
+Stačí vám k tomu základní [**Sada Start**](https://www.hardwario.store/cs/tower/start-set) od HARDWARIO.
 
 
 ## Rozjeďte to v Node-RED

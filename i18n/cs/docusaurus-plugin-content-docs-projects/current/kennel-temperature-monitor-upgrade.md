@@ -13,7 +13,7 @@ S tímto projektem se naučíte nastavit krabičku tak, aby vám **poslala zprá
 
 Základní verzi tohoto projektu najdete tady: [Hlídač teploty pro chlupatého hlídače: kontrolujte teplotu v boudě svého psa](/cs/projects/kennel-temperature-monitor/).
 
-I tentokrát vám postačí základní sada HARDWARIO, tedy [**Sada Start**](https://www.hardwario.store/cz/p/start-set).
+I tentokrát vám postačí základní sada HARDWARIO, tedy [**Sada Start**](https://www.hardwario.store/cs/tower/start-set).
 
 
 ## Připravte si Node-RED

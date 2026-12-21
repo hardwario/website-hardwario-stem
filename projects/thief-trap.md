@@ -11,7 +11,7 @@ Does your younger brother sneak into your room? Going on vacation and worried so
 
 In this project, you will learn to build a **detector that alerts your phone when someone else is in your room**. 👁️
 
-If you already have the Start Set, you will also need the [**PIR Module**](https://www.hardwario.store/p/pir-module/). The [Motion Set](https://www.hardwario.store/p/motion-set) has everything you need.
+If you already have the Start Set, you will also need the [**PIR Module**](https://www.hardwario.store/tower/pir-module). The [Motion Set](https://www.hardwario.store/tower/motion-set) has everything you need.
 
 
 ## Download the new firmware

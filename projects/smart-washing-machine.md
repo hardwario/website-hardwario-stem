@@ -11,7 +11,7 @@ Raise your family washing machine's IQ. 🤖 With the IoT box, you'll program a 
 
 In this project, you will learn to **set up the box to recognize when the washing machine has finished** and **send a notification to a phone**. 📱 👈
 
-You only need a **box with a button** and a **Radio Dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/p/start-set/) is all you need.
+You only need a **box with a button** and a **Radio Dongle**, so the basic HARDWARIO [**Start Set**](https://www.hardwario.store/tower/start-set) is all you need.
 
 
 ## Download the new firmware
