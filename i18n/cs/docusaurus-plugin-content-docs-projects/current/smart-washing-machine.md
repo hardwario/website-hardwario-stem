@@ -145,4 +145,4 @@ Nastavení potvrďte tlačítkem **Add**.
 2. **Krabička pozná, že pračka doprala**, protože se přestala otřásat, a pošle o tom zprávu mámě nebo tátovi na mobil.
 Paráda, ne? A rázem žijete v **chytré domácnosti**! 🤡
 
-![Notifikace v mobilu](./img/smart-washing-machine/blynk-notification.jpg)
+![Notifikace v mobilu](./img/smart-washing-machine/blynk-notification.webp)

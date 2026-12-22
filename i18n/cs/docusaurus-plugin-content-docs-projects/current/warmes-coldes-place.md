@@ -72,7 +72,7 @@ Pokud ho ještě nemáte, založte si z vytvořené šablony zařízení: v sekc
 
 Hned po přihlášení uvidíte vytvořené zařízení:
 
-![Seznam zařízení v aplikaci Blynk IoT se zvýrazněným zařízením HARDWARIO device](./img/warmes-coldes-place/blynk-2.png)
+![Seznam zařízení v aplikaci Blynk IoT se zvýrazněným zařízením HARDWARIO device](./img/warmes-coldes-place/blynk-2.webp)
 
 Klepněte na něj. Teď nastavíme dashboard, na kterém se bude zobrazovat naměřená hodnota:
 
@@ -86,7 +86,7 @@ Klepněte na něj. Teď nastavíme dashboard, na kterém se bude zobrazovat nam�
 
 3. Klepnutím na přidaný widget otevřete jeho nastavení. Nejdůležitější je vybrat ***Datastream*** ze své šablony pro zvolený virtuální pin. Můžete také doplnit název a změnit barvu.
 
-![Nastavení widgetu Gauge v aplikaci Blynk IoT](./img/warmes-coldes-place/blynk-temperature.png)
+![Nastavení widgetu Gauge v aplikaci Blynk IoT](./img/warmes-coldes-place/blynk-temperature.webp)
 
 4. Aplikace je hotová. Teď do ní začneme posílat data. 💪
 
@@ -98,7 +98,7 @@ Klepněte na něj. Teď nastavíme dashboard, na kterém se bude zobrazovat nam�
 
 2. Uzel otevřete dvojklikem. Vedle pole **Connection** uvidíte **malou tužku**. Klikněte na ni a otevře se nové okno. Do pole **Url** vložte `blynk.cloud` a do polí **Auth Token** a **Template ID** zkopírujte hodnoty z webové aplikace Blynk na počítači: Auth Token najdete na záložce **Device Info** zařízení, Template ID v detailu šablony.
 
-![Nastavení připojení k Blynku v Node-RED](./img/warmes-coldes-place/playground-1.png)
+![Nastavení připojení k Blynku v Node-RED](./img/warmes-coldes-place/playground-1.webp)
 
 Nastavení potvrďte tlačítkem **Add**. Z uzlu ale ještě neodcházejte. 👈
 

@@ -76,7 +76,7 @@ Copy and import this **soil sensor flow**:
 
 <div class="container">
   <div class="row">
-    <Image img={require('./stem-import-nodes.png')} alt="Import nodes dialog: paste the flow JSON into the Clipboard field and click Import"/>
+    <Image img={require('./stem-import-nodes.webp')} alt="Import nodes dialog: paste the flow JSON into the Clipboard field and click Import"/>
   </div>
 </div>
 

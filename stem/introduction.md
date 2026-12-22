@@ -23,7 +23,7 @@ HARDWARIO offers carefully prepared lessons for active STEM learning with a cons
 
 <div class="container">
   <div class="row">
-    <Image img={require('./stem-education-overview.png')} alt="Four-stage active STEM learning cycle: realise, experiment, apply, and reflect around an IoT device"/>
+    <Image img={require('./stem-education-overview.webp')} alt="Four-stage active STEM learning cycle: realise, experiment, apply, and reflect around an IoT device"/>
   </div>
 </div>
 

@@ -72,7 +72,7 @@ Download the **Blynk IoT app** to your phone from the [App Store](https://apps.a
 
 Right after signing in, you'll see the device you created:
 
-![Blynk IoT app device list with the HARDWARIO device highlighted](./img/warmes-coldes-place/blynk-2.png)
+![Blynk IoT app device list with the HARDWARIO device highlighted](./img/warmes-coldes-place/blynk-2.webp)
 
 Tap it. Now let's set up the dashboard that will show the measured value:
 
@@ -86,7 +86,7 @@ Tap it. Now let's set up the dashboard that will show the measured value:
 
 3. Tap the added widget to open its settings. The most important thing is to choose the ***Datastream*** from your template for the virtual pin you picked. You can also add a name and change the color.
 
-![Gauge widget settings in the Blynk IoT app](./img/warmes-coldes-place/blynk-temperature.png)
+![Gauge widget settings in the Blynk IoT app](./img/warmes-coldes-place/blynk-temperature.webp)
 
 4. Your app is ready. Now let's start sending data to it. 💪
 
@@ -98,7 +98,7 @@ Tap it. Now let's set up the dashboard that will show the measured value:
 
 2. Double-click the node to open it. Next to **Connection** you'll see **a small pencil**. Click it and a new window opens. In the **Url** field, enter `blynk.cloud`. Into the **Auth Token** and **Template ID** fields, copy the values from the Blynk web app on your computer: the Auth Token is on the device's **Device Info** tab, the Template ID in the template details.
 
-![Blynk connection settings in Node-RED](./img/warmes-coldes-place/playground-1.png)
+![Blynk connection settings in Node-RED](./img/warmes-coldes-place/playground-1.webp)
 
 Confirm the settings with **Add**. But don't leave the node just yet. 👈
 

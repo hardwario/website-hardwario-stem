@@ -145,4 +145,4 @@ Confirm the settings with **Add**.
 2. **The box recognizes when the washing machine has finished**, because it stops shaking, and sends a message to your mom's or dad's phone.
 Cool, right? Suddenly you're **living in a smart home**! 🤡
 
-![Notification on the phone](./img/smart-washing-machine/blynk-notification.jpg)
+![Notification on the phone](./img/smart-washing-machine/blynk-notification.webp)

@@ -76,7 +76,7 @@ Zkopírujte a importujte tento **flow pro půdní senzor**:
 
 <div class="container">
   <div class="row">
-    <Image img={require('./stem-import-nodes.png')} alt="Dialog Import nodes: vložte JSON flow do pole Clipboard a klikněte na Import"/>
+    <Image img={require('./stem-import-nodes.webp')} alt="Dialog Import nodes: vložte JSON flow do pole Clipboard a klikněte na Import"/>
   </div>
 </div>
 

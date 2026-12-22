@@ -131,7 +131,7 @@ Pokud ho ještě nemáte, založte si z vytvořené šablony zařízení: v sekc
 3. Do pole **Url** vložte ``blynk.cloud``.
 4. Do polí **Auth Token** a **Template ID** zkopírujte hodnoty z webové aplikace Blynk na počítači: Auth Token najdete na záložce **Device Info** zařízení, Template ID v detailu šablony.
 
-![Uzel Blynk v Node-RED](./img/button-for-parents/playground-1.png "Uzel Blynk v Node-RED")
+![Uzel Blynk v Node-RED](./img/button-for-parents/playground-1.webp "Uzel Blynk v Node-RED")
 
 5. Nastavení potvrďte tlačítkem **Add**.
 
