@@ -142,7 +142,7 @@ Nastavení potvrďte tlačítkem **Add**.
 
 1. Stiskněte tlačítko. Rodičům v mobilu **vyskočí zpráva**. 💪
 
-![Get Notification on Phone](./img/im-ok-button/notification.png)
+![Get Notification on Phone](./img/im-ok-button/notification.webp)
 
 
 2. Rodiče si o vás budou myslet, že máte talent, a vy si navíc ušetříte jejich každodenní telefonáty. 🎉 **A to je prostě tak chytré, až je to IoT.** 🕺
