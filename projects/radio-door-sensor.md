@@ -71,11 +71,11 @@ Now make sure the modules run the latest firmware: flash both the [**Radio Dongl
 
 ## Flash the Door Sensor Firmware
 
-#### Step 1: Connect the sensor
+### Step 1: Connect the sensor
 
 **Connect only** the Door Sensor to a USB port on your computer.
 
-#### Step 2: Flash the firmware
+### Step 2: Flash the firmware
 
 In Playground, open the **Firmware** tab, select the `hardwario/twr-radio-door-sensor` firmware (it is listed after you tick **Show all**), choose the device's serial port under **Device** and click **FLASH FIRMWARE**.
 
@@ -85,17 +85,17 @@ In Playground, open the **Firmware** tab, select the `hardwario/twr-radio-door-s
   </div>
 </div>
 
-#### Step 3: Disconnect the sensor
+### Step 3: Disconnect the sensor
 
 Disconnect the **Door Sensor** from your computer. Remove the batteries and leave the sensor unpowered until you pair it.
 
 ## Flash the Radio Dongle Firmware
 
-#### Step 1: Connect the dongle
+### Step 1: Connect the dongle
 
 Connect **only** the [Radio Dongle](https://www.hardwario.store/tower/radio-dongle) to a USB port on your computer.
 
-#### Step 2: Flash the firmware
+### Step 2: Flash the firmware
 
 In Playground, open the **Firmware** tab, select the `hardwario/twr-gateway-radio-dongle` firmware, choose the device's serial port under **Device** and click **FLASH FIRMWARE**.
 
@@ -105,7 +105,7 @@ In Playground, open the **Firmware** tab, select the `hardwario/twr-gateway-radi
   </div>
 </div>
 
-#### Step 3: Keep the dongle connected
+### Step 3: Keep the dongle connected
 
 Leave the [**Radio Dongle**](https://www.hardwario.store/tower/radio-dongle) connected to your computer.
 
@@ -122,7 +122,7 @@ In the bottom-left corner, click **Gateway** and select the device's serial port
 
 ## Pair the Radio Door Sensor
 
-#### Step 1: Start pairing
+### Step 1: Start pairing
 
 On the **Radio** tab, click the **Pairing start** button.
 
@@ -132,11 +132,11 @@ On the **Radio** tab, click the **Pairing start** button.
   </div>
 </div>
 
-#### Step 2: Put the Door Sensor into pairing mode
+### Step 2: Put the Door Sensor into pairing mode
 
 Now insert the batteries into the Door Sensor. The remote module sends the pairing command every time you insert batteries.
 
-#### Step 3: Stop pairing
+### Step 3: Stop pairing
 
 Click **Pairing stop** to end pairing.
 
@@ -148,11 +148,11 @@ Click **Pairing stop** to end pairing.
 
 ## Test the Door Sensor
 
-#### Step 1: Switch to the **MQTT** tab and subscribe to the `#` topic
+### Step 1: Switch to the **MQTT** tab and subscribe to the `#` topic
 
-#### Step 2: Move the magnet to the sensor and away again. MQTT messages should appear in the top window
+### Step 2: Move the magnet to the sensor and away again. MQTT messages should appear in the top window
 
-#### Step 3: A button press and a temperature change send messages too. Try it!
+### Step 3: A button press and a temperature change send messages too. Try it!
 
 <div class="container">
   <div class="row">
@@ -170,7 +170,7 @@ Great! You have built a radio network that receives events and temperature readi
 
 In this section, we'll create an **Applet** in the **IFTTT** service. An **Applet** is a rule that responds to an event with an action.
 
-#### Step 1: Open a web browser and go to [**IFTTT**](https://ifttt.com/)
+### Step 1: Open a web browser and go to [**IFTTT**](https://ifttt.com/)
 
 <div class="container">
   <div class="row">
@@ -178,7 +178,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 2: Sign in to IFTTT. You can also sign up with your Google or Facebook account
+### Step 2: Sign in to IFTTT. You can also sign up with your Google or Facebook account
 
 <div class="container">
   <div class="row">
@@ -186,7 +186,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 3: Go to **My Applets** in the menu and click the **New Applet** button
+### Step 3: Go to **My Applets** in the menu and click the **New Applet** button
 
 <div class="container">
   <div class="row">
@@ -194,7 +194,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 4: Click **+this** in the `if this then that` sentence
+### Step 4: Click **+this** in the `if this then that` sentence
 
 <div class="container">
   <div class="row">
@@ -202,7 +202,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 5: Search for the **Webhooks** service and select it
+### Step 5: Search for the **Webhooks** service and select it
 
 <div class="container">
   <div class="row">
@@ -210,7 +210,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 6: Click **Receive a web request**
+### Step 6: Click **Receive a web request**
 
 <div class="container">
   <div class="row">
@@ -218,7 +218,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 7: Type `door` in the **Event Name** field and click **Create Trigger**
+### Step 7: Type `door` in the **Event Name** field and click **Create Trigger**
 
 <div class="container">
   <div class="row">
@@ -226,7 +226,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 8: Click **+that** in the `if this then that` sentence
+### Step 8: Click **+that** in the `if this then that` sentence
 
 <div class="container">
   <div class="row">
@@ -234,7 +234,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 9: Search for the **Notifications** action service and select it
+### Step 9: Search for the **Notifications** action service and select it
 
 <div class="container">
   <div class="row">
@@ -242,7 +242,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 10: Click **Send a notification from the IFTTT app**
+### Step 10: Click **Send a notification from the IFTTT app**
 
 <div class="container">
   <div class="row">
@@ -250,7 +250,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 11: Enter the text `Door Sensor Alarm at {{OccurredAt}} !` in the **Notification** field and click the **Create action** button
+### Step 11: Enter the text `Door Sensor Alarm at {{OccurredAt}} !` in the **Notification** field and click the **Create action** button
 
 <div class="container">
   <div class="row">
@@ -258,7 +258,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 12: Click the **Finish** button
+### Step 12: Click the **Finish** button
 
 <div class="container">
   <div class="row">
@@ -266,7 +266,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 13: Click the **Webhooks** button
+### Step 13: Click the **Webhooks** button
 
 <div class="container">
   <div class="row">
@@ -274,7 +274,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 14: Click the **Documentation** button
+### Step 14: Click the **Documentation** button
 
 <div class="container">
   <div class="row">
@@ -282,7 +282,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 15: This is your notification key. **Keep this page open; you'll copy the key into Node-RED later:**
+### Step 15: This is your notification key. **Keep this page open; you'll copy the key into Node-RED later:**
 
 <div class="container">
   <div class="row">
@@ -290,7 +290,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 16: Install the **IFTTT** app on your smartphone and sign in with the account you used to create the applet. When the app asks, allow push notifications
+### Step 16: Install the **IFTTT** app on your smartphone and sign in with the account you used to create the applet. When the app asks, allow push notifications
 
 :::success
 
@@ -302,7 +302,7 @@ You now have a working notification **Applet** in the **IFTTT** service.
 
 To use IFTTT in Node-RED, install a simple plugin that sends notifications.
 
-#### Step 1: Open the **Node-RED** tab (**Functions** in newer Playground versions), then click the menu in the top-right corner and select **Manage palette**
+### Step 1: Open the **Node-RED** tab (**Functions** in newer Playground versions), then click the menu in the top-right corner and select **Manage palette**
 
 
 <div class="container">
@@ -311,7 +311,7 @@ To use IFTTT in Node-RED, install a simple plugin that sends notifications.
   </div>
 </div>
 
-#### **Step 2:** Switch to the **Install** tab, search for `ifttt` and click **install**. In the pop-up window, click **Install** again
+### **Step 2:** Switch to the **Install** tab, search for `ifttt` and click **install**. In the pop-up window, click **Install** again
 
 <div class="container">
   <div class="row">
@@ -319,7 +319,7 @@ To use IFTTT in Node-RED, install a simple plugin that sends notifications.
   </div>
 </div>
 
-#### Step 3: After installation, a confirmation shows that new nodes have been added to Node-RED
+### Step 3: After installation, a confirmation shows that new nodes have been added to Node-RED
 
 <div class="container">
   <div class="row">
@@ -335,13 +335,13 @@ Great! With the IFTTT plugin, Node-RED can send notifications straight to your p
 
 ## Import the Notification Flow into Node-RED
 
-#### Step 1: Copy the text below to the clipboard
+### Step 1: Copy the text below to the clipboard
 
 ```text
 [{"id":"5ca15197.aef91","type":"mqtt in","z":"49c6b66c.16eaf8","name":"","topic":"node/door-sensor:0/door-sensor/a/state","qos":"2","broker":"67b8de4a.029d3","x":210,"y":100,"wires":[["ccd36bb4.eccae8"]]},{"id":"ccd36bb4.eccae8","type":"switch","z":"49c6b66c.16eaf8","name":"","property":"payload","propertyType":"msg","rules":[{"t":"eq","v":"false","vt":"str"}],"checkall":"true","repair":false,"outputs":1,"x":210,"y":220,"wires":[["6cb9da01.6abab4"]]},{"id":"6cb9da01.6abab4","type":"ifttt out","z":"49c6b66c.16eaf8","eventName":"door","key":"","x":210,"y":320,"wires":[]},{"id":"67b8de4a.029d3","type":"mqtt-broker","z":"","broker":"127.0.0.1","port":"1883","clientid":"","usetls":false,"compatmode":true,"keepalive":"60","cleansession":true,"birthTopic":"","birthQos":"0","birthPayload":"","willTopic":"","willQos":"0","willPayload":""}]
 ```
 
-#### Step 2: Click the **menu** in the top right, then select **Import** and **Clipboard**
+### Step 2: Click the **menu** in the top right, then select **Import** and **Clipboard**
 
 <div class="container">
   <div class="row">
@@ -349,7 +349,7 @@ Great! With the IFTTT plugin, Node-RED can send notifications straight to your p
   </div>
 </div>
 
-#### **Step 3:** Paste the text from the clipboard into the text box and click **Import**
+### **Step 3:** Paste the text from the clipboard into the text box and click **Import**
 
 <div class="container">
   <div class="row">
@@ -359,7 +359,7 @@ Great! With the IFTTT plugin, Node-RED can send notifications straight to your p
 
 ## Set the IFTTT Key
 
-#### **Step 1:** The flow is imported; now fill in your own **IFTTT key**. Double-click the **IFTTT** node
+### **Step 1:** The flow is imported; now fill in your own **IFTTT key**. Double-click the **IFTTT** node
 
 <div class="container">
   <div class="row">
@@ -367,7 +367,7 @@ Great! With the IFTTT plugin, Node-RED can send notifications straight to your p
   </div>
 </div>
 
-#### Step 2: Click the **pencil icon** and **paste the key** from the last step of the IFTTT Integration section. Check that **Event name** is set to **door**, then click **Done**
+### Step 2: Click the **pencil icon** and **paste the key** from the last step of the IFTTT Integration section. Check that **Event name** is set to **door**, then click **Done**
 
 <div class="container">
   <div class="row">
@@ -377,7 +377,7 @@ Great! With the IFTTT plugin, Node-RED can send notifications straight to your p
 
 ## Run and Test the Flow
 
-#### **Step 1:** Every time you change the flow, you have to click **Deploy** in the top-right corner. **Do that now:**
+### **Step 1:** Every time you change the flow, you have to click **Deploy** in the top-right corner. **Do that now:**
 
 <div class="container">
   <div class="row">
@@ -385,7 +385,7 @@ Great! With the IFTTT plugin, Node-RED can send notifications straight to your p
   </div>
 </div>
 
-#### **Step 2:** Move the magnet to the magnetic switch of your Radio Door Sensor and away again. An IFTTT notification should arrive within a few seconds!
+### **Step 2:** Move the magnet to the magnetic switch of your Radio Door Sensor and away again. An IFTTT notification should arrive within a few seconds!
 
 The **debug** tab on the right shows "true" and "false" messages, and on **false** a green **Sent!** flag briefly appears next to the IFTTT node.
 

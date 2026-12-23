@@ -132,13 +132,13 @@ Pokud používáte nový **HARDWARIO Playground**, použijte místo adresy [**ht
 
 :::
 
-#### Krok 1: Otevřete **Node-RED** ve webovém prohlížeči
+### Krok 1: Otevřete **Node-RED** ve webovém prohlížeči
 
 [http://localhost:1880/](http://localhost:1880/)
 
-#### Krok 2: Měli byste vidět prázdnou pracovní plochu **Flow 1**
+### Krok 2: Měli byste vidět prázdnou pracovní plochu **Flow 1**
 
-#### Krok 3: Vložte do flow následující úryvek (pomocí **Menu >> Import**) a klikněte na záložku **Flow 1**:
+### Krok 3: Vložte do flow následující úryvek (pomocí **Menu >> Import**) a klikněte na záložku **Flow 1**:
 
 ```text
 [{"id":"2fc604fc.3b6abc","type":"inject","z":"dfc861b.b2a02a","name":"List all gateways","topic":"gateway/all/info/get","payload":"","payloadType":"str","repeat":"","crontab":"","once":false,"x":560,"y":460,"wires":[["a2c10833.24d5d8"]]},{"id":"1e4502b8.2f63fd","type":"inject","z":"dfc861b.b2a02a","name":"Start node pairing","topic":"gateway/usb-dongle/pairing-mode/start","payload":"","payloadType":"str","repeat":"","crontab":"","once":false,"x":570,"y":580,"wires":[["795ff5a7.8e266c"]]},{"id":"3d844ce2.932864","type":"inject","z":"dfc861b.b2a02a","name":"Stop node pairing","topic":"gateway/usb-dongle/pairing-mode/stop","payload":"","payloadType":"str","repeat":"","crontab":"","once":false,"x":560,"y":640,"wires":[["5967c452.c838bc"]]},{"id":"f202b253.2705b","type":"inject","z":"dfc861b.b2a02a","name":"List paired nodes","topic":"gateway/usb-dongle/nodes/get","payload":"","payloadType":"str","repeat":"","crontab":"","once":false,"x":560,"y":520,"wires":[["f0aca138.0b2c3"]]},{"id":"349f02fd.890f6e","type":"inject","z":"dfc861b.b2a02a","name":"Unpair all nodes","topic":"gateway/usb-dongle/nodes/purge","payload":"","payloadType":"str","repeat":"","crontab":"","once":false,"x":560,"y":700,"wires":[["2f1c5bb6.53d6f4"]]},{"id":"cf61d75d.4ad8f8","type":"mqtt in","z":"dfc861b.b2a02a","name":"","topic":"#","qos":"2","broker":"67b8de4a.029d3","x":530,"y":400,"wires":[["a5cb0658.f5d658"]]},{"id":"a5cb0658.f5d658","type":"debug","z":"dfc861b.b2a02a","name":"","active":true,"console":"false","complete":"false","x":790,"y":400,"wires":[]},{"id":"a2c10833.24d5d8","type":"mqtt out","z":"dfc861b.b2a02a","name":"","topic":"","qos":"","retain":"","broker":"717f7c18.ba0a24","x":770,"y":460,"wires":[]},{"id":"f0aca138.0b2c3","type":"mqtt out","z":"dfc861b.b2a02a","name":"","topic":"","qos":"","retain":"","broker":"717f7c18.ba0a24","x":770,"y":520,"wires":[]},{"id":"795ff5a7.8e266c","type":"mqtt out","z":"dfc861b.b2a02a","name":"","topic":"","qos":"","retain":"","broker":"717f7c18.ba0a24","x":770,"y":580,"wires":[]},{"id":"5967c452.c838bc","type":"mqtt out","z":"dfc861b.b2a02a","name":"","topic":"","qos":"","retain":"","broker":"717f7c18.ba0a24","x":770,"y":640,"wires":[]},{"id":"2f1c5bb6.53d6f4","type":"mqtt out","z":"dfc861b.b2a02a","name":"","topic":"","qos":"","retain":"","broker":"717f7c18.ba0a24","x":770,"y":700,"wires":[]},{"id":"67b8de4a.029d3","type":"mqtt-broker","z":"","broker":"127.0.0.1","port":"1883","clientid":"","usetls":false,"compatmode":true,"keepalive":"60","cleansession":true,"willTopic":"","willQos":"0","willPayload":"","birthTopic":"","birthQos":"0","birthPayload":""},{"id":"717f7c18.ba0a24","type":"mqtt-broker","z":"","broker":"127.0.0.1","port":"1883","clientid":"","usetls":false,"compatmode":true,"keepalive":"60","cleansession":true,"willTopic":"","willQos":"0","willPayload":"","birthTopic":"","birthQos":"0","birthPayload":""}]
@@ -158,9 +158,9 @@ Bude to vypadat takto:
 
 :::
 
-#### Krok 4: Nasaďte flow tlačítkem **Deploy** v pravém horním rohu
+### Krok 4: Nasaďte flow tlačítkem **Deploy** v pravém horním rohu
 
-#### Krok 5: Otevřete záložku **debug**:
+### Krok 5: Otevřete záložku **debug**:
 
 <div class="container">
   <div class="row">
@@ -174,7 +174,7 @@ Na záložce **debug** uvidíte všechny zprávy MQTT.
 
 :::
 
-#### Krok 6: Klikněte na tlačítko **List all gateways**. Na záložce **debug** byste měli vidět podobnou odpověď
+### Krok 6: Klikněte na tlačítko **List all gateways**. Na záložce **debug** byste měli vidět podobnou odpověď
 
 <div class="container">
   <div class="row">
@@ -194,7 +194,7 @@ V této části navážeme rádiové spojení mezi **Radio Dongle** a sestavou *
 
 V prostředí **Node-RED** postupujte takto:
 
-#### Krok 1: Klikněte na tlačítko **Start node pairing**
+### Krok 1: Klikněte na tlačítko **Start node pairing**
 
 <div class="container">
   <div class="row">
@@ -202,7 +202,7 @@ V prostředí **Node-RED** postupujte takto:
   </div>
 </div>
 
-#### Krok 2: Zapněte sestavu
+### Krok 2: Zapněte sestavu
 
 Vložte baterie do sestavy **Radio VOC sensor**, čímž odešlete požadavek na párování (červená LED na modulu **Core Module** by se také měla asi na 2 sekundy rozsvítit). Když v Node-RED přepnete na záložku **debug** vpravo, uvidíte podobnou odpověď na párování.
 
@@ -212,7 +212,7 @@ Vložte baterie do sestavy **Radio VOC sensor**, čímž odešlete požadavek na
   </div>
 </div>
 
-#### Krok 3: Klikněte na tlačítko **Stop node pairing**
+### Krok 3: Klikněte na tlačítko **Stop node pairing**
 
 <div class="container">
   <div class="row">
@@ -230,9 +230,9 @@ Teď máte navázané rádiové spojení mezi uzlem (**Radio VOC sensor**) a br�
 
 V prostředí **Node-RED** postupujte takto:
 
-#### Krok 1: Přepněte se na záložku **debug** vpravo
+### Krok 1: Přepněte se na záložku **debug** vpravo
 
-#### Krok 2: Sledujte příchozí data
+### Krok 2: Sledujte příchozí data
 
 Než **VOC Tag** začne posílat správné hodnoty, může to trvat až minutu. Jakmile na záložce **debug** v Node-RED uvidíte jiné hodnoty než nula (0), zkuste na senzor VOC dýchnout a uvidíte výrazně vyšší hodnoty.
 
@@ -260,17 +260,17 @@ Místo následujících kroků můžete do flow vložit tento úryvek (pomocí *
 [{"id":"7018e288.6b887c","type":"ui_gauge","z":"ddfb24d2.43ab28","name":"","group":"d493d306.06098","order":0,"width":0,"height":0,"gtype":"gage","title":"Gauge","label":"units","format":"{{value}}","min":0,"max":"200","colors":["#00b500","#e6e600","#ca3838"],"seg1":"","seg2":"","x":610,"y":300,"wires":[]},{"id":"c6695f10.80722","type":"ui_gauge","z":"ddfb24d2.43ab28","name":"","group":"d493d306.06098","order":0,"width":0,"height":0,"gtype":"gage","title":"Gauge","label":"units","format":"{{value}}","min":"10","max":"30","colors":["#00b500","#e6e600","#ca3838"],"seg1":"","seg2":"","x":610,"y":360,"wires":[]},{"id":"70a87b55.8df274","type":"ui_gauge","z":"ddfb24d2.43ab28","name":"","group":"d493d306.06098","order":0,"width":0,"height":0,"gtype":"gage","title":"Gauge","label":"units","format":"{{value}}","min":0,"max":"100","colors":["#00b500","#e6e600","#ca3838"],"seg1":"","seg2":"","x":610,"y":420,"wires":[]},{"id":"fbc3fd9a.b2e59","type":"mqtt in","z":"ddfb24d2.43ab28","name":"","topic":"node/836d1983a754/voc-sensor/0:0/tvoc","qos":"2","broker":"83f37d33.4979e","x":220,"y":300,"wires":[["7018e288.6b887c"]]},{"id":"4745398e.bacaf8","type":"mqtt in","z":"ddfb24d2.43ab28","name":"","topic":"node/836d1983a754/hygrometer/0:4/relative-humidity","qos":"2","broker":"83f37d33.4979e","x":260,"y":420,"wires":[["70a87b55.8df274"]]},{"id":"92e3a555.616f58","type":"mqtt in","z":"ddfb24d2.43ab28","name":"","topic":"node/836d1983a754/thermometer/0:0/temperature","qos":"2","broker":"83f37d33.4979e","x":250,"y":360,"wires":[["c6695f10.80722"]]},{"id":"d493d306.06098","type":"ui_group","z":"","name":"Default","tab":"afe7e4c8.941208","disp":true,"width":"6","collapse":false},{"id":"83f37d33.4979e","type":"mqtt-broker","z":"","broker":"127.0.0.1","port":"1883","clientid":"","usetls":false,"compatmode":true,"keepalive":"60","cleansession":true,"willTopic":"","willQos":"0","willPayload":"","birthTopic":"","birthQos":"0","birthPayload":""},{"id":"afe7e4c8.941208","type":"ui_tab","z":"","name":"Home","icon":"dashboard"}]
 ```
 
-#### Krok 1: Ze sekce **network** vložte tři uzly **mqtt in**
+### Krok 1: Ze sekce **network** vložte tři uzly **mqtt in**
 
-#### Krok 2: Ze sekce **dashboard** vložte tři uzly **Gauge**. U každého otevřete nastavení a vyplňte správné hodnoty **Group** a **Range**
+### Krok 2: Ze sekce **dashboard** vložte tři uzly **Gauge**. U každého otevřete nastavení a vyplňte správné hodnoty **Group** a **Range**
 
-#### Krok 3: Každý uzel **mqtt in** propojte s jedním uzlem **Gauge**
+### Krok 3: Každý uzel **mqtt in** propojte s jedním uzlem **Gauge**
 
-#### Krok 4: Ve všech třech uzlech **mqtt in** nastavte správné topicy MQTT
+### Krok 4: Ve všech třech uzlech **mqtt in** nastavte správné topicy MQTT
 
-#### Krok 5: Uzly by měly vypadat jako na obrázku níže
+### Krok 5: Uzly by měly vypadat jako na obrázku níže
 
-#### Krok 6: Klikněte na **Deploy** a na záložce **dashboard** klikněte na **malý čtvereček se šipkou**, který otevře dashboard
+### Krok 6: Klikněte na **Deploy** a na záložce **dashboard** klikněte na **malý čtvereček se šipkou**, který otevře dashboard
 
 <div class="container">
   <div class="row">

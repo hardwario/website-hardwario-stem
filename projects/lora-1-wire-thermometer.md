@@ -21,15 +21,15 @@ To receive the data, you can use The Things Network, a community network.
 
 ## Firmware Upload
 
-#### Step 1: Download the latest [**HARDWARIO Playground**](https://github.com/hardwario/hardwario-playground/releases/latest)
+### Step 1: Download the latest [**HARDWARIO Playground**](https://github.com/hardwario/hardwario-playground/releases/latest)
 
-#### Step 2: Connect the Core Module to your computer
+### Step 2: Connect the Core Module to your computer
 
-#### Step 3: In Playground, open the **Firmware** tab, select `hardwario/twr-lora-1wire-thermometer` and flash the firmware
+### Step 3: In Playground, open the **Firmware** tab, select `hardwario/twr-lora-1wire-thermometer` and flash the firmware
 
 The firmware appears in the list only after you tick **Show all**.
 
-#### Step 4: After the upload, the red LED on the Core Module lights up for 2 seconds and then goes off
+### Step 4: After the upload, the red LED on the Core Module lights up for 2 seconds and then goes off
 
 ## LoRa Configuration
 
