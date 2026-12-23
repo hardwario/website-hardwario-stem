@@ -39,9 +39,9 @@ This guide walks you through the **Radio Push Button** project. You'll work with
 
 You'll upload the firmware to the **Core Module** with **HARDWARIO Playground**.
 
-#### Step 1: Connect the **Core Module** to your computer with a Micro USB cable
+### Step 1: Connect the **Core Module** to your computer with a Micro USB cable
 
-#### Step 2: Flash the firmware
+### Step 2: Flash the firmware
 
 Start HARDWARIO Playground, select the `hardwario/twr-radio-push-button` firmware on the Firmware tab and upload it to the **Core Module**.
 
@@ -52,7 +52,7 @@ The older **Core Module 1** and the newer **Core Module 2** are flashed differen
 
 :::
 
-#### Step 3: Disconnect the Micro USB cable from the **Core Module** and the computer
+### Step 3: Disconnect the Micro USB cable from the **Core Module** and the computer
 
 :::success
 
@@ -75,11 +75,11 @@ Watch this short video for a simple step-by-step demonstration:
   />
 </div>
 
-#### Step 1: Start with the **Mini Battery Module**
+### Step 1: Start with the **Mini Battery Module**
 
-#### **Step 2:** Plug the **Core Module** onto the **Mini Battery Module**
+### **Step 2:** Plug the **Core Module** onto the **Mini Battery Module**
 
-#### **Step 3:** Plug the **Button Module** onto the **Core Module**
+### **Step 3:** Plug the **Button Module** onto the **Core Module**
 
 ## Playground Setup
 
@@ -89,13 +89,13 @@ If you use the new **HARDWARIO Playground**, open the **Functions** tab instead 
 
 :::
 
-#### **Step 1:** Open **Node-RED** in your web browser
+### **Step 1:** Open **Node-RED** in your web browser
 
 [http://localhost:1880/](http://localhost:1880/)
 
-#### Step 2: You should see an empty workspace with **Flow 1**
+### Step 2: You should see an empty workspace with **Flow 1**
 
-#### **Step 3:** Import the following snippet into the flow (**Menu >> Import**) and click the **Flow 1** tab
+### **Step 3:** Import the following snippet into the flow (**Menu >> Import**) and click the **Flow 1** tab
 
 ```text
 [{"id":"2fc604fc.3b6abc","type":"inject","z":"dfc861b.b2a02a","name":"List all gateways","topic":"gateway/all/info/get","payload":"","payloadType":"str","repeat":"","crontab":"","once":false,"x":560,"y":460,"wires":[["a2c10833.24d5d8"]]},{"id":"1e4502b8.2f63fd","type":"inject","z":"dfc861b.b2a02a","name":"Start node pairing","topic":"gateway/usb-dongle/pairing-mode/start","payload":"","payloadType":"str","repeat":"","crontab":"","once":false,"x":570,"y":580,"wires":[["795ff5a7.8e266c"]]},{"id":"3d844ce2.932864","type":"inject","z":"dfc861b.b2a02a","name":"Stop node pairing","topic":"gateway/usb-dongle/pairing-mode/stop","payload":"","payloadType":"str","repeat":"","crontab":"","once":false,"x":560,"y":640,"wires":[["5967c452.c838bc"]]},{"id":"f202b253.2705b","type":"inject","z":"dfc861b.b2a02a","name":"List paired nodes","topic":"gateway/usb-dongle/nodes/get","payload":"","payloadType":"str","repeat":"","crontab":"","once":false,"x":560,"y":520,"wires":[["f0aca138.0b2c3"]]},{"id":"349f02fd.890f6e","type":"inject","z":"dfc861b.b2a02a","name":"Unpair all nodes","topic":"gateway/usb-dongle/nodes/purge","payload":"","payloadType":"str","repeat":"","crontab":"","once":false,"x":560,"y":700,"wires":[["2f1c5bb6.53d6f4"]]},{"id":"cf61d75d.4ad8f8","type":"mqtt in","z":"dfc861b.b2a02a","name":"","topic":"#","qos":"2","broker":"67b8de4a.029d3","x":530,"y":400,"wires":[["a5cb0658.f5d658"]]},{"id":"a5cb0658.f5d658","type":"debug","z":"dfc861b.b2a02a","name":"","active":true,"console":"false","complete":"false","x":790,"y":400,"wires":[]},{"id":"a2c10833.24d5d8","type":"mqtt out","z":"dfc861b.b2a02a","name":"","topic":"","qos":"","retain":"","broker":"717f7c18.ba0a24","x":770,"y":460,"wires":[]},{"id":"f0aca138.0b2c3","type":"mqtt out","z":"dfc861b.b2a02a","name":"","topic":"","qos":"","retain":"","broker":"717f7c18.ba0a24","x":770,"y":520,"wires":[]},{"id":"795ff5a7.8e266c","type":"mqtt out","z":"dfc861b.b2a02a","name":"","topic":"","qos":"","retain":"","broker":"717f7c18.ba0a24","x":770,"y":580,"wires":[]},{"id":"5967c452.c838bc","type":"mqtt out","z":"dfc861b.b2a02a","name":"","topic":"","qos":"","retain":"","broker":"717f7c18.ba0a24","x":770,"y":640,"wires":[]},{"id":"2f1c5bb6.53d6f4","type":"mqtt out","z":"dfc861b.b2a02a","name":"","topic":"","qos":"","retain":"","broker":"717f7c18.ba0a24","x":770,"y":700,"wires":[]},{"id":"67b8de4a.029d3","type":"mqtt-broker","z":"","broker":"127.0.0.1","port":"1883","clientid":"","usetls":false,"compatmode":true,"keepalive":"60","cleansession":true,"willTopic":"","willQos":"0","willPayload":"","birthTopic":"","birthQos":"0","birthPayload":""},{"id":"717f7c18.ba0a24","type":"mqtt-broker","z":"","broker":"127.0.0.1","port":"1883","clientid":"","usetls":false,"compatmode":true,"keepalive":"60","cleansession":true,"willTopic":"","willQos":"0","willPayload":"","birthTopic":"","birthQos":"0","birthPayload":""}]
@@ -115,9 +115,9 @@ The snippet adds buttons for the gateway and radio commands, which are sent over
 
 :::
 
-#### Step 4: Deploy the flow with the **Deploy** button in the top-right corner
+### Step 4: Deploy the flow with the **Deploy** button in the top-right corner
 
-#### Step 5: Open the **debug** tab
+### Step 5: Open the **debug** tab
 
 <div class="container">
   <div class="row">
@@ -131,7 +131,7 @@ The **debug** tab shows all MQTT messages.
 
 :::
 
-#### Step 6: Click the **List all gateways** button. The **debug** tab should show a response like this
+### Step 6: Click the **List all gateways** button. The **debug** tab should show a response like this
 
 <div class="container">
   <div class="row">
@@ -151,7 +151,7 @@ In this section, we'll establish a radio link between the **Radio Dongle** and t
 
 In **Node-RED**, follow these steps:
 
-#### Step 1: Click the **Start node pairing** button
+### Step 1: Click the **Start node pairing** button
 
 <div class="container">
   <div class="row">
@@ -159,11 +159,11 @@ In **Node-RED**, follow these steps:
   </div>
 </div>
 
-#### Step 2: Power up the assembly
+### Step 2: Power up the assembly
 
 Insert the batteries into the **Radio Push Button** to send the pairing request (the red LED on the **Core Module** should also light up for about 2 seconds).
 
-#### Step 3: Click the **Stop node pairing** button
+### Step 3: Click the **Stop node pairing** button
 
 <div class="container">
   <div class="row">
@@ -181,9 +181,9 @@ You now have a radio link between the node (**Radio Push Button**) and the gatew
 
 In **Node-RED**, follow these steps:
 
-#### Step 1: Switch to the **debug** tab on the right
+### Step 1: Switch to the **debug** tab on the right
 
-#### Step 2: Press the button. You should see messages with the press count
+### Step 2: Press the button. You should see messages with the press count
 
 <div class="container">
   <div class="row">
@@ -211,7 +211,7 @@ You'll find enclosures for TOWER kits in the [**Enclosures**](https://www.hardwa
 
 In this section, we'll create an **Applet** in the **IFTTT** service. An **Applet** is a rule that responds to an event with an action.
 
-#### Step 1: Open a web browser and go to [**IFTTT**](https://ifttt.com/)
+### Step 1: Open a web browser and go to [**IFTTT**](https://ifttt.com/)
 
 <div class="container">
   <div class="row">
@@ -219,7 +219,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 2: Sign in to IFTTT. You can also sign up with your Google or Facebook account
+### Step 2: Sign in to IFTTT. You can also sign up with your Google or Facebook account
 
 <div class="container">
   <div class="row">
@@ -227,7 +227,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 3: Go to **My Applets** in the menu and click the **New Applet** button
+### Step 3: Go to **My Applets** in the menu and click the **New Applet** button
 
 <div class="container">
   <div class="row">
@@ -235,7 +235,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 4: Click **+this** in the `if this then that` sentence
+### Step 4: Click **+this** in the `if this then that` sentence
 
 <div class="container">
   <div class="row">
@@ -243,7 +243,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 5: Search for the **Webhooks** service and select it
+### Step 5: Search for the **Webhooks** service and select it
 
 <div class="container">
   <div class="row">
@@ -251,7 +251,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 6: Click **Receive a web request**
+### Step 6: Click **Receive a web request**
 
 <div class="container">
   <div class="row">
@@ -259,7 +259,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### **Step 7:** Type `button` in the **Event Name** field and click **Create Trigger**
+### **Step 7:** Type `button` in the **Event Name** field and click **Create Trigger**
 
 <div class="container">
   <div class="row">
@@ -267,7 +267,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### **Step 8:** Click **+that** in the `if this then that` sentence
+### **Step 8:** Click **+that** in the `if this then that` sentence
 
 <div class="container">
   <div class="row">
@@ -275,7 +275,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 9: Search for the **Notifications** action service and select it
+### Step 9: Search for the **Notifications** action service and select it
 
 <div class="container">
   <div class="row">
@@ -283,7 +283,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 10: Click **Send a notification from the IFTTT app**
+### Step 10: Click **Send a notification from the IFTTT app**
 
 <div class="container">
   <div class="row">
@@ -291,7 +291,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### **Step 11:** Enter the text `The button has been pressed on {{OccurredAt}}` in the **Notification** field and click the **Create action** button
+### **Step 11:** Enter the text `The button has been pressed on {{OccurredAt}}` in the **Notification** field and click the **Create action** button
 
 <div class="container">
   <div class="row">
@@ -299,7 +299,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 12: Click the **Finish** button
+### Step 12: Click the **Finish** button
 
 <div class="container">
   <div class="row">
@@ -307,7 +307,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 13: Click the **Webhooks** button
+### Step 13: Click the **Webhooks** button
 
 <div class="container">
   <div class="row">
@@ -315,7 +315,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 14: Click the **Documentation** button
+### Step 14: Click the **Documentation** button
 
 <div class="container">
   <div class="row">
@@ -323,7 +323,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 15: Click the **event** field
+### Step 15: Click the **event** field
 
 <div class="container">
   <div class="row">
@@ -331,7 +331,7 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 16: Enter `button` in the **event** field and keep the window open
+### Step 16: Enter `button` in the **event** field and keep the window open
 
 <div class="container">
   <div class="row">
@@ -339,11 +339,11 @@ In this section, we'll create an **Applet** in the **IFTTT** service. An **Apple
   </div>
 </div>
 
-#### Step 17: Mobile app
+### Step 17: Mobile app
 
 Install the **IFTTT** app on your smartphone and sign in with the account you used to create the applet. When the app asks, allow push notifications.
 
-#### Step 18: Click the **Test It** button in the browser window
+### Step 18: Click the **Test It** button in the browser window
 
 <div class="container">
   <div class="row">
@@ -351,9 +351,9 @@ Install the **IFTTT** app on your smartphone and sign in with the account you us
   </div>
 </div>
 
-#### Step 19: A push notification should arrive on your smartphone within a few seconds
+### Step 19: A push notification should arrive on your smartphone within a few seconds
 
-#### Step 20: Copy the URL to the clipboard; you'll need it later
+### Step 20: Copy the URL to the clipboard; you'll need it later
 
 <div class="container">
   <div class="row">
@@ -371,9 +371,9 @@ You now have a working notification **Applet** in the **IFTTT** service.
 
 In this section, we'll link the button event on MQTT to an HTTP request to **IFTTT**, which triggers the push notification.
 
-#### Step 1: Switch to your **Node-RED** flow
+### Step 1: Switch to your **Node-RED** flow
 
-#### Step 2: Import the following snippet into the flow (**Menu >> Import**)
+### Step 2: Import the following snippet into the flow (**Menu >> Import**)
 
 ```text
 [{"id":"e507a379.e9d1d","type":"mqtt in","z":"dfc861b.b2a02a","name":"","topic":"node/push-button:0/push-button/-/event-count","qos":"2","broker":"b9592cd0.2b74f","x":660,"y":760,"wires":[["5d4d5593.80242c"]]},{"id":"62133f2.84223c","type":"http request","z":"dfc861b.b2a02a","name":"","method":"POST","ret":"txt","url":"","tls":"","x":1010,"y":760,"wires":[[]]},{"id":"5d4d5593.80242c","type":"change","z":"dfc861b.b2a02a","name":"","rules":[{"t":"delete","p":"payload","pt":"msg"}],"action":"","property":"","from":"","to":"","reg":false,"x":890,"y":860,"wires":[["62133f2.84223c"]]},{"id":"b9592cd0.2b74f","type":"mqtt-broker","z":"","broker":"127.0.0.1","port":"1883","clientid":"","usetls":false,"compatmode":true,"keepalive":"60","cleansession":true,"willTopic":"","willQos":"0","willPayload":"","birthTopic":"","birthQos":"0","birthPayload":""}]
@@ -393,7 +393,7 @@ The snippet connects the MQTT topic `node/push-button:0/push-button/-/event-coun
 
 :::
 
-#### Step 3: Double-click the **http request** node and enter the IFTTT URL you got in the previous section
+### Step 3: Double-click the **http request** node and enter the IFTTT URL you got in the previous section
 
 <div class="container">
   <div class="row">
@@ -401,9 +401,9 @@ The snippet connects the MQTT topic `node/push-button:0/push-button/-/event-coun
   </div>
 </div>
 
-#### Step 4: Save the URL with the **Done** button
+### Step 4: Save the URL with the **Done** button
 
-#### Step 5: Deploy the flow with the **Deploy** button in the top-right corner
+### Step 5: Deploy the flow with the **Deploy** button in the top-right corner
 
 :::success
 

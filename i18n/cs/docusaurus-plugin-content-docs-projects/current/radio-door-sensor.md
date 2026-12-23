@@ -71,11 +71,11 @@ Teď nahrajte nejnovější firmware do donglu [**Radio Dongle**](https://www.ha
 
 ## Nahrání firmwaru do dveřního senzoru
 
-#### Krok 1: Připojte senzor
+### Krok 1: Připojte senzor
 
 K USB portu počítače **připojte jen** dveřní senzor.
 
-#### Krok 2: Nahrajte firmware
+### Krok 2: Nahrajte firmware
 
 V aplikaci Playground přejděte na záložku **Firmware**, vyberte firmware `hardwario/twr-radio-door-sensor` (zobrazí se, až zaškrtnete **Show all**), zvolte sériový port zařízení v poli **Device** a klikněte na **FLASH FIRMWARE**.
 
@@ -85,17 +85,17 @@ V aplikaci Playground přejděte na záložku **Firmware**, vyberte firmware `ha
   </div>
 </div>
 
-#### Krok 3: Odpojte senzor
+### Krok 3: Odpojte senzor
 
 Odpojte **dveřní senzor** od počítače. Vyjměte baterie a nechte senzor bez napájení, dokud ho nebudete párovat.
 
 ## Nahrání firmwaru do Radio Dongle
 
-#### Krok 1: Připojte dongle
+### Krok 1: Připojte dongle
 
 K USB portu počítače připojte **jen** [Radio Dongle](https://www.hardwario.store/cs/tower/radio-dongle).
 
-#### Krok 2: Nahrajte firmware
+### Krok 2: Nahrajte firmware
 
 V aplikaci Playground přejděte na záložku **Firmware**, vyberte firmware `hardwario/twr-gateway-radio-dongle`, zvolte sériový port zařízení v poli **Device** a klikněte na **FLASH FIRMWARE**.
 
@@ -105,7 +105,7 @@ V aplikaci Playground přejděte na záložku **Firmware**, vyberte firmware `ha
   </div>
 </div>
 
-#### Krok 3: Nechte dongle připojený
+### Krok 3: Nechte dongle připojený
 
 Nechte [**Radio Dongle**](https://www.hardwario.store/cs/tower/radio-dongle) připojený k počítači.
 
@@ -121,7 +121,7 @@ V levém dolním rohu klikněte na **Gateway** a vyberte sériový port zaříze
 
 ## Spárování dveřního senzoru
 
-#### Krok 1: Spusťte párování
+### Krok 1: Spusťte párování
 
 Na záložce **Radio** klikněte na tlačítko **Pairing start**.
 
@@ -131,11 +131,11 @@ Na záložce **Radio** klikněte na tlačítko **Pairing start**.
   </div>
 </div>
 
-#### Krok 2: Přepněte senzor do režimu párování
+### Krok 2: Přepněte senzor do režimu párování
 
 Teď do dveřního senzoru vložte baterie. Vzdálený modul odešle párovací příkaz pokaždé, když do něj vložíte baterie.
 
-#### Krok 3: Ukončete párování
+### Krok 3: Ukončete párování
 
 Párování ukončete tlačítkem **Pairing stop**.
 
@@ -147,11 +147,11 @@ Párování ukončete tlačítkem **Pairing stop**.
 
 ## Otestujte dveřní senzor
 
-#### Krok 1: Přepněte se na záložku **MQTT** a přihlaste se k odběru topicu `#`
+### Krok 1: Přepněte se na záložku **MQTT** a přihlaste se k odběru topicu `#`
 
-#### Krok 2: Přibližte magnet k senzoru a zase ho oddalte. V horním okně byste měli vidět zprávy MQTT
+### Krok 2: Přibližte magnet k senzoru a zase ho oddalte. V horním okně byste měli vidět zprávy MQTT
 
-#### Krok 3: Zprávy posílá i stisk tlačítka a změna teploty. Vyzkoušejte to!
+### Krok 3: Zprávy posílá i stisk tlačítka a změna teploty. Vyzkoušejte to!
 
 
 <div class="container">
@@ -168,7 +168,7 @@ Skvělé! Vytvořili jste rádiovou síť, která přijímá události i naměř
 
 V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je pravidlo, které na určitou událost zareaguje akcí.
 
-#### Krok 1: Otevřete webový prohlížeč a přejděte na [**IFTTT**](https://ifttt.com/):
+### Krok 1: Otevřete webový prohlížeč a přejděte na [**IFTTT**](https://ifttt.com/):
 
 <div class="container">
   <div class="row">
@@ -176,7 +176,7 @@ V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je prav
   </div>
 </div>
 
-#### Krok 2: Přihlaste se do služby IFTTT. Zaregistrovat se můžete i účtem Google nebo Facebook:
+### Krok 2: Přihlaste se do služby IFTTT. Zaregistrovat se můžete i účtem Google nebo Facebook:
 
 <div class="container">
   <div class="row">
@@ -184,7 +184,7 @@ V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je prav
   </div>
 </div>
 
-#### Krok 3: V menu přejděte do **My Applets** a klikněte na tlačítko **New Applet**:
+### Krok 3: V menu přejděte do **My Applets** a klikněte na tlačítko **New Applet**:
 
 <div class="container">
   <div class="row">
@@ -192,7 +192,7 @@ V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je prav
   </div>
 </div>
 
-#### Krok 4: Ve větě `if this then that` klikněte na **+this**:
+### Krok 4: Ve větě `if this then that` klikněte na **+this**:
 
 <div class="container">
   <div class="row">
@@ -200,7 +200,7 @@ V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je prav
   </div>
 </div>
 
-#### Krok 5: Vyhledejte službu **Webhooks** a vyberte ji:
+### Krok 5: Vyhledejte službu **Webhooks** a vyberte ji:
 
 <div class="container">
   <div class="row">
@@ -208,7 +208,7 @@ V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je prav
   </div>
 </div>
 
-#### Krok 6: Klikněte na **Receive a web request**:
+### Krok 6: Klikněte na **Receive a web request**:
 
 <div class="container">
   <div class="row">
@@ -216,7 +216,7 @@ V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je prav
   </div>
 </div>
 
-#### Krok 7: Do pole **Event Name** napište `door` a klikněte na **Create Trigger**:
+### Krok 7: Do pole **Event Name** napište `door` a klikněte na **Create Trigger**:
 
 <div class="container">
   <div class="row">
@@ -224,7 +224,7 @@ V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je prav
   </div>
 </div>
 
-#### Krok 8: Ve větě `if this then that` klikněte na **+that**:
+### Krok 8: Ve větě `if this then that` klikněte na **+that**:
 
 <div class="container">
   <div class="row">
@@ -232,7 +232,7 @@ V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je prav
   </div>
 </div>
 
-#### Krok 9: Vyhledejte službu pro akci **Notifications** a vyberte ji:
+### Krok 9: Vyhledejte službu pro akci **Notifications** a vyberte ji:
 
 <div class="container">
   <div class="row">
@@ -240,7 +240,7 @@ V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je prav
   </div>
 </div>
 
-#### Krok 10: Klikněte na **Send a notification from the IFTTT app**:
+### Krok 10: Klikněte na **Send a notification from the IFTTT app**:
 
 <div class="container">
   <div class="row">
@@ -248,7 +248,7 @@ V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je prav
   </div>
 </div>
 
-#### Krok 11: Do pole **Notification** vložte text `Door Sensor Alarm at {{OccurredAt}} !` a klikněte na tlačítko **Create action**:
+### Krok 11: Do pole **Notification** vložte text `Door Sensor Alarm at {{OccurredAt}} !` a klikněte na tlačítko **Create action**:
 
 <div class="container">
   <div class="row">
@@ -256,7 +256,7 @@ V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je prav
   </div>
 </div>
 
-#### Krok 12: Klikněte na tlačítko **Finish**:
+### Krok 12: Klikněte na tlačítko **Finish**:
 
 <div class="container">
   <div class="row">
@@ -264,7 +264,7 @@ V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je prav
   </div>
 </div>
 
-#### Krok 13: Klikněte na tlačítko **Webhooks**:
+### Krok 13: Klikněte na tlačítko **Webhooks**:
 
 <div class="container">
   <div class="row">
@@ -272,7 +272,7 @@ V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je prav
   </div>
 </div>
 
-#### Krok 14: Klikněte na tlačítko **Documentation**:
+### Krok 14: Klikněte na tlačítko **Documentation**:
 
 <div class="container">
   <div class="row">
@@ -280,7 +280,7 @@ V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je prav
   </div>
 </div>
 
-#### Krok 15: Teď máte svůj klíč pro notifikace. **Nechte tuto stránku otevřenou, klíč budete později kopírovat do Node-RED**:
+### Krok 15: Teď máte svůj klíč pro notifikace. **Nechte tuto stránku otevřenou, klíč budete později kopírovat do Node-RED**:
 
 <div class="container">
   <div class="row">
@@ -288,7 +288,7 @@ V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je prav
   </div>
 </div>
 
-#### Krok 16: Nainstalujte si do chytrého telefonu aplikaci **IFTTT** a přihlaste se stejným účtem, ve kterém jste applet vytvořili. Když se aplikace zeptá, povolte jí push notifikace
+### Krok 16: Nainstalujte si do chytrého telefonu aplikaci **IFTTT** a přihlaste se stejným účtem, ve kterém jste applet vytvořili. Když se aplikace zeptá, povolte jí push notifikace
 
 :::success
 
@@ -300,7 +300,7 @@ Teď máte ve službě **IFTTT** funkční **Applet** pro notifikace.
 
 IFTTT zapojíte do Node-RED jednoduchým pluginem, který odesílá notifikace.
 
-#### Krok 1: Otevřete záložku **Node-RED** (v novějších verzích Playgroundu **Functions**), pak vpravo nahoře klikněte na menu a vyberte **Manage palette**
+### Krok 1: Otevřete záložku **Node-RED** (v novějších verzích Playgroundu **Functions**), pak vpravo nahoře klikněte na menu a vyberte **Manage palette**
 
 <div class="container">
   <div class="row">
@@ -308,7 +308,7 @@ IFTTT zapojíte do Node-RED jednoduchým pluginem, který odesílá notifikace.
   </div>
 </div>
 
-#### Krok 2: Přepněte se na záložku **Install**, vyhledejte `ifttt` a klikněte na tlačítko **install**. Ve vyskakovacím okně klikněte znovu na **Install**:
+### Krok 2: Přepněte se na záložku **Install**, vyhledejte `ifttt` a klikněte na tlačítko **install**. Ve vyskakovacím okně klikněte znovu na **Install**:
 
 <div class="container">
   <div class="row">
@@ -316,7 +316,7 @@ IFTTT zapojíte do Node-RED jednoduchým pluginem, který odesílá notifikace.
   </div>
 </div>
 
-#### Krok 3: Po instalaci se zobrazí potvrzení, že do Node-RED přibyly nové uzly:
+### Krok 3: Po instalaci se zobrazí potvrzení, že do Node-RED přibyly nové uzly:
 
 <div class="container">
   <div class="row">
@@ -332,13 +332,13 @@ Skvělé! Díky pluginu pro IFTTT bude Node-RED posílat notifikace přímo do t
 
 ## Import flow pro notifikace do Node-RED
 
-#### Krok 1: Zkopírujte do schránky tento text:
+### Krok 1: Zkopírujte do schránky tento text:
 
 ```text
 [{"id":"5ca15197.aef91","type":"mqtt in","z":"49c6b66c.16eaf8","name":"","topic":"node/door-sensor:0/door-sensor/a/state","qos":"2","broker":"67b8de4a.029d3","x":210,"y":100,"wires":[["ccd36bb4.eccae8"]]},{"id":"ccd36bb4.eccae8","type":"switch","z":"49c6b66c.16eaf8","name":"","property":"payload","propertyType":"msg","rules":[{"t":"eq","v":"false","vt":"str"}],"checkall":"true","repair":false,"outputs":1,"x":210,"y":220,"wires":[["6cb9da01.6abab4"]]},{"id":"6cb9da01.6abab4","type":"ifttt out","z":"49c6b66c.16eaf8","eventName":"door","key":"","x":210,"y":320,"wires":[]},{"id":"67b8de4a.029d3","type":"mqtt-broker","z":"","broker":"127.0.0.1","port":"1883","clientid":"","usetls":false,"compatmode":true,"keepalive":"60","cleansession":true,"birthTopic":"","birthQos":"0","birthPayload":"","willTopic":"","willQos":"0","willPayload":""}]
 ```
 
-#### Krok 2: Klikněte vpravo nahoře na **menu** a vyberte **Import** a **Clipboard**:
+### Krok 2: Klikněte vpravo nahoře na **menu** a vyberte **Import** a **Clipboard**:
 
 <div class="container">
   <div class="row">
@@ -346,7 +346,7 @@ Skvělé! Díky pluginu pro IFTTT bude Node-RED posílat notifikace přímo do t
   </div>
 </div>
 
-#### Krok 3: Vložte text ze schránky do textového pole a klikněte na **Import**:
+### Krok 3: Vložte text ze schránky do textového pole a klikněte na **Import**:
 
 <div class="container">
   <div class="row">
@@ -356,7 +356,7 @@ Skvělé! Díky pluginu pro IFTTT bude Node-RED posílat notifikace přímo do t
 
 ## Nastavení klíče IFTTT
 
-#### Krok 1: Flow je naimportovaný, teď do něj doplňte svůj **klíč IFTTT**. Dvakrát klikněte na uzel **IFTTT**:
+### Krok 1: Flow je naimportovaný, teď do něj doplňte svůj **klíč IFTTT**. Dvakrát klikněte na uzel **IFTTT**:
 
 <div class="container">
   <div class="row">
@@ -364,7 +364,7 @@ Skvělé! Díky pluginu pro IFTTT bude Node-RED posílat notifikace přímo do t
   </div>
 </div>
 
-#### Krok 2: Klikněte na **ikonu tužky** a **vložte klíč** z posledního kroku části Integrace s IFTTT. Zkontrolujte, že je název události (**Event name**) nastavený na **door**. Pak klikněte na **Done**:
+### Krok 2: Klikněte na **ikonu tužky** a **vložte klíč** z posledního kroku části Integrace s IFTTT. Zkontrolujte, že je název události (**Event name**) nastavený na **door**. Pak klikněte na **Done**:
 
 <div class="container">
   <div class="row">
@@ -374,7 +374,7 @@ Skvělé! Díky pluginu pro IFTTT bude Node-RED posílat notifikace přímo do t
 
 ## Spusťte a otestujte flow
 
-#### Krok 1: Po každé změně flow musíte kliknout na tlačítko **Deploy** v pravém horním rohu. **Udělejte to teď**:
+### Krok 1: Po každé změně flow musíte kliknout na tlačítko **Deploy** v pravém horním rohu. **Udělejte to teď**:
 
 <div class="container">
   <div class="row">
@@ -382,7 +382,7 @@ Skvělé! Díky pluginu pro IFTTT bude Node-RED posílat notifikace přímo do t
   </div>
 </div>
 
-#### Krok 2: Přiložte magnet k magnetickému kontaktu dveřního senzoru a zase ho oddalte. Do několika sekund by vám měla přijít notifikace z IFTTT!
+### Krok 2: Přiložte magnet k magnetickému kontaktu dveřního senzoru a zase ho oddalte. Do několika sekund by vám měla přijít notifikace z IFTTT!
 
 Na záložce **debug** vpravo uvidíte zprávy „true“ a „false“. Při stavu **false** se u uzlu IFTTT na chvíli objeví zelený příznak **Sent!**.
 

@@ -64,9 +64,9 @@ You'll upload the firmware to the **Core Module** with the **HARDWARIO Firmware 
 
 Now flash the firmware to the **Core Module**.
 
-#### Step 1: Connect the **Core Module** to the **Raspberry Pi** with a Micro USB cable
+### Step 1: Connect the **Core Module** to the **Raspberry Pi** with a Micro USB cable
 
-#### Step 2: Upload the firmware to the **Core Module**
+### Step 2: Upload the firmware to the **Core Module**
 
 :::info
 
@@ -87,7 +87,7 @@ On the **Raspberry Pi**, flash the firmware with the **HARDWARIO Firmware Tool**
 bcf flash hardwario/twr-radio-soil-sensor:latest
 ```
 
-#### Step 3: Disconnect the Micro USB cable from the **Core Module** and the **Raspberry Pi**
+### Step 3: Disconnect the Micro USB cable from the **Core Module** and the **Raspberry Pi**
 
 
 :::success
@@ -98,7 +98,7 @@ Your firmware is now uploaded.
 
 ## Hardware Assembly
 
-#### Step 1: Start with the [**Battery Module**](https://www.hardwario.store/tower/battery-module)
+### Step 1: Start with the [**Battery Module**](https://www.hardwario.store/tower/battery-module)
 
 
 :::warning
@@ -107,11 +107,11 @@ Check that there are no batteries in the **Battery Module**.
 
 :::
 
-#### Step 2: Plug the [**Core Module**](https://www.hardwario.store/tower/core-module) onto the [**Battery Module**](https://www.hardwario.store/tower/battery-module)
+### Step 2: Plug the [**Core Module**](https://www.hardwario.store/tower/core-module) onto the [**Battery Module**](https://www.hardwario.store/tower/battery-module)
 
-#### Step 3: Plug the [**Sensor Module**](https://www.hardwario.store/tower/sensor-module) onto the [**Core Module**](https://www.hardwario.store/tower/core-module)
+### Step 3: Plug the [**Sensor Module**](https://www.hardwario.store/tower/sensor-module) onto the [**Core Module**](https://www.hardwario.store/tower/core-module)
 
-#### Step 4: Plug the [**Soil Moisture Sensor**](https://www.hardwario.store/accessories/soil-sensor) connector into the [**Sensor Module**](https://www.hardwario.store/tower/sensor-module)
+### Step 4: Plug the [**Soil Moisture Sensor**](https://www.hardwario.store/accessories/soil-sensor) connector into the [**Sensor Module**](https://www.hardwario.store/tower/sensor-module)
 
 ## Radio Pairing
 
@@ -119,7 +119,7 @@ In this section, we'll establish a radio link between the **Radio Dongle** and t
 
 In **Node-RED**, follow these steps:
 
-#### Step 1: Click the **Start node pairing** button
+### Step 1: Click the **Start node pairing** button
 
 :::warning
 
@@ -133,7 +133,7 @@ After you click **Start node pairing**, check that the **debug** tab on the righ
   </div>
 </div>
 
-#### Step 2: Power up the assembly
+### Step 2: Power up the assembly
 
 Insert the batteries into the **Radio Soil Sensor** to send the pairing request (the red LED on the **Core Module** should also light up for about 2 seconds).
 
@@ -145,7 +145,7 @@ The **Node-RED** debug tab shows a message with the name and firmware version of
   </div>
 </div>
 
-#### Step 3: Click the **Stop node pairing** button
+### Step 3: Click the **Stop node pairing** button
 
 <div class="container">
   <div class="row">
@@ -163,9 +163,9 @@ You now have a radio link between the node (**Radio Soil Sensor**) and the gatew
 
 In **Node-RED**, follow these steps:
 
-#### Step 1: Switch to the **debug** tab on the right
+### Step 1: Switch to the **debug** tab on the right
 
-#### Step 2: Test the transmission
+### Step 2: Test the transmission
 
 Breathe on the temperature sensor of the **Soil Sensor**. The change in temperature triggers a radio transmission.
 
@@ -197,11 +197,11 @@ You'll find enclosures for TOWER kits in the [**Enclosures**](https://www.hardwa
 
 With the kit assembled, let's set up a basic integration with **Grafana**.
 
-#### Step 1: Install dependencies
+### Step 1: Install dependencies
 
 Install **Grafana** and the **InfluxDB** database on your **Raspberry Pi** as described in [**Grafana Visualization**](https://docs.hardwario.com/tower/platform-integrations/grafana-visualization/).
 
-#### Step 2: Edit config
+### Step 2: Edit config
 
 Add the following lines to the `/etc/bigclown/mqtt2influxdb.yml` configuration file you created in the **Grafana Visualization** guide. They add support for the new topics that the Soil Sensor sends.
 
@@ -238,23 +238,23 @@ Append these lines to the end of the existing file:
       channel: $.topic[3]
 ```
 
-#### Step 3: Check that the configuration is valid. If it is not, the YAML file has a formatting error
+### Step 3: Check that the configuration is valid. If it is not, the YAML file has a formatting error
 
 ```text
 mqtt2influxdb -c /etc/bigclown/mqtt2influxdb.yml --test
 ```
 
-#### Step 4: Restart the MQTT2InfluxDB service so it loads the changed configuration
+### Step 4: Restart the MQTT2InfluxDB service so it loads the changed configuration
 
 ```text
 pm2 restart mqtt2influxdb
 ```
 
-#### Step 5: Open **Grafana**, which runs on the **Raspberry Pi** on port `3000`
+### Step 5: Open **Grafana**, which runs on the **Raspberry Pi** on port `3000`
 
 [http://hub.local:3000](http://hub.local:3000)
 
-#### Step 6: Graph
+### Step 6: Graph
 
 At the bottom you can now see the temperature and battery voltage. What's missing is a moisture graph. Since we added `- measurement: moisture` to the configuration file, duplicate an existing graph and change its `measurement` data source to `moisture`.
 
@@ -280,7 +280,7 @@ On the **Metrics** tab, change **FROM** from **temperature** to **moisture**.
   </div>
 </div>
 
-#### Step 7: Save
+### Step 7: Save
 
 Finally, click **Save** in **Grafana** so your configuration is still there the next time you open the page.
 

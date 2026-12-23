@@ -21,15 +21,15 @@ K příjmu dat můžete použít komunitní síť The Things Network.
 
 ## Nahrání firmwaru
 
-#### Krok 1: Stáhněte si nejnovější verzi [**HARDWARIO Playground**](https://github.com/hardwario/hardwario-playground/releases/latest)
+### Krok 1: Stáhněte si nejnovější verzi [**HARDWARIO Playground**](https://github.com/hardwario/hardwario-playground/releases/latest)
 
-#### Krok 2: Připojte modul Core Module k počítači
+### Krok 2: Připojte modul Core Module k počítači
 
-#### Krok 3: V aplikaci Playground přejděte na záložku **Firmware**, vyberte `hardwario/twr-lora-1wire-thermometer` a nahrajte firmware
+### Krok 3: V aplikaci Playground přejděte na záložku **Firmware**, vyberte `hardwario/twr-lora-1wire-thermometer` a nahrajte firmware
 
 Tento firmware se v seznamu zobrazí, až zaškrtnete **Show all**.
 
-#### Krok 4: Po nahrání se červená LED na modulu Core Module na 2 sekundy rozsvítí a pak zhasne
+### Krok 4: Po nahrání se červená LED na modulu Core Module na 2 sekundy rozsvítí a pak zhasne
 
 ## Konfigurace LoRa
 

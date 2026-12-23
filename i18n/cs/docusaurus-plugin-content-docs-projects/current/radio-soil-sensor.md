@@ -64,9 +64,9 @@ Firmware nahrajete do modulu **Core Module** nástrojem **HARDWARIO Firmware Too
 
 Teď nahrajte firmware do modulu **Core Module**.
 
-#### Krok 1: Připojte modul **Core Module** kabelem Micro USB k **Raspberry Pi**
+### Krok 1: Připojte modul **Core Module** kabelem Micro USB k **Raspberry Pi**
 
-#### Krok 2: Nahrajte firmware do modulu **Core Module**:
+### Krok 2: Nahrajte firmware do modulu **Core Module**:
 
 :::info
 
@@ -87,7 +87,7 @@ Na **Raspberry Pi** nahrajte firmware nástrojem **HARDWARIO Firmware Tool**:
 bcf flash hardwario/twr-radio-soil-sensor:latest
 ```
 
-#### Krok 3: Odpojte kabel Micro USB od modulu **Core Module** a od **Raspberry Pi**
+### Krok 3: Odpojte kabel Micro USB od modulu **Core Module** a od **Raspberry Pi**
 
 
 :::success
@@ -98,7 +98,7 @@ Firmware je úspěšně nahraný.
 
 ## Sestavení hardwaru
 
-#### Krok 1: Začněte modulem [**Battery Module**](https://www.hardwario.store/cs/tower/battery-module)
+### Krok 1: Začněte modulem [**Battery Module**](https://www.hardwario.store/cs/tower/battery-module)
 
 :::warning
 
@@ -106,11 +106,11 @@ Zkontrolujte, že v modulu **Battery Module** nejsou vložené baterie.
 
 :::
 
-#### Krok 2: Nasaďte [**Core Module**](https://www.hardwario.store/cs/tower/core-module) na [**Battery Module**](https://www.hardwario.store/cs/tower/battery-module)
+### Krok 2: Nasaďte [**Core Module**](https://www.hardwario.store/cs/tower/core-module) na [**Battery Module**](https://www.hardwario.store/cs/tower/battery-module)
 
-#### Krok 3: Nasaďte [**Sensor Module**](https://www.hardwario.store/cs/tower/sensor-module) na [**Core Module**](https://www.hardwario.store/cs/tower/core-module)
+### Krok 3: Nasaďte [**Sensor Module**](https://www.hardwario.store/cs/tower/sensor-module) na [**Core Module**](https://www.hardwario.store/cs/tower/core-module)
 
-#### Krok 4: Zapojte konektor senzoru [**Soil Sensor**](https://www.hardwario.store/cs/accessories/soil-sensor) do modulu [**Sensor Module**](https://www.hardwario.store/cs/tower/sensor-module)
+### Krok 4: Zapojte konektor senzoru [**Soil Sensor**](https://www.hardwario.store/cs/accessories/soil-sensor) do modulu [**Sensor Module**](https://www.hardwario.store/cs/tower/sensor-module)
 
 ## Rádiové párování
 
@@ -118,7 +118,7 @@ V této části navážeme rádiové spojení mezi **Radio Dongle** a sestavou *
 
 V prostředí **Node-RED** postupujte takto:
 
-#### Krok 1: Klikněte na tlačítko **Start node pairing**
+### Krok 1: Klikněte na tlačítko **Start node pairing**
 
 :::warning
 
@@ -132,7 +132,7 @@ Zkontrolujte, že se po stisknutí tlačítka **Start node pairing** na záložc
   </div>
 </div>
 
-#### Krok 2: Zapněte sestavu
+### Krok 2: Zapněte sestavu
 
 Vložte baterie do sestavy **Radio Soil Sensor**, čímž odešlete požadavek na párování (červená LED na modulu **Core Module** by se také měla asi na 2 sekundy rozsvítit).
 
@@ -144,7 +144,7 @@ Na záložce **debug** v **Node-RED** se zobrazí zpráva s názvem a verzí fir
   </div>
 </div>
 
-#### Krok 3: Klikněte na tlačítko **Stop node pairing**
+### Krok 3: Klikněte na tlačítko **Stop node pairing**
 
 <div class="container">
   <div class="row">
@@ -162,9 +162,9 @@ Teď máte navázané rádiové spojení mezi uzlem (**Radio Soil Sensor**) a br
 
 V prostředí **Node-RED** postupujte takto:
 
-#### Krok 1: Přepněte se na záložku **debug** vpravo
+### Krok 1: Přepněte se na záložku **debug** vpravo
 
-#### Krok 2: Otestujte přenos
+### Krok 2: Otestujte přenos
 
 Dýchněte na teplotní čidlo senzoru **Soil Sensor**. Změna teploty spustí rádiový přenos.
 
@@ -197,11 +197,11 @@ Krabičky pro sestavy TOWER najdete v e-shopu v kategorii [**Krabičky**](https:
 
 Sada je sestavená, takže můžeme začít se základním propojením s **Grafanou**.
 
-#### Krok 1: Nainstalujte závislosti
+### Krok 1: Nainstalujte závislosti
 
 Na **Raspberry Pi** nainstalujte **Grafanu** a databázi **InfluxDB**. Postup podrobně popisuje dokument [**Vizualizace v Grafaně**](https://docs.hardwario.com/tower/platform-integrations/grafana-visualization).
 
-#### Krok 2: Upravte konfiguraci
+### Krok 2: Upravte konfiguraci
 
 Do konfiguračního souboru `/etc/bigclown/mqtt2influxdb.yml`, který jste vytvořili v návodu **Vizualizace v Grafaně**, přidejte tyto řádky. Tím doplníte podporu nových topiců, které posílá senzor Soil Sensor.
 
@@ -237,23 +237,23 @@ Na konec souboru přidejte tyto řádky:
       channel: $.topic[3]
 ```
 
-#### Krok 3: Ověřte, že je konfigurace platná. Pokud ne, je v souboru YAML chyba ve formátování
+### Krok 3: Ověřte, že je konfigurace platná. Pokud ne, je v souboru YAML chyba ve formátování
 
 ```text
 mqtt2influxdb -c /etc/bigclown/mqtt2influxdb.yml --test
 ```
 
-#### Krok 4: Restartujte službu MQTT2InfluxDB, aby načetla změněnou konfiguraci
+### Krok 4: Restartujte službu MQTT2InfluxDB, aby načetla změněnou konfiguraci
 
 ```text
 pm2 restart mqtt2influxdb
 ```
 
-#### Krok 5: Otevřete **Grafanu**, která běží na **Raspberry Pi** na portu `3000`
+### Krok 5: Otevřete **Grafanu**, která běží na **Raspberry Pi** na portu `3000`
 
 [http://hub.local:3000](http://hub.local:3000)
 
-#### Krok 6: Graf
+### Krok 6: Graf
 
 Dole teď vidíte teplotu a napětí baterie. Chybí ještě graf vlhkosti. Protože jsme do konfiguračního souboru přidali řádek `- measurement: moisture`, je potřeba existující graf zduplikovat a změnit jeho zdroj dat (`measurement`) na `moisture`.
 
@@ -279,7 +279,7 @@ Na záložce **Metrics** změňte u položky **FROM** hodnotu **temperature** na
   </div>
 </div>
 
-#### Krok 7: Uložte
+### Krok 7: Uložte
 
 Nakonec v **Grafaně** klikněte na tlačítko **Save**, aby nastavení zůstalo zachované i při dalším otevření stránky.
 
