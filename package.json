@@ -44,7 +44,7 @@
     "node": ">=20.0"
   },
   "devDependencies": {
-    "@hubpav/hwio-web-worker": "0.21.0",
+    "@hubpav/hwio-web-worker": "0.22.0",
     "wrangler": "^4.177.0"
   }
 }
