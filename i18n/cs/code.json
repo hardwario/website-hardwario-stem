@@ -351,6 +351,14 @@
   "STEM learning platform for schools": {
     "message": "Platforma pro výuku STEM ve školách"
   },
+  "notFound.text": {
+    "message": "Stránka se možná přesunula. Vyberte si kurz níže, nebo začněte na hlavní stránce.",
+    "description": "The text of the 404 page"
+  },
+  "notFound.home": {
+    "message": "Přejít na hlavní stránku",
+    "description": "The homepage button of the 404 page"
+  },
   "homepage.metaDescription": {
     "message": "Platforma pro výuku STEM ve školách: praktické lekce a projekty IoT se stavebnicí HARDWARIO TOWER."
   },
