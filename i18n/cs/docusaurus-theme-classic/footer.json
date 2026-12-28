@@ -43,16 +43,16 @@
     "message": "Právní informace",
     "description": "The title of the footer links column with title=Legal in the footer"
   },
-  "link.item.label.Privacy Policy": {
+  "link.item.label.Privacy notice": {
     "message": "Zásady ochrany osobních údajů",
-    "description": "The label of footer link with label=Privacy Policy linking to https://www.hardwario.com/legal/privacy/"
+    "description": "The label of footer link with label=Privacy notice linking to https://www.hardwario.com/legal/privacy/"
   },
-  "link.item.label.Cookie Policy": {
+  "link.item.label.Cookie policy": {
     "message": "Zásady používání cookies",
-    "description": "The label of footer link with label=Cookie Policy linking to https://www.hardwario.com/legal/cookies/"
+    "description": "The label of footer link with label=Cookie policy linking to https://www.hardwario.com/legal/cookies/"
   },
-  "link.item.label.All Legal Documents": {
+  "link.item.label.All legal documents": {
     "message": "Všechny právní dokumenty",
-    "description": "The label of footer link with label=All Legal Documents linking to https://www.hardwario.com/legal/"
+    "description": "The label of footer link with label=All legal documents linking to https://www.hardwario.com/legal/"
   }
 }

@@ -314,9 +314,9 @@ function legalColumn(locale) {
   return {
     title: 'Legal',
     items: [
-      { label: 'Privacy Policy', href: `${www}/legal/privacy/` },
-      { label: 'Cookie Policy', href: `${www}/legal/cookies/` },
-      { label: 'All Legal Documents', href: `${www}/legal/` },
+      { label: 'Privacy notice', href: `${www}/legal/privacy/` },
+      { label: 'Cookie policy', href: `${www}/legal/cookies/` },
+      { label: 'All legal documents', href: `${www}/legal/` },
     ],
   };
 }
