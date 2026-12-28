@@ -1,20 +1,36 @@
 .features {
   display: flex;
   align-items: center;
-  padding: 2rem 0;
+  padding: clamp(2rem, 4vw, 3.5rem) 0;
   width: 100%;
 }
 
-.featureSvg {
-  height: 200px;
-  width: 200px;
+/* Three columns from a tablet up, one on a phone. */
+.grid {
+  display: grid;
+  gap: 2rem;
+  max-width: 60rem;
+  margin-inline: auto;
 }
 
-.buttons {
-  margin-bottom: 16px;
+@media (min-width: 641px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* The three pictures share one frame (4 : 3), as wide as their column, with the corners of the other HARDWARIO sites. */
+.featureImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 12px;
 }
 
 /* h2 for correct outline depth (hero is the sole h1), sized like the h3 it replaced */
 .featureTitle {
+  margin-top: 1.25rem;
   font-size: var(--ifm-h3-font-size);
 }

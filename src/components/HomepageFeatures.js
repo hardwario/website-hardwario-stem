@@ -1,6 +1,5 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
-import clsx from 'clsx';
 import styles from './HomepageFeatures.module.css';
 import Translate, { translate } from '@docusaurus/Translate';
 
@@ -10,8 +9,6 @@ const FeatureList = [
     alt: translate({ message: 'TOWER Mini Course' }),
     link: '/mini-course/',
     src: '/img/lekce-iot.avif',
-    width: 'auto',
-    height: 200,
     description: (
       <Translate>
         Discover the Internet of Things with the HARDWARIO TOWER. We’ll guide you through programming and communication protocols, with solder-free, low-voltage assembly.
@@ -23,8 +20,6 @@ const FeatureList = [
     alt: translate({ message: 'STEM Learning Platform' }),
     link: '/stem/',
     src: '/img/stem-hero.webp',
-    width: 'auto',
-    height: 200,
     description: (
       <Translate>
         Browse our STEM learning platform for schools and other educational institutions.
@@ -36,8 +31,6 @@ const FeatureList = [
     alt: translate({ message: 'Projects and Tutorials' }),
     link: '/projects/',
     src: '/img/push-the-button-button-garage-card.webp',
-    width: 'auto',
-    height: 200,
     description: (
       <Translate>
         Explore a collection of hands-on projects and tutorials built on HARDWARIO TOWER.
@@ -46,22 +39,22 @@ const FeatureList = [
   }
 ];
 
-function Feature({ src, alt, width, height, title, link, description }) {
+function Feature({ src, alt, title, link, description }) {
   return (
-    <div className={clsx('col col--3')}>
+    <div>
       <div className="text--center">
         <Link to={link}>
-          <img className='feature-image' src={src} width={width} height={height} alt={alt} />
+          <img className={styles.featureImage} src={src} width={800} height={600} alt={alt} />
         </Link>
       </div>
-      <div className='text--center padding-horiz--md'>
+      <div className='text--center'>
         <Link to={link} className='link-unstyled'>
           <h2 className={styles.featureTitle}>{title}</h2>
         </Link>
 
         <p>{description}</p>
       </div>
-    </div >
+    </div>
   );
 }
 
@@ -70,7 +63,7 @@ export default function HomepageFeatures() {
     <>
       <section className={styles.features}>
         <div className="container">
-          <div className="row">
+          <div className={styles.grid}>
             {FeatureList.map((props, idx) => (
               <Feature key={idx} {...props} />
             ))}
