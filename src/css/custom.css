@@ -198,3 +198,15 @@ html[data-theme='dark'] .docusaurus-highlight-code-line {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+
+/* Phones: the menu button stood 11 px from the logo. */
+@media (max-width: 996px) {
+  .navbar__toggle {
+    margin-right: 0.875rem;
+  }
+}
+
+/* The language icon sits on the text's baseline, 1 px above the middle of the bar. */
+.navbar [class*='iconLanguage'] {
+  translate: 0 0.0625rem;
+}
