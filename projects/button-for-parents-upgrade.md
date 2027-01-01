@@ -40,20 +40,20 @@ So far it looks like this:
 
 3. Into this node goes **the code that lets you control time**. ⏳ In it, you set the hours during which you'll get the breakfast 🍳, lunch 🍗 and dinner 🍕 messages. Smart JavaScript, isn't it?
 
-In the node settings, copy the following code into the **On Message** tab. When you look at the code, you'll see that some parts are highlighted in color. That's where you set the **mealtimes** and **your own messages**. Change the colored parts to suit you; just remember that accented letters such as č or á won't work.
+In the node settings, copy the following code into the **On Message** tab. When you look at the code, you'll see that some parts are highlighted in color. That's where you set the **mealtimes** and **your own messages**. Change the colored parts to suit you; just remember that accented letters such as č or á won't work. (In the picture, the messages are in Czech.)
 
-```
+```js
 var date = new Date();
 var hour = date.getHours();
 
 if(hour >= 8 && hour < 11) {
-  msg.payload = "Pojd na snidani, ospalce";
+  msg.payload = "Breakfast is ready, sleepyhead";
   return msg;
 } else if(hour >= 11 && hour < 17) {
-  msg.payload = "Obidek na tebe uz ceka";
+  msg.payload = "Lunch is waiting for you";
   return msg;
 } else if(hour >= 17 && hour < 21) {
-  msg.payload = "Podava se vrchol dne, vecere";
+  msg.payload = "Dinner, the highlight of the day, is served";
   return msg;
 }
 ```

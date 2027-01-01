@@ -35,11 +35,11 @@ Tento návod vás provede projektem **Bezdrátový chytrý LED pásek**. LED pá
   
 * Jedna z následujících možností:
   
-  * Nainstalovaný **HARDWARIO Playground** \(doporučeno\)
+  * Nainstalovaný **HARDWARIO Playground** \(doporučeno\).
     Více informací najdete v dokumentu [**Instalace aplikace HARDWARIO Playground**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/).
-  * **Raspberry Pi** s distribucí **HARDWARIO Raspbian**
+  * **Raspberry Pi** s distribucí **HARDWARIO Raspbian**.
     Více informací najdete v dokumentu [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/).
-  * Nainstalovaný **HARDWARIO Firmware Tool**
+  * Nainstalovaný **HARDWARIO Firmware Tool**.
     Více informací najdete v dokumentu [**Nástroj pro nahrávání firmwaru**](https://docs.hardwario.com/tower/command-line-tools/firmware-tool/).
 
 ### Nahrání firmwaru {#firmware-upload}
@@ -70,16 +70,15 @@ Pokud má LED pásek **72 LED RGBW**:
 hardwario/twr-radio-power-controller-rgbw72
 ```
 
-:::warning
+:::warning[Nahrávání firmwaru do Core Module R1 a R2]
 
-**Nahrávání firmwaru do Core Module R1 a R2**
 Rozdíly v nahrávání firmwaru do staršího **Core Module 1** a novějšího **Core Module 2** popisuje **srovnání Core Module R1 a R2** v sekci **Hardware**.
 
 :::
 
 #### Krok 3: Odpojte kabel Micro USB od modulu **Core Module** a od počítače
 
-:::success
+:::success[Hotovo]
 
 Firmware je úspěšně nahraný.
 
@@ -177,7 +176,7 @@ Na záložce **debug** uvidíte všechny zprávy MQTT.
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte funkční **Node-RED**, **MQTT**, **HARDWARIO Radio Dongle** a **HARDWARIO Gateway**.
 
@@ -207,7 +206,7 @@ V prostředí **Node-RED** postupujte takto:
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte navázané rádiové spojení mezi uzlem (**Radio Smart LED Strip**) a bránou (**Radio Dongle**).
 

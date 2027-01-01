@@ -74,9 +74,8 @@ Pokud od instalace systému uplynula delší doba, možná budete chtít aktuali
 
 :::
 
-:::warning
+:::warning[Nahrávání firmwaru do Core Module R1 a R2]
 
-**Nahrávání firmwaru do Core Module R1 a R2**
 Rozdíly v nahrávání firmwaru do staršího **Core Module 1** a novějšího **Core Module 2** popisuje **srovnání Core Module R1 a R2** v sekci **Hardware**.
 
 :::
@@ -90,7 +89,7 @@ bcf flash hardwario/twr-radio-soil-sensor:latest
 ### Krok 3: Odpojte kabel Micro USB od modulu **Core Module** a od **Raspberry Pi**
 
 
-:::success
+:::success[Hotovo]
 
 Firmware je úspěšně nahraný.
 
@@ -152,7 +151,7 @@ Na záložce **debug** v **Node-RED** se zobrazí zpráva s názvem a verzí fir
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte navázané rádiové spojení mezi uzlem (**Radio Soil Sensor**) a bránou (**Radio Dongle**).
 
@@ -177,7 +176,7 @@ Pak byste měli vidět podobné zprávy:
 </div><br></br>
 
 
-:::success
+:::success[Hotovo]
 
 Teď máte ověřenou rádiovou komunikaci.
 

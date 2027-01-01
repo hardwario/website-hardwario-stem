@@ -42,7 +42,7 @@ Zatím to vypadá takto:
 
 Následující kód zkopírujte v nastavení uzlu na záložku **On Message**. Když se na kód podíváte, uvidíte, že některé části jsou barevně zvýrazněné. V nich nastavíte **čas jídla** a **vlastní zprávu**. Barevné části kódu si upravte podle sebe, jen pamatujte, že háčky a čárky fungovat nebudou.
 
-```
+```js
 var date = new Date();
 var hour = date.getHours();
 

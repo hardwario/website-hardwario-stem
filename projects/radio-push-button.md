@@ -28,11 +28,11 @@ This guide walks you through the **Radio Push Button** project. You'll work with
 
 * One of the following:
 
-  * **HARDWARIO Playground** installed (recommended)
+  * **HARDWARIO Playground** installed (recommended).
     See [**Playground Installation**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/) for details.
-  * **Raspberry Pi** with the **HARDWARIO Raspbian** distribution
+  * **Raspberry Pi** with the **HARDWARIO Raspbian** distribution.
     See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/server-raspberry-pi/) for details.
-  * **HARDWARIO Toolchain** installed
+  * **HARDWARIO Toolchain** installed.
     See [**Command Line Tools**](https://docs.hardwario.com/tower/command-line-tools/) for details.
 
 ## Firmware Upload
@@ -45,9 +45,8 @@ You'll upload the firmware to the **Core Module** with **HARDWARIO Playground**.
 
 Start HARDWARIO Playground, select the `hardwario/twr-radio-push-button` firmware on the Firmware tab and upload it to the **Core Module**.
 
-:::warning
+:::warning[Flashing Core Module R1 and R2]
 
-**Flashing Core Module R1 and R2**
 The older **Core Module 1** and the newer **Core Module 2** are flashed differently; see **Core Module R1 and R2 comparison** in the **Hardware section**.
 
 :::

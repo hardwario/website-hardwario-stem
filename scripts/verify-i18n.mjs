@@ -99,8 +99,14 @@ const frontMatterSlug = (text) => (text.match(/^slug:\s*(.+)$/m) || [])[1];
  * A message a reader sees (a notification text in a Node-RED function) may be
  * translated, so string literals with a space in them are masked before code is
  * compared. Topics, keys and other identifiers have no spaces and stay checked.
+ * The same holds for the labels of a Node-RED dashboard and for the crystal ball's
+ * list of answers, where a message may be a single word.
  */
-const maskMessages = (code) => code.replace(/"[^"\n]*\s[^"\n]*"/g, '"…"');
+const maskMessages = (code) =>
+  code
+    .replace(/^var answers = \[[^\]\n]*\]/gm, 'var answers = […]')
+    .replace(/"label":"[^"\n]*"/g, '"label":"…"')
+    .replace(/"[^"\n]*\s[^"\n]*"/g, '"…"');
 
 /**
  * Pages whose translation legitimately carries more images than the source: the

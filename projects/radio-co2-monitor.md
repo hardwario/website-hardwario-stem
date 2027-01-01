@@ -32,11 +32,11 @@ This guide walks you through the **Radio CO₂ Monitor** project. At the end, yo
 
 * One of the following:
 
-  * **HARDWARIO Playground** installed \(recommended\)
+  * **HARDWARIO Playground** installed \(recommended\).
     See [**Playground Installation**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/) for details.
-  * **Raspberry Pi** with the **HARDWARIO Raspbian** distribution
+  * **Raspberry Pi** with the **HARDWARIO Raspbian** distribution.
     See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/server-raspberry-pi/) for details.
-  * **HARDWARIO Firmware Tool** installed
+  * **HARDWARIO Firmware Tool** installed.
     See [**Firmware Flashing Tool**](https://docs.hardwario.com/tower/command-line-tools/firmware-tool/) for details.
 
 ## Firmware Upload
@@ -49,9 +49,8 @@ You'll upload the firmware to the **Core Module** with **HARDWARIO Playground**.
 
 On the Firmware tab, select the `hardwario/twr-radio-co2-monitor` firmware and upload it to the **Core Module**. The firmware appears in the list only after you tick **Show all**.
 
-:::warning
+:::warning[Flashing Core Module R1 and R2]
 
-**Flashing Core Module R1 and R2**
 The older **Core Module 1** and the newer **Core Module 2** are flashed differently; see **Core Module R1 and R2 comparison** in the **Hardware section**.
 
 :::

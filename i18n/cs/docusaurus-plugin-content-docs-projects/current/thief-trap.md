@@ -165,6 +165,7 @@ Díky tomuto uzlu bude senzor aktivní jen tehdy, když ho zapnete přepínačem
 3. A do třetice všeho dobrého umístěte na plochu uzel MQTT, tentokrát **mqtt out** ze sekce network (pozor, out, ne in ❗).
 
 V něm nastavte jako Topic _node/burglar-alarm:0/alarm/-/set/state_, přes který flow pošle alarmu jeho stav. Pokud máte v Blynku nebo na Dashboardu zapnutý přepínač, alarm se aktivuje. 👮
+
 4. Pak tyhle tři krasavce **propojte**.
 
 <div class="container">

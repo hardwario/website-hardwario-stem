@@ -159,7 +159,7 @@ Párování ukončete tlačítkem **Pairing stop**.
     <Image img={require('./img/radio-door-sensor/radio-door-sensor-playground-mqtt-test.webp')} alt="Záložka MQTT s odběrem topicu # a zprávami o stavu door-sensor přepínajícími mezi true a false"/>
   </div>
 </div>
-:::success
+:::success[Hotovo]
 Skvělé! Vytvořili jste rádiovou síť, která přijímá události i naměřenou teplotu.
 
 :::
@@ -290,7 +290,7 @@ V této části vytvoříme **Applet** ve službě **IFTTT**. **Applet** je prav
 
 ### Krok 16: Nainstalujte si do chytrého telefonu aplikaci **IFTTT** a přihlaste se stejným účtem, ve kterém jste applet vytvořili. Když se aplikace zeptá, povolte jí push notifikace
 
-:::success
+:::success[Hotovo]
 
 Teď máte ve službě **IFTTT** funkční **Applet** pro notifikace.
 
@@ -324,7 +324,7 @@ IFTTT zapojíte do Node-RED jednoduchým pluginem, který odesílá notifikace.
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Skvělé! Díky pluginu pro IFTTT bude Node-RED posílat notifikace přímo do telefonu.
 
@@ -400,7 +400,7 @@ Pokud chcete dostávat upozornění na zprávy „true“ místo **false**, otev
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď najděte senzoru **Radio Door Sensor** vhodné místo a užívejte si notifikace!
 

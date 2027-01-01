@@ -27,11 +27,11 @@ Tento návod vás provede projektem **Bezdrátový detektor pohybu**. S detektor
   
 * Jedna z následujících možností:
 
-  * Nainstalovaný **HARDWARIO Playground** \(doporučeno\)
+  * Nainstalovaný **HARDWARIO Playground** \(doporučeno\).
     Více informací najdete v dokumentu [**Instalace aplikace HARDWARIO Playground**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/).
-  * **Raspberry Pi** s distribucí **HARDWARIO Raspbian**
+  * **Raspberry Pi** s distribucí **HARDWARIO Raspbian**.
     Více informací najdete v dokumentu [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/).
-  * Nainstalovaný **HARDWARIO Firmware Tool**
+  * Nainstalovaný **HARDWARIO Firmware Tool**.
     Více informací najdete v dokumentu [**Nástroj pro nahrávání firmwaru**](https://docs.hardwario.com/tower/command-line-tools/firmware-tool/).
 
 ## Nahrání firmwaru
@@ -44,16 +44,15 @@ Firmware nahrajete do modulu **Core Module** v aplikaci **HARDWARIO Playground**
 
 Spusťte HARDWARIO Playground, na záložce Firmware vyberte firmware `hardwario/twr-radio-motion-detector` a nahrajte ho do modulu **Core Module**.
 
-:::warning
+:::warning[Nahrávání firmwaru do Core Module R1 a R2]
 
-**Nahrávání firmwaru do Core Module R1 a R2**
 Rozdíly v nahrávání firmwaru do staršího **Core Module 1** a novějšího **Core Module 2** popisuje **srovnání Core Module R1 a R2** v sekci **Hardware**.
 
 :::
 
 ### Krok 3: Odpojte kabel Micro USB od modulu **Core Module** a od počítače
 
-:::success
+:::success[Hotovo]
 
 Firmware je úspěšně nahraný.
 
@@ -143,7 +142,7 @@ Na záložce **debug** uvidíte všechny zprávy MQTT.
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte funkční **Node-RED**, **MQTT**, **HARDWARIO Radio Dongle** a **HARDWARIO Gateway**.
 
@@ -171,7 +170,7 @@ V této části navážeme rádiové spojení mezi **Radio Dongle** a sestavou *
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte navázané rádiové spojení mezi uzlem (**Radio Motion Detector**) a bránou (**Radio Dongle**).
 
@@ -193,7 +192,7 @@ Pak byste měli vidět podobné zprávy:
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte ověřenou rádiovou komunikaci.
 
@@ -363,7 +362,7 @@ Nainstalujte si do chytrého telefonu aplikaci **IFTTT** a přihlaste se stejný
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte ve službě **IFTTT** funkční **Applet** pro notifikace.
 
@@ -410,7 +409,7 @@ V uzlu **http request** nahraďte `YOUR_IFTTT_KEY` klíčem ze stránky dokument
 
 ### Krok 5: Nasaďte flow tlačítkem **Deploy** v pravém horním rohu
 
-:::success
+:::success[Hotovo]
 
 Teď by vám měla přijít push notifikace pokaždé, když detektor zachytí pohyb.
 
