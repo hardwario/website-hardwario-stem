@@ -21,6 +21,8 @@ const darkCodeTheme = withColours(themes.dracula, {
 // Every YouTube embed becomes a click-to-play poster (no Google request before
 // the click); see the file.
 const youtubeFacade = require('./src/remark/youtube-facade');
+// The first picture of a page loads at once when it stands on the first screen; see the file.
+const firstImageEager = require('./src/remark/first-image-eager');
 
 // The footer's copyright line per locale, with the year of the build. The Czech one lives here, not in
 // i18n/cs/docusaurus-theme-classic/footer.json: a translation file cannot compute the year, and its 2026
@@ -125,7 +127,7 @@ const config = {
           path: 'stem',
           sidebarPath: require.resolve('./sidebars-stem.js'),
           editUrl: 'https://github.com/hardwario/website-hardwario-stem/edit/main',
-          remarkPlugins: [youtubeFacade],
+          remarkPlugins: [youtubeFacade, firstImageEager],
         },
         // Learning content lives in the three docs instances below; there is
         // no STEM blog. Avoid publishing an empty, indexable /blog route.
@@ -156,7 +158,7 @@ const config = {
         routeBasePath: 'projects',
         sidebarPath: require.resolve('./sidebars-projects.js'),
         editUrl: 'https://github.com/hardwario/website-hardwario-stem/edit/main',
-        remarkPlugins: [youtubeFacade],
+        remarkPlugins: [youtubeFacade, firstImageEager],
       }),
     ],
     [
@@ -167,7 +169,7 @@ const config = {
         routeBasePath: 'mini-course',
         sidebarPath: require.resolve('./sidebars-mini-course.js'),
         editUrl: 'https://github.com/hardwario/website-hardwario-stem/edit/main',
-        remarkPlugins: [youtubeFacade],
+        remarkPlugins: [youtubeFacade, firstImageEager],
       }),
     ],
     [

@@ -1,8 +1,9 @@
 /**
  * Wraps the ideal-image component so it also takes WebP and AVIF sources (copied from
- * website-hardwario-docs, where the same file handles WebP). The <img> is lazy, as on docs; a page
- * that opens with such an image (its LCP element) passes loading="eager" on that one <Image>, which
- * overrides the default (eager on every image put several project pages over 2 MB on first load).
+ * website-hardwario-docs, where the same file handles WebP). The <img> is lazy, as on docs;
+ * src/remark/first-image-eager.js passes loading="eager" to the picture a page opens with (its LCP
+ * element), which overrides the default (eager on every image put several project pages over 2 MB on
+ * first load).
  *
  * A PNG or JPEG source arrives as the loader object ({src, preSrc}) and goes to the original
  * component unchanged. A WebP source arrives as a plain asset module, {default: url, width,
