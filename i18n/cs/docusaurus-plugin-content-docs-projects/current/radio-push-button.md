@@ -53,7 +53,7 @@ Rozdíly v nahrávání firmwaru do staršího **Core Module 1** a novějšího 
 
 ### Krok 3: Odpojte kabel Micro USB od modulu **Core Module** a od počítače
 
-:::success
+:::success[Hotovo]
 
 Firmware je úspěšně nahraný.
 
@@ -138,7 +138,7 @@ Na záložce **debug** uvidíte všechny zprávy MQTT.
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte funkční **Node-RED**, **MQTT**, **HARDWARIO Radio Dongle** a **HARDWARIO Gateway**.
 
@@ -170,7 +170,7 @@ Vložte baterie do sestavy **Radio Push Button**, čímž odešlete požadavek n
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte navázané rádiové spojení mezi uzlem (**Radio Push Button**) a bránou (**Radio Dongle**).
 
@@ -190,7 +190,7 @@ V prostředí **Node-RED** postupujte takto:
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte ověřenou rádiovou komunikaci.
 
@@ -360,7 +360,7 @@ Nainstalujte si do chytrého telefonu aplikaci **IFTTT** a přihlaste se stejný
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte ve službě **IFTTT** funkční **Applet** pro notifikace.
 
@@ -404,7 +404,7 @@ Bude to vypadat takto:
 
 ### Krok 5: Nasaďte flow tlačítkem **Deploy** v pravém horním rohu
 
-:::success
+:::success[Hotovo]
 
 Teď by vám měla přijít push notifikace pokaždé, když stisknete tlačítko.
 

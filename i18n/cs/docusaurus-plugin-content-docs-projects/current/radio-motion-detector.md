@@ -53,7 +53,7 @@ Rozdíly v nahrávání firmwaru do staršího **Core Module 1** a novějšího 
 
 ### Krok 3: Odpojte kabel Micro USB od modulu **Core Module** a od počítače
 
-:::success
+:::success[Hotovo]
 
 Firmware je úspěšně nahraný.
 
@@ -143,7 +143,7 @@ Na záložce **debug** uvidíte všechny zprávy MQTT.
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte funkční **Node-RED**, **MQTT**, **HARDWARIO Radio Dongle** a **HARDWARIO Gateway**.
 
@@ -171,7 +171,7 @@ V této části navážeme rádiové spojení mezi **Radio Dongle** a sestavou *
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte navázané rádiové spojení mezi uzlem (**Radio Motion Detector**) a bránou (**Radio Dongle**).
 
@@ -193,7 +193,7 @@ Pak byste měli vidět podobné zprávy:
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte ověřenou rádiovou komunikaci.
 
@@ -363,7 +363,7 @@ Nainstalujte si do chytrého telefonu aplikaci **IFTTT** a přihlaste se stejný
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte ve službě **IFTTT** funkční **Applet** pro notifikace.
 
@@ -410,7 +410,7 @@ V uzlu **http request** nahraďte `YOUR_IFTTT_KEY` klíčem ze stránky dokument
 
 ### Krok 5: Nasaďte flow tlačítkem **Deploy** v pravém horním rohu
 
-:::success
+:::success[Hotovo]
 
 Teď by vám měla přijít push notifikace pokaždé, když detektor zachytí pohyb.
 

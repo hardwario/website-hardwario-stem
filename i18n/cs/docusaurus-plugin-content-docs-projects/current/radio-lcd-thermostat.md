@@ -53,7 +53,7 @@ Rozdíly v nahrávání firmwaru do staršího **Core Module 1** a novějšího 
 
 ### Krok 3: Odpojte kabel Micro USB od modulu **Core Module** a od počítače
 
-:::success
+:::success[Hotovo]
 
 Firmware je úspěšně nahraný.
 
@@ -145,7 +145,7 @@ Na záložce **debug** uvidíte všechny zprávy MQTT.
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte funkční **Node-RED**, **MQTT**, **HARDWARIO Radio Dongle** a **HARDWARIO Gateway**.
 
@@ -175,7 +175,7 @@ V prostředí **Node-RED** postupujte takto:
   </div>
 </div><br></br>
 
-:::success
+:::success[Hotovo]
 
 Teď máte navázané rádiové spojení mezi uzlem (**Radio LCD Thermostat**) a bránou (**Radio Dongle**).
 
@@ -195,7 +195,7 @@ V prostředí **Node-RED** postupujte takto:
 
 ### Krok 3: Pokud na záložce **debug** vidíte nějaké zprávy (například teplotu), sada funguje správně
 
-:::success
+:::success[Hotovo]
 
 Teď máte ověřenou rádiovou komunikaci.
 
