@@ -49,7 +49,7 @@ Náhodnou volbu naprogramujete jednoduchým JavaScriptem. Jak na to? Za uzel MQT
 2. Dvojklikem uzel otevřete. V řádku **Name** ho pojmenujte (třeba 8-ball). Na záložku **On Message** zkopírujte tento kód přesně tak, jak to vidíte na obrázku.
 
 
-```
+```js
 var answers = ["Nejspíš ano", "S tím nepočítej", "Možná", "Určitě ano"]
 var num = Math.floor(Math.random() * Math.floor(answers.length));
 msg.payload = answers[num];

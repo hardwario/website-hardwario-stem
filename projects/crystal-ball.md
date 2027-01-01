@@ -44,10 +44,10 @@ You program the random choice with a little JavaScript. How? After the MQTT node
 
 <div class="container"> <div class="row"> <Image img={require('./img/crystal-ball/crystal-ball-4.webp')} alt="Function node highlighted in the palette and placed next to the future-teller MQTT node"/> </div> </div>
 
-2. Double-click the node to open it. Give it a name in the **Name** field (for example 8-ball). Copy this code into the **On Message** tab, exactly as you see it in the picture.
+2. Double-click the node to open it. Give it a name in the **Name** field (for example 8-ball). Copy this code into the **On Message** tab, as you see it in the picture (there the answers are in Czech).
 
-```
-var answers = ["Nejspíš ano", "S tím nepočítej", "Možná", "Určitě ano"]
+```js
+var answers = ["Probably yes", "Don't count on it", "Maybe", "Definitely yes"]
 var num = Math.floor(Math.random() * Math.floor(answers.length));
 msg.payload = answers[num];
 return msg;
@@ -55,7 +55,7 @@ return msg;
 
 <div class="container"> <div class="row"> <Image img={require('./img/crystal-ball/crystal-ball-5.webp')} alt="Edit function node dialog named 8-ball with the random answer JavaScript on the On Message tab"/> </div> </div>
 
-This code picks **one of four answers** (the code has them in Czech):
+This code picks **one of four answers**:
 - Probably yes,
 - Don't count on it,
 - Maybe,
