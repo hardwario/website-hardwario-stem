@@ -104,6 +104,11 @@ html[data-theme='dark'] .docusaurus-highlight-code-line {
   margin-top: 25px;
 }
 
+/* Pictures in the text stand in such rows: the same room below them as below a paragraph. */
+.theme-doc-markdown .row {
+  margin-bottom: var(--ifm-leading);
+}
+
 /* The page's own text column: without this, a wide picture in the text holds it at its full width,
    the gap above no longer fits and the table of contents falls below the article. */
 @media (min-width: 997px) {
