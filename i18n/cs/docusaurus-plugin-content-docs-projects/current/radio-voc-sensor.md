@@ -38,13 +38,13 @@ Tento návod vás provede projektem **Bezdrátový senzor VOC**. V prostředí *
   * 1x [**Humidity Tag**](https://www.hardwario.store/cs/tower/humidity-tag)
 
 * Jedna z následujících možností:
-    * Nainstalovaný **HARDWARIO Playground** (doporučeno)
+    * Nainstalovaný **HARDWARIO Playground** (doporučeno).
       Více informací najdete v dokumentu [**Instalace aplikace HARDWARIO Playground**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/).
 
-    * **Raspberry Pi** s distribucí **HARDWARIO Raspbian**
+    * **Raspberry Pi** s distribucí **HARDWARIO Raspbian**.
       Více informací najdete v dokumentu [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/).
 
-    * Nainstalovaný **HARDWARIO Toolchain**
+    * Nainstalovaný **HARDWARIO Toolchain**.
       Více informací najdete v dokumentu [**Nástroje příkazové řádky**](https://docs.hardwario.com/tower/command-line-tools/).
 
 ### Nahrání firmwaru {#firmware-upload}
@@ -57,9 +57,8 @@ Firmware nahrajete do modulu **Core Module** v aplikaci **HARDWARIO Playground**
 
 Spusťte HARDWARIO Playground, na záložce Firmware vyberte firmware `bcf-radio-voc-sensor` a nahrajte ho do modulu **Core Module**:
 
-:::warning
+:::warning[Nahrávání firmwaru do Core Module R1 a R2]
 
-**Nahrávání firmwaru do Core Module R1 a R2**
 Rozdíly v nahrávání firmwaru do staršího **Core Module 1** a novějšího **Core Module 2** popisuje **srovnání Core Module R1 a R2** v sekci **Hardware**.
 
 :::

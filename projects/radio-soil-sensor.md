@@ -74,9 +74,8 @@ If some time has passed since you installed the system, you may want to update t
 
 :::
 
-:::warning
+:::warning[Flashing Core Module R1 and R2]
 
-**Flashing Core Module R1 and R2**
 The older **Core Module 1** and the newer **Core Module 2** are flashed differently; see **Core Module R1 and R2 comparison** in the **Hardware section**.
 
 :::

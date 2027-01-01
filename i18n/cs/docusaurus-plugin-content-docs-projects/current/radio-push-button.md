@@ -27,11 +27,11 @@ Tento návod vás provede projektem **Bezdrátové tlačítko**. S tlačítkem b
   
 * Jedna z následujících možností:
   
-  * Nainstalovaný **HARDWARIO Playground** (doporučeno)
+  * Nainstalovaný **HARDWARIO Playground** (doporučeno).
     Více informací najdete v dokumentu [**Instalace aplikace HARDWARIO Playground**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/).
-  * **Raspberry Pi** s distribucí **HARDWARIO Raspbian**
+  * **Raspberry Pi** s distribucí **HARDWARIO Raspbian**.
     Více informací najdete v dokumentu [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/).
-  * Nainstalovaný **HARDWARIO Toolchain**
+  * Nainstalovaný **HARDWARIO Toolchain**.
     Více informací najdete v dokumentu [**Nástroje příkazové řádky**](https://docs.hardwario.com/tower/command-line-tools/).
 
 ## Nahrání firmwaru
@@ -44,9 +44,8 @@ Firmware nahrajete do modulu **Core Module** v aplikaci **HARDWARIO Playground**
 
 Spusťte HARDWARIO Playground, na záložce Firmware vyberte firmware `hardwario/twr-radio-push-button` a nahrajte ho do modulu **Core Module**:
 
-:::warning
+:::warning[Nahrávání firmwaru do Core Module R1 a R2]
 
-**Nahrávání firmwaru do Core Module R1 a R2**
 Rozdíly v nahrávání firmwaru do staršího **Core Module 1** a novějšího **Core Module 2** popisuje srovnání **Core Module R1 a R2** v sekci **Hardware**.
 
 :::

@@ -29,11 +29,11 @@ This guide walks you through the **Radio Motion Detector** project. You'll work 
 
 * One of the following:
 
-  * **HARDWARIO Playground** installed \(recommended\)
+  * **HARDWARIO Playground** installed \(recommended\).
     See [**Playground Installation**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/) for details.
-  * **Raspberry Pi** with the **HARDWARIO Raspbian** distribution
+  * **Raspberry Pi** with the **HARDWARIO Raspbian** distribution.
     See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/server-raspberry-pi/) for details.
-  * **HARDWARIO Firmware Tool** installed
+  * **HARDWARIO Firmware Tool** installed.
     See [**Firmware Flashing Tool**](https://docs.hardwario.com/tower/command-line-tools/firmware-tool/) for details.
 
 ## Firmware Upload
@@ -46,9 +46,8 @@ You'll upload the firmware to the **Core Module** with **HARDWARIO Playground**.
 
 Start HARDWARIO Playground, select the `hardwario/twr-radio-motion-detector` firmware on the Firmware tab and upload it to the **Core Module**.
 
-:::warning
+:::warning[Flashing Core Module R1 and R2]
 
-**Flashing Core Module R1 and R2**
 The older **Core Module 1** and the newer **Core Module 2** are flashed differently; see **Core Module R1 and R2 comparison** in the **Hardware section**.
 
 :::

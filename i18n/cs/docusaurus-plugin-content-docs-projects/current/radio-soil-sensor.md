@@ -74,9 +74,8 @@ Pokud od instalace systému uplynula delší doba, možná budete chtít aktuali
 
 :::
 
-:::warning
+:::warning[Nahrávání firmwaru do Core Module R1 a R2]
 
-**Nahrávání firmwaru do Core Module R1 a R2**
 Rozdíly v nahrávání firmwaru do staršího **Core Module 1** a novějšího **Core Module 2** popisuje **srovnání Core Module R1 a R2** v sekci **Hardware**.
 
 :::

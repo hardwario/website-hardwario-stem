@@ -35,11 +35,11 @@ This guide walks you through the **Radio Smart LED Strip** project. You'll contr
 
 * One of the following:
 
-  * **HARDWARIO Playground** installed \(recommended\)
+  * **HARDWARIO Playground** installed \(recommended\).
     See [**Playground Installation**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/) for details.
-  * **Raspberry Pi** with the **HARDWARIO Raspbian** distribution
+  * **Raspberry Pi** with the **HARDWARIO Raspbian** distribution.
     See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/server-raspberry-pi/) for details.
-  * **HARDWARIO Firmware Tool** installed
+  * **HARDWARIO Firmware Tool** installed.
     See [**Firmware Flashing Tool**](https://docs.hardwario.com/tower/command-line-tools/firmware-tool/) for details.
 
 ### Firmware Upload {#firmware-upload}
@@ -70,9 +70,8 @@ If your LED strip is **72 LEDs RGBW**:
 hardwario/twr-radio-power-controller-rgbw72
 ```
 
-:::warning
+:::warning[Flashing Core Module R1 and R2]
 
-**Flashing Core Module R1 and R2**
 The older **Core Module 1** and the newer **Core Module 2** are flashed differently; see **Core Module R1 and R2 comparison** in the **Hardware section**.
 
 :::
