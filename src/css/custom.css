@@ -104,6 +104,14 @@ html[data-theme='dark'] .docusaurus-highlight-code-line {
   margin-top: 25px;
 }
 
+/* The page's own text column: without this, a wide picture in the text holds it at its full width,
+   the gap above no longer fits and the table of contents falls below the article. */
+@media (min-width: 997px) {
+  [class*='docItemCol'] {
+    min-width: 0;
+  }
+}
+
 .liberecky-kraj {
   margin-top: 30px;
   width: 300px;
