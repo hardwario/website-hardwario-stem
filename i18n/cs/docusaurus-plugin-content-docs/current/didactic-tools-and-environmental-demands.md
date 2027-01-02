@@ -23,7 +23,7 @@ import Image from '@theme/IdealImage';
     * Sada Control
 * Softwarové vybavení:
   * Webový prohlížeč: doporučujeme Google Chrome
-  * HARDWARIO Playground
+  * TOWER Playground
 
 ## Didaktické nástroje
 

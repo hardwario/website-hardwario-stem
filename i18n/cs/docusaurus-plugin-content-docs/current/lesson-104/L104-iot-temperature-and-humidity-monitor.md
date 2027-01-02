@@ -5,4 +5,4 @@ description: "Lekce o měření teploty a vlhkosti: studenti připojí Humidity 
 ---
 import Image from '@theme/IdealImage';
 
-Postavíme si teploměr s vlhkoměrem a v aplikaci Playground si zobrazíme grafy naměřených hodnot.
+Postavíme si teploměr s vlhkoměrem a v aplikaci TOWER Playground si zobrazíme grafy naměřených hodnot.

@@ -12,6 +12,12 @@ During the lesson, students build and program a temperature and humidity sensor 
 
 ## What will you need for the lesson?
 
-* A computer with the [HARDWARIO Playground](https://github.com/hardwario/tower-legacy/releases/latest) application installed
+* A computer with the [TOWER Bridge](https://docs.hardwario.com/tower/tower-bridge/installation/) and [TOWER Playground](https://docs.hardwario.com/tower/tower-playground/installation/) applications installed
 * A projector or large monitor
 * [Bridge Set](https://www.hardwario.store/tower/bridge-set) from the HARDWARIO TOWER IoT kit
+
+## Before the lesson
+
+Prepare each computer once: in TOWER Playground, open **Flows** and click **Turn on Flows**. The first time takes up to a minute.
+
+The app says that it is waiting for a Radio Dongle. This lesson does not need one: the Bridge Module is connected with a cable.

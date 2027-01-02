@@ -1,7 +1,7 @@
 ---
 slug: hardwario-tower-iot-kit-experiment
 title: Experiment
-description: "Experiment k lekci L102: týmy postaví vzorové sestavy TOWER a v aplikaci Playground vytvoří flow, který zobrazí váhu studentů poslanou přes MQTT."
+description: "Experiment k lekci L102: týmy postaví vzorové sestavy TOWER a v aplikaci TOWER Playground vytvoří flow, který zobrazí jejich váhu poslanou přes MQTT."
 title_meta: "Experiment (L102: IoT stavebnice TOWER)"
 ---
 import Image from '@theme/IdealImage';
@@ -16,38 +16,38 @@ import Image from '@theme/IdealImage';
 
 Několik týmů studentů postaví ze stavebnice HARDWARIO vzorové sestavy. Jejich přehled najdete v [e-shopu](https://www.hardwario.store/cs/tower).
 
-## Experiment 2: Tvoříme flow v aplikaci Playground {#experiment-2---tvoříme-flow-v-aplikaci-playground}
+## Experiment 2: Tvoříme flow v aplikaci TOWER Playground {#experiment-2---tvoříme-flow-v-aplikaci-playground}
 
 **Časová dotace**: 5 min. 
 
 ### Popis experimentu
 
-V aplikaci Playground vytvoříme vzorový flow, který zobrazí váhu studentů.
+V aplikaci TOWER Playground vytvoříme vzorový flow, který zobrazí váhu studentů.
 
 #### Postup experimentu
 
-1. Stáhněte si aplikaci Playground a nainstalujte ji do počítače
-2. Na záložce **Functions** vytvořte nový flow:
+1. Otevřete TOWER Playground a počkejte, až bude v nabídce **Brána je online** (viz [Před lekcí](L102-introduction.md#before-the-lesson))
+2. Otevřete **Flows**, tlačítkem **+** nad editorem přidejte novou záložku a vytvořte na ní nový flow:
 
-    a. vložte uzel **mqtt in** (dvojklikem ho otevřete, do pole **Topic** vyplňte cesko/mesto/jmeno/vaha a potvrďte **Done**)
+    a. vložte blok **mqtt in** (dvojklikem ho otevřete, v poli **Server** vyberte **TOWER Playground**, do pole **Topic** vyplňte cesko/mesto/jmeno/vaha a potvrďte **Done**)
 
-    b. vložte uzel **text** ze sekce dashboard (dvojklikem ho otevřete, **Label** změňte na váha a potvrďte **Done**)
+    b. vložte blok **text** ze sekce dashboard (dvojklikem ho otevřete, v poli **Group** vyberte **[Moje uzly] První kroky**, **Label** změňte na váha a potvrďte **Done**)
     
-    c. propojte oba uzly spojnicí
+    c. propojte oba bloky spojnicí
 
     d. klikněte na **Deploy**
-3. Na záložce **Messages** se přihlaste k odběru zpráv cesko/# (pozor: nejdříve křížkem odeberte bridge/#)
-4. Pošlete zprávu se svým topicem a payloadem, kterým je vaše váha v kg
-5. Přejděte na záložku **Dashboard**, kde uvidíte svou váhu
+3. Otevřete **Zprávy** a klikněte na **Nová zpráva**
+4. Pošlete zprávu se svým topicem a obsahem, kterým je vaše váha v kg: vyplňte pole **Topic** a **Obsah** a klikněte na **Publikovat**
+5. Vraťte se na **Flows** a nad editorem se přepněte na **Dashboard**, kde uvidíte svou váhu
 
 <div class="container">
   <div class="row">
-    <Image img={require('./tower-experiment-1.avif')} alt="Úprava uzlu mqtt in v Playgroundu: vyplněný topic váhy propojený s textovým uzlem dashboardu"/>
+    <Image img={require('./weight-flow.webp')} alt="Úprava bloku mqtt in ve Flows: server TOWER Playground a topic váhy, spojnice vede k bloku text"/>
   </div>
 </div>
 
 <div class="container">
   <div class="row">
-    <Image img={require('./tower-experiment-2.webp')} alt="Záložka Messages v Playgroundu: publikování hodnoty váhy do topicu a odběr cesko/#"/>
+    <Image img={require('./weight-message.webp')} alt="Stránka Zprávy v aplikaci TOWER Playground s formulářem pro publikování váhy a publikovaná zpráva v seznamu"/>
   </div>
 </div>

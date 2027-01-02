@@ -50,68 +50,54 @@ In this experiment, we will learn:
 
 ### Pairing the Sensor Set with the Radio Dongle
 
-First, upload the `twr-radio-soil-sensor` firmware to the Core Module (the **Firmware** tab). Then open the **Devices** tab in the HARDWARIO Playground application and pair the set. It appears as `soil-sensor:0`.
+The app has to be installed, and the Radio Dongle and both Core Modules need their firmware. Both are done before the lesson, see [Before the lesson](L109-introduction.md#before-the-lesson).
 
-<div class="container">
-  <div class="row">
-    <Image img={require('./stem-sensor-set-playground.png')} alt="Playground Devices tab with steps highlighted: connect the dongle, click Start pairing, insert batteries"/>
-  </div>
-</div>
+* Plug the **Radio Dongle** into a USB port on the computer
+* Open TOWER Playground and wait until the menu says **Gateway online** at the bottom
+* Insert the batteries into the Sensor Set
+* Open **Nodes** and click **Pair a node**
+* Hold the button on the Core Module for **5 seconds**, until the LED flashes quickly, then release it. When the LED stays on for 2 seconds, the set is paired. Name it and open **Dashboard**: its card shows the soil moisture and temperature
 
 ### Showing temperature and moisture data in a chart
 
-Open the **Functions** tab in the **HARDWARIO Playground** application.
+Open **Flows** in TOWER Playground.
 
-Copy and import this **soil sensor flow**:
+In the menu of the editor (top right), choose **Import**, paste this **soil sensor flow** and confirm with **Import**:
 
 ```json
-[{"id":"7a709afe0a42280b","type":"tab","label":"Soil Sensor","disabled":false,"info":"","env":[]},{"id":"50cda90b00ec6940","type":"mqtt in","z":"7a709afe0a42280b","name":"","topic":"node/soil-sensor:0/soil-sensor/+/temperature","qos":"2","datatype":"auto","broker":"29fba84a.b2af58","nl":false,"rap":true,"rh":0,"inputs":0,"x":250,"y":380,"wires":[["dce09cb2c644f0ec","724ab6515ba390dc"]]},{"id":"6a7c3d0846d7749f","type":"mqtt in","z":"7a709afe0a42280b","name":"","topic":"node/soil-sensor:0/soil-sensor/+/raw","qos":"2","datatype":"auto","broker":"29fba84a.b2af58","nl":false,"rap":true,"rh":0,"inputs":0,"x":230,"y":80,"wires":[["2c99624e3aba8b43","5bc8e878d8a6cd92"]]},{"id":"2c99624e3aba8b43","type":"switch","z":"7a709afe0a42280b","name":"LOW MOISTURE","property":"payload","propertyType":"msg","rules":[{"t":"lte","v":"7000","vt":"num"},{"t":"gt","v":"15000","vt":"num"},{"t":"lt","v":"1000","vt":"num"}],"checkall":"true","repair":false,"outputs":3,"x":550,"y":80,"wires":[["448ec5364796f69c"],["5494dc0658fa2816"],["f8f1e6de9efa3424"]]},{"id":"448ec5364796f69c","type":"change","z":"7a709afe0a42280b","name":"LED STRIP GREEN","rules":[{"t":"set","p":"payload","pt":"msg","to":"\"#00FF00\"","tot":"str"}],"action":"","property":"","from":"","to":"","reg":false,"x":770,"y":40,"wires":[["6c1efe4fb186b382"]]},{"id":"6c1efe4fb186b382","type":"mqtt out","z":"7a709afe0a42280b","name":"","topic":"node/power-controller:0/led-strip/-/color/set","qos":"","retain":"","respTopic":"","contentType":"","userProps":"","correl":"","expiry":"","broker":"22810e6edd188e0a","x":1050,"y":40,"wires":[]},{"id":"dce09cb2c644f0ec","type":"switch","z":"7a709afe0a42280b","name":"LOW TEMPERATURE","property":"payload","propertyType":"msg","rules":[{"t":"lte","v":"25","vt":"num"}],"checkall":"true","repair":false,"outputs":1,"x":560,"y":380,"wires":[["7e0e91a7e56582aa"]]},{"id":"7e0e91a7e56582aa","type":"change","z":"7a709afe0a42280b","name":"LED STRIP BLUE","rules":[{"t":"set","p":"payload","pt":"msg","to":"\"#00FF00\"","tot":"str"}],"action":"","property":"","from":"","to":"","reg":false,"x":770,"y":380,"wires":[["5c8e79a1b86490a7"]]},{"id":"5c8e79a1b86490a7","type":"mqtt out","z":"7a709afe0a42280b","name":"","topic":"node/power-controller:0/led-strip/-/color/set","qos":"","retain":"","respTopic":"","contentType":"","userProps":"","correl":"","expiry":"","broker":"22810e6edd188e0a","x":1070,"y":380,"wires":[]},{"id":"5bc8e878d8a6cd92","type":"ui_gauge","z":"7a709afe0a42280b","name":"Soil Moisture","group":"b355d20f11e87c8d","order":1,"width":0,"height":0,"gtype":"gage","title":"Soil Moisture","label":"","format":"{{value}}","min":0,"max":"16383","colors":["#ff0000","#e6e600","#00ff00"],"seg1":"5500","seg2":"11000","className":"","x":540,"y":180,"wires":[]},{"id":"724ab6515ba390dc","type":"ui_gauge","z":"7a709afe0a42280b","name":"Soil Temperature","group":"b355d20f11e87c8d","order":1,"width":0,"height":0,"gtype":"gage","title":"Soil Temperature","label":"°C","format":"{{value}}","min":"-20","max":"70","colors":["#0000ff","#e6e600","#ff0000"],"seg1":"0","seg2":"20","className":"","x":550,"y":460,"wires":[]},{"id":"5494dc0658fa2816","type":"change","z":"7a709afe0a42280b","name":"LED STRIP BLUE","rules":[{"t":"set","p":"payload","pt":"msg","to":"\"#0000FF\"","tot":"str"}],"action":"","property":"","from":"","to":"","reg":false,"x":770,"y":100,"wires":[["ba63c4b7674f5aa4"]]},{"id":"ba63c4b7674f5aa4","type":"mqtt out","z":"7a709afe0a42280b","name":"","topic":"node/power-controller:0/led-strip/-/color/set","qos":"","retain":"","respTopic":"","contentType":"","userProps":"","correl":"","expiry":"","broker":"22810e6edd188e0a","x":1050,"y":100,"wires":[]},{"id":"27346508bfcf1420","type":"mqtt out","z":"7a709afe0a42280b","name":"","topic":"node/power-controller:0/relay/-/state/set","qos":"","retain":"","respTopic":"","contentType":"","userProps":"","correl":"","expiry":"","broker":"29fba84a.b2af58","x":1040,"y":160,"wires":[]},{"id":"f8f1e6de9efa3424","type":"change","z":"7a709afe0a42280b","name":"RELAY ON","rules":[{"t":"set","p":"payload","pt":"msg","to":"true","tot":"bool"}],"action":"","property":"","from":"","to":"","reg":false,"x":750,"y":160,"wires":[["27346508bfcf1420"]]},{"id":"29fba84a.b2af58","type":"mqtt-broker","name":"","broker":"127.0.0.1","port":"1883","clientid":"","autoConnect":true,"usetls":false,"protocolVersion":"4","keepalive":"60","cleansession":true,"birthTopic":"","birthQos":"0","birthPayload":"","birthMsg":{},"closeTopic":"","closePayload":"","closeMsg":{},"willTopic":"","willQos":"0","willPayload":"","willMsg":{},"sessionExpiry":""},{"id":"22810e6edd188e0a","type":"mqtt-broker","name":"","broker":"localhost","port":"1883","clientid":"","autoConnect":true,"usetls":false,"protocolVersion":"4","keepalive":"60","cleansession":true,"birthTopic":"","birthQos":"0","birthPayload":"","birthMsg":{},"closeTopic":"","closeQos":"0","closePayload":"","closeMsg":{},"willTopic":"","willQos":"0","willPayload":"","willMsg":{},"sessionExpiry":""},{"id":"b355d20f11e87c8d","type":"ui_group","name":"Soil Gauges","tab":"54bf084c6f89bbad","order":1,"disp":true,"width":"6","collapse":false,"className":""},{"id":"54bf084c6f89bbad","type":"ui_tab","name":"Outdoor","icon":"dashboard","disabled":false,"hidden":false}]
+[{"id":"soil","type":"tab","label":"Soil monitor","disabled":false,"info":"","env":[]},{"id":"soil-group","type":"ui-group","name":"Soil monitor","page":"tower-page","width":"6","height":"1","order":2,"showTitle":true,"className":"","visible":"true","disabled":"false","groupType":"default"},{"id":"soil-moisture","type":"mqtt in","z":"soil","name":"","topic":"tower/nodes/+/state/moisture","qos":"1","datatype":"auto-detect","broker":"tower-broker","nl":false,"rap":true,"rh":0,"inputs":0,"x":180,"y":80,"wires":[["soil-moisture-gauge","soil-limits"]]},{"id":"soil-moisture-gauge","type":"ui-gauge","z":"soil","name":"","group":"soil-group","order":1,"value":"payload.value","valueType":"msg","width":"3","height":"3","gtype":"gauge-half","gstyle":"rounded","title":"Soil moisture","alwaysShowTitle":false,"floatingTitlePosition":"top-left","units":"%","icon":"","prefix":"","suffix":"","segments":[{"from":"0","color":"#0d74ce","text":"","textType":"value"}],"min":0,"max":100,"sizeThickness":16,"sizeGap":4,"sizeKeyThickness":8,"styleRounded":true,"styleGlow":false,"className":"","x":440,"y":60,"wires":[[]]},{"id":"soil-temperature","type":"mqtt in","z":"soil","name":"","topic":"tower/nodes/+/state/temperature/soil","qos":"1","datatype":"auto-detect","broker":"tower-broker","nl":false,"rap":true,"rh":0,"inputs":0,"x":180,"y":340,"wires":[["soil-temperature-gauge"]]},{"id":"soil-temperature-gauge","type":"ui-gauge","z":"soil","name":"","group":"soil-group","order":2,"value":"payload.value","valueType":"msg","width":"3","height":"3","gtype":"gauge-half","gstyle":"rounded","title":"Soil temperature","alwaysShowTitle":false,"floatingTitlePosition":"top-left","units":"°C","icon":"","prefix":"","suffix":"","segments":[{"from":"-20","color":"#d97706","text":"","textType":"value"}],"min":-20,"max":70,"sizeThickness":16,"sizeGap":4,"sizeKeyThickness":8,"styleRounded":true,"styleGlow":false,"className":"","x":490,"y":340,"wires":[[]]},{"id":"soil-limits","type":"switch","z":"soil","name":"moisture limits","property":"payload.value","propertyType":"msg","rules":[{"t":"lt","v":"30","vt":"num"},{"t":"gt","v":"70","vt":"num"},{"t":"else"}],"checkall":"false","repair":false,"outputs":3,"x":340,"y":180,"wires":[["soil-red","soil-on"],["soil-blue","soil-off"],["soil-green","soil-off"]]},{"id":"soil-red","type":"change","z":"soil","name":"red","rules":[{"t":"set","p":"payload","pt":"msg","to":"#ff0000","tot":"str"}],"action":"","property":"","from":"","to":"","reg":false,"x":520,"y":120,"wires":[["soil-strips"]]},{"id":"soil-blue","type":"change","z":"soil","name":"blue","rules":[{"t":"set","p":"payload","pt":"msg","to":"#0000ff","tot":"str"}],"action":"","property":"","from":"","to":"","reg":false,"x":520,"y":160,"wires":[["soil-strips"]]},{"id":"soil-green","type":"change","z":"soil","name":"green","rules":[{"t":"set","p":"payload","pt":"msg","to":"#00ff00","tot":"str"}],"action":"","property":"","from":"","to":"","reg":false,"x":520,"y":200,"wires":[["soil-strips"]]},{"id":"soil-on","type":"change","z":"soil","name":"relay on","rules":[{"t":"set","p":"payload","pt":"msg","to":"true","tot":"bool"}],"action":"","property":"","from":"","to":"","reg":false,"x":520,"y":240,"wires":[["soil-relays"]]},{"id":"soil-off","type":"change","z":"soil","name":"relay off","rules":[{"t":"set","p":"payload","pt":"msg","to":"false","tot":"bool"}],"action":"","property":"","from":"","to":"","reg":false,"x":520,"y":280,"wires":[["soil-relays"]]},{"id":"soil-strips","type":"function","z":"soil","name":"every strip","func":"// msg.payload is the color: every LED strip lights up in it.\nconst known = flow.get(\"known\") || {};\nconst set = (addr, what, value) => ({ topic: `tower/nodes/${addr}/set/${what}`, payload: { value } });\nreturn [Object.keys(known).flatMap((addr) => [\n    set(addr, \"strip-effect\", \"solid\"),\n    set(addr, \"strip-color\", msg.payload),\n    set(addr, \"strip\", true),\n])];","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":700,"y":160,"wires":[["soil-set"]]},{"id":"soil-relays","type":"function","z":"soil","name":"every relay","func":"// msg.payload is true (on) or false (off): every relay switches.\nconst known = flow.get(\"known\") || {};\nreturn [Object.keys(known).map((addr) => ({\n    topic: `tower/nodes/${addr}/set/power-relay`,\n    payload: { value: msg.payload },\n}))];","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":700,"y":260,"wires":[["soil-set"]]},{"id":"soil-set","type":"mqtt out","z":"soil","name":"set it","topic":"","qos":"1","retain":"false","respTopic":"","contentType":"","userProps":"","correl":"","expiry":"","broker":"tower-broker","x":860,"y":210,"wires":[]},{"id":"soil-known","type":"mqtt in","z":"soil","name":"","topic":"tower/nodes/+/state/strip","qos":"1","datatype":"auto-detect","broker":"tower-broker","nl":false,"rap":true,"rh":0,"inputs":0,"x":180,"y":420,"wires":[["soil-remember"]]},{"id":"soil-remember","type":"function","z":"soil","name":"remember the nodes","func":"// An empty message says that the node was removed.\nconst known = flow.get(\"known\") || {};\nconst addr = msg.topic.split(\"/\").slice(-3)[0];\nif (typeof msg.payload.value === \"boolean\") known[addr] = true;\nelse delete known[addr];\nflow.set(\"known\", known);","outputs":0,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":440,"y":420,"wires":[]}]
 ```
-
-<div class="container">
-  <div class="row">
-    <Image img={require('./stem-sensor-set-deploy.avif')} alt="Node-RED menu opened in Playground with the Import option highlighted"/>
-  </div>
-</div>
-
-<div class="container">
-  <div class="row">
-    <Image img={require('./stem-import-nodes.webp')} alt="Import nodes dialog: paste the flow JSON into the Clipboard field and click Import"/>
-  </div>
-</div>
 
 Click **Deploy**.
 
-<div class="container">
-  <div class="row">
-    <Image img={require('./stem-click-on-deploy.webp')} alt="Node-RED toolbar with the Deploy button highlighted"/>
-  </div>
-</div>
-
-Open the **Dashboard** tab. You will see gauges with the soil temperature and moisture.
+Above the editor, switch to **Dashboard**. You will see gauges with the soil temperature and moisture.
 
 <div class="container">
   <div class="row">
-    <Image img={require('./stem-sensor-set-dashboard.avif')} alt="Dashboard Soil Gauges panel with Soil Moisture and Soil Temperature gauges"/>
+    <Image img={require('./soil-dashboard.webp')} alt="The dashboard with gauges of soil moisture, 48.5%, and soil temperature, 21.56 °C"/>
   </div>
 </div>
 
 Put the soil sensor into a glass of water and watch the moisture and temperature change.
 
+*Note:*  
+*1. The set measures every minute. It sends the moisture when it has changed by at least 2% and the temperature when it has changed by at least 0.5 °C, otherwise every 15 minutes.*  
+*2. 0% is the reading in dry soil and 100% in wet soil. Each sensor reads a little differently: on the page of the set, on the **Settings** tab, you can enter what your sensor shows (**Reading in dry soil**, **Reading in wet soil**).*
+
 ### Signaling exceeded limits with the LED strip
 
-Upload the `twr-radio-power-controller` firmware to the **Control Set**, connect the **LED strip** and pair the set with the **Radio Dongle**. It appears as `power-controller:0`.
+Connect the **LED strip** to the **Control Set** and plug its adapter into a power socket. In TOWER Playground, open **Nodes**, click **Pair a node** and hold the button on the Core Module of the set for **5 seconds**, as you did with the Sensor Set.
 
-The LED strip changes color with the soil moisture.
+The LED strip changes color with the soil moisture: red when the soil is dry (below 30%), green when the moisture is right, and blue when it is too wet (over 70%).
 
-On the **Functions** tab of the **HARDWARIO Playground** application, you can change the moisture limits (the **LOW MOISTURE** node) and the LED strip colors (the **LED STRIP GREEN/BLUE** nodes).
+In **Flows**, you can change the moisture limits (the **moisture limits** block) and the LED strip colors (the **red**, **green** and **blue** blocks).
 
 <div class="container">
   <div class="row">
-    <Image img={require('./stem-soil-sensor-diagram.png')} alt="Node-RED flow: raw soil moisture feeds a gauge and the LOW MOISTURE switch driving LED strip colors and the relay"/>
+    <Image img={require('./soil-flow.webp')} alt="The flow Soil monitor in Node-RED: the moisture leads to a gauge and to the block moisture limits, which drives the colors of the LED strip and the relay"/>
   </div>
 </div>
 
 ### Extra: switching the relay
 
-The imported flow also includes a function that controls the relay on the Power Module. In the **LOW MOISTURE** node, you can change the value at which the relay switches on. The relay can then, for example, turn on irrigation automatically when the soil moisture is low.
+The imported flow also controls the relay on the Power Module: the relay is on while the soil is dry. In the **moisture limits** block, you can change the value at which it switches on. The relay can then, for example, turn on irrigation automatically when the soil moisture is low.

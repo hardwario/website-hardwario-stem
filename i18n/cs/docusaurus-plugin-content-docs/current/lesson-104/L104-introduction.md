@@ -12,6 +12,12 @@ Během lekce studenti sestaví a naprogramují senzor teploty a vlhkosti a namě
 
 ## Co budete v rámci lekce potřebovat?
 
-* Počítač s nainstalovanou aplikací [HARDWARIO Playground](https://github.com/hardwario/tower-legacy/releases/latest)
+* Počítač s nainstalovanými aplikacemi [TOWER Bridge](https://docs.hardwario.com/cs/tower/tower-bridge/installation/) a [TOWER Playground](https://docs.hardwario.com/cs/tower/tower-playground/installation/)
 * Projektor nebo větší monitor
 * [Sadu Bridge](https://www.hardwario.store/cs/tower/bridge-set) IoT stavebnice HARDWARIO TOWER
+
+## Před lekcí {#before-the-lesson}
+
+Každý počítač připravte jednou: v aplikaci TOWER Playground otevřete **Flows** a klikněte na **Zapnout Flows**. Poprvé to trvá až minutu.
+
+Aplikace píše, že čeká na Radio Dongle. Tahle lekce ho nepotřebuje: Bridge Module je připojený kabelem.

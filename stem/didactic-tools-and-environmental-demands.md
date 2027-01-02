@@ -23,7 +23,7 @@ import Image from '@theme/IdealImage';
     * Control Set
 * Software:
   * Web browser: we recommend Google Chrome
-  * HARDWARIO Playground
+  * TOWER Playground
 
 ## Teaching aids
 

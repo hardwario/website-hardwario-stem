@@ -1,7 +1,7 @@
 ---
 slug: iot-pulse-monitor-experiment
 title: Experiment
-description: "Experiment k lekci L108: studenti sestaví čítač impulzů ze Sady Sensor, nahrají firmware a impulzy z LED nebo magnetického senzoru zobrazí v grafu."
+description: "Experiment k lekci L108: studenti sestaví čítač impulzů ze Sady Sensor, spárují ho a impulzy z LED nebo magnetického senzoru zobrazí v grafu."
 title_meta: "Experiment (L108: IoT čítač impulzů)"
 ---
 import Image from '@theme/IdealImage';
@@ -43,45 +43,44 @@ V experimentu budeme přenášet počet impulzů, které snímá **LED** nebo **
   </div>
 </div>
 
-### 2. Nahrání firmwaru
+### 2. Připojení sady k aplikaci TOWER Playground
 
-- Připojte **Core Module** k počítači.
-- V aplikaci **Playground** v záložce **Firmware** nahrajte firmware `twr-radio-pulse-counter`.
-- Pokud aplikaci Playground ještě nemáte, stáhněte si ji a nainstalujte.
+Aplikace musí být nainstalovaná a Radio Dongle i Core Module potřebují svůj firmware. Obojí se dělá před lekcí, viz [Před lekcí](L108-introduction.md#before-the-lesson).
 
-:::tip
+1. Zasuňte **Radio Dongle** do USB portu počítače
+2. Otevřete TOWER Playground a počkejte, až bude v nabídce dole **Brána je online**
+3. Vložte do sady Sensor baterie
+4. Otevřete **Uzly** a klikněte na **Spárovat uzel**
+5. Držte tlačítko na Core Module **5 sekund**, dokud LED nezačne rychle blikat, a pak ho pusťte. Když LED 2 sekundy svítí, je sada spárovaná. Pojmenujte ji.
 
- Podívejte se na [podrobný návod k nahrání firmwaru do modulu Core Module](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/).
+### 3. Nastavení počítání impulzů
 
-:::
+Sadě je potřeba říct, co je připojené k jejím svorkám:
 
-### 3. Připojení jednotek do Playgroundu
-
-1. Zasuňte do USB portu počítače **Radio Dongle**.
-2. Otevřete aplikaci **Playground** a přejděte na záložku **Devices**.
-3. Vyberte svůj Radio Dongle ze seznamu USB zařízení a klikněte na **Connect**.
-4. Klikněte na **Start pairing**.
-5. Vložte do sady Sensor baterie. Po úspěšném spárování se zobrazí zařízení s názvem `radio-pulse-counter:0`.
+1. Na stránce **Uzly** otevřete sadu a přepněte se na záložku **Nastavení**.
+2. V položce **Na svorce A** vyberte **Impulzy**.
+3. Stiskněte tlačítko na Core Module. Sada změnu přijme a začne počítat.
 
 ---
 
 ### 4. Zobrazení počtu impulzů
 
-1. Přepněte se na záložku **Functions**.
-2. Importujte tento **flow**:
-
+1. Otevřete **Flows**.
+2. V nabídce editoru (vpravo nahoře) zvolte **Import**, vložte tento flow a potvrďte tlačítkem **Import**:
 
 ```json
-[{"id":"aadabfa1408a1d6f","type":"tab","label":"Pulse counter","disabled":false,"info":"","env":[]},{"id":"40233bb3597a5655","type":"mqtt in","z":"aadabfa1408a1d6f","name":"","topic":"node/radio-pulse-counter:0/pulse-counter/a/count","qos":"2","datatype":"auto","broker":"29fba84a.b2af58","nl":false,"rap":true,"rh":0,"inputs":0,"x":350,"y":180,"wires":[["4ad69dcbbbb6be2b","c4329fa59059d5ce","655a178d4a5198ef"]]},{"id":"4ad69dcbbbb6be2b","type":"ui_text","z":"aadabfa1408a1d6f","group":"57ff470b.93fdf8","order":22,"width":0,"height":0,"name":"","label":"Pulses","format":"{{msg.payload}}","layout":"row-spread","className":"","x":720,"y":120,"wires":[]},{"id":"c4329fa59059d5ce","type":"ui_chart","z":"aadabfa1408a1d6f","name":"","group":"57ff470b.93fdf8","order":23,"width":0,"height":0,"label":"Pulses in time","chartType":"line","legend":"false","xformat":"HH:mm:ss","interpolate":"linear","nodata":"","dot":false,"ymin":"","ymax":"","removeOlder":1,"removeOlderPoints":"","removeOlderUnit":"3600","cutout":0,"useOneColor":false,"useUTC":false,"colors":["#1f77b4","#aec7e8","#ff7f0e","#2ca02c","#98df8a","#d62728","#ff9896","#9467bd","#c5b0d5"],"outputs":1,"useDifferentColor":false,"className":"","x":760,"y":180,"wires":[[]]},{"id":"655a178d4a5198ef","type":"switch","z":"aadabfa1408a1d6f","name":"","property":"payload","propertyType":"msg","rules":[{"t":"eq","v":"30","vt":"str"},{"t":"eq","v":"70","vt":"str"}],"checkall":"true","repair":false,"outputs":2,"x":670,"y":260,"wires":[["58553e8bbf45d8c7"],["9c5daf0013adf09a"]]},{"id":"58553e8bbf45d8c7","type":"change","z":"aadabfa1408a1d6f","name":"","rules":[{"t":"set","p":"payload","pt":"msg","to":"30 ticks detected","tot":"str"}],"action":"","property":"","from":"","to":"","reg":false,"x":840,"y":240,"wires":[["bda64a03ae5bd8dd"]]},{"id":"bda64a03ae5bd8dd","type":"ui_toast","z":"aadabfa1408a1d6f","position":"dialog","displayTime":"3","highlight":"","sendall":true,"outputs":1,"ok":"OK","cancel":"","raw":false,"className":"","topic":"","name":"","x":1050,"y":260,"wires":[[]]},{"id":"9c5daf0013adf09a","type":"change","z":"aadabfa1408a1d6f","name":"","rules":[{"t":"set","p":"payload","pt":"msg","to":"70 ticks detected","tot":"str"}],"action":"","property":"","from":"","to":"","reg":false,"x":840,"y":280,"wires":[["bda64a03ae5bd8dd"]]},{"id":"29fba84a.b2af58","type":"mqtt-broker","name":"","broker":"127.0.0.1","port":"1883","clientid":"","autoConnect":true,"usetls":false,"protocolVersion":"4","keepalive":"60","cleansession":true,"birthTopic":"","birthQos":"0","birthPayload":"","birthMsg":{},"closeTopic":"","closePayload":"","closeMsg":{},"willTopic":"","willQos":"0","willPayload":"","willMsg":{},"sessionExpiry":""},{"id":"57ff470b.93fdf8","type":"ui_group","name":"Default","tab":"11207769.c31889","order":1,"disp":true,"width":"6","collapse":false},{"id":"11207769.c31889","type":"ui_tab","name":"Home","icon":"dashboard"}]
+[{"id":"pulses","type":"tab","label":"Čítač impulzů","disabled":false,"info":"","env":[]},{"id":"pulses-group","type":"ui-group","name":"Čítač impulzů","page":"tower-page","width":"6","height":"1","order":2,"showTitle":true,"className":"","visible":"true","disabled":"false","groupType":"default"},{"id":"pulses-in","type":"mqtt in","z":"pulses","name":"","topic":"tower/nodes/+/state/count-a","qos":"1","datatype":"auto-detect","broker":"tower-broker","nl":false,"rap":true,"rh":0,"inputs":0,"x":180,"y":100,"wires":[["pulses-text","pulses-chart","pulses-limits"]]},{"id":"pulses-text","type":"ui-text","z":"pulses","name":"","group":"pulses-group","order":1,"width":"6","height":"1","label":"Počet impulzů: ","value":"payload.value","valueType":"msg","format":"{{msg.payload}}","layout":"row-left","style":false,"font":"","fontSize":16,"color":"#717171","wrapText":false,"className":"","x":450,"y":60,"wires":[]},{"id":"pulses-chart","type":"ui-chart","z":"pulses","name":"","group":"pulses-group","label":"Impulzy v čase","order":2,"chartType":"line","category":"Impulzy v čase","categoryType":"str","xAxisLabel":"","xAxisProperty":"","xAxisPropertyType":"timestamp","xAxisType":"time","xAxisFormat":"","xAxisFormatType":"auto","xmin":"","xmax":"","yAxisLabel":"","yAxisProperty":"payload.value","yAxisPropertyType":"msg","ymin":"","ymax":"","bins":10,"action":"append","stackSeries":false,"pointShape":"circle","pointRadius":3,"showLegend":false,"removeOlder":"1","removeOlderUnit":"3600","removeOlderPoints":"","colors":["#0d74ce","#d97706","#16a34a","#dc2626","#7c3aed","#0891b2","#be185d","#65a30d","#57534e"],"textColor":["#666666"],"textColorDefault":true,"gridColor":["#e5e5e5"],"gridColorDefault":true,"width":"6","height":"6","className":"","interpolation":"linear","x":480,"y":120,"wires":[[]]},{"id":"pulses-limits","type":"switch","z":"pulses","name":"limity","property":"payload.value","propertyType":"msg","rules":[{"t":"gte","v":"70","vt":"num"},{"t":"gte","v":"30","vt":"num"}],"checkall":"false","repair":false,"outputs":2,"x":330,"y":200,"wires":[["pulses-70"],["pulses-30"]]},{"id":"pulses-70","type":"change","z":"pulses","name":"70 impulzů","rules":[{"t":"set","p":"payload","pt":"msg","to":"Napočítáno 70 impulzů","tot":"str"}],"action":"","property":"","from":"","to":"","reg":false,"x":490,"y":180,"wires":[["pulses-once"]]},{"id":"pulses-30","type":"change","z":"pulses","name":"30 impulzů","rules":[{"t":"set","p":"payload","pt":"msg","to":"Napočítáno 30 impulzů","tot":"str"}],"action":"","property":"","from":"","to":"","reg":false,"x":490,"y":240,"wires":[["pulses-once"]]},{"id":"pulses-once","type":"rbe","z":"pulses","name":"jen jednou","func":"rbe","gap":"","start":"","inout":"out","septopics":false,"property":"payload","topi":"topic","x":650,"y":210,"wires":[["pulses-notice"]]},{"id":"pulses-notice","type":"ui-notification","z":"pulses","name":"","ui":"tower-dashboard","position":"top right","colorDefault":true,"color":"#000000","displayTime":"5","showCountdown":true,"outputs":1,"allowDismiss":true,"dismissText":"Zavřít","allowConfirm":false,"confirmText":"","showInput":false,"inputType":"text","inputLabel":"","raw":false,"className":"","x":830,"y":210,"wires":[[]]}]
 ```
+
+3. Změny potvrďte tlačítkem **Deploy**.
+
 <div class="container">
   <div class="row">
-    <Image img={require('./stem-diagram.png')} alt="Flow v Node-RED: počet impulzů vede do textu Pulses, grafu Pulses in time a uzlu switch zobrazujícího dialog"/>
+    <Image img={require('./pulse-counter-flow.webp')} alt="Flow Čítač impulzů v Node-RED: počet vede do textu, grafu a bloku switch, který při 30 a 70 impulzech zobrazí upozornění"/>
   </div>
 </div>
 
-3. Přepněte se na záložku **Messages**. Pokud vše proběhlo správně, uvidíte příchozí zprávy ze sady Sensor.
-4. Přepněte se na záložku **Dashboard**: zobrazí se graf s počtem impulzů.
+4. Nad editorem se přepněte na **Dashboard**: zobrazí se počet impulzů a jeho graf.
 
 :::info
 
@@ -89,13 +88,14 @@ V experimentu budeme přenášet počet impulzů, které snímá **LED** nebo **
 
 :::
 
- <div class="container">
+<div class="container">
   <div class="row">
-    <Image img={require('./stem-result.webp')} alt="Dashboard Node-RED s počtem impulzů, grafem Pulses in time a dialogem Pulse counter hlásícím 30 ticks detected"/>
+    <Image img={require('./pulse-counter-dashboard.webp')} alt="Dashboard s počtem impulzů, 34, jeho grafem a upozorněním Napočítáno 30 impulzů"/>
   </div>
 </div>
 
-
-
-
-
+*Pozn.:*  
+*1. Sada počítá neustále a nový počet odesílá každou minutu.*  
+*2. Chcete-li během lekce vidět změny dřív, zkraťte na záložce **Nastavení** položku **Měřit každých**, například na 10 s.*  
+*3. Na stránce sady můžete nastavit i **Počet, svorka A**: na nulu před novým měřením, nebo na číslo, které ukazuje měřidlo.*  
+*4. Pokud je signálový vodič vašeho snímače na svorce B, nastavte na **Impulzy** položku **Na svorce B** a v bloku **mqtt in** změňte konec topicu na `count-b`.*

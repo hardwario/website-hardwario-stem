@@ -68,6 +68,7 @@ function linkTargets(text, fileDir) {
  * differences are not drift and are folded away before comparing:
  * - the store's page in the locale (www.hardwario.store/cs/…),
  * - www.hardwario.com's page in the locale (/cs/…),
+ * - the documentation's page in the locale (docs.hardwario.com/cs/…),
  * - a Wikipedia article in the reader's language (the title is localized too, so any
  *   Wikipedia link stands for any other),
  * - this site's own pages with the locale prefix (/cs/projects/… is /projects/… in cs),
@@ -77,6 +78,7 @@ function sameTarget(url, locale) {
   let u = url
     .replace(new RegExp(`^(https://www\\.hardwario\\.store)/${locale}(?=[/?#]|$)`), '$1')
     .replace(new RegExp(`^(https://www\\.hardwario\\.com)/${locale}(?=[/?#]|$)`), '$1')
+    .replace(new RegExp(`^(https://docs\\.hardwario\\.com)/${locale}(?=[/?#]|$)`), '$1')
     .replace(new RegExp(`^/${locale}(?=/)`), '');
   if (/^https?:\/\/[a-z-]+\.(?:m\.)?wikipedia\.org\/wiki\//i.test(u)) return 'wikipedia';
   return u.replace(/\/(?=[?#]|$)/, '');
@@ -99,13 +101,14 @@ const frontMatterSlug = (text) => (text.match(/^slug:\s*(.+)$/m) || [])[1];
  * A message a reader sees (a notification text in a Node-RED function) may be
  * translated, so string literals with a space in them are masked before code is
  * compared. Topics, keys and other identifiers have no spaces and stay checked.
- * The same holds for the labels of a Node-RED dashboard and for the crystal ball's
- * list of answers, where a message may be a single word.
+ * The same holds for the crystal ball's list of answers and for what a Node-RED flow
+ * shows (the names of its blocks, the labels and titles on its dashboard, the text of a
+ * button), where a message may be a single word.
  */
 const maskMessages = (code) =>
   code
     .replace(/^var answers = \[[^\]\n]*\]/gm, 'var answers = […]')
-    .replace(/"label":"[^"\n]*"/g, '"label":"…"')
+    .replace(/"(label|name|title|category|dismissText)":"[^"\n]*"/g, '"$1":"…"')
     .replace(/"[^"\n]*\s[^"\n]*"/g, '"…"');
 
 /**

@@ -1,7 +1,7 @@
 ---
 slug: hardwario-tower-iot-kit-theory
 title: Teorie
-description: "Teorie k lekci L102: moduly stavebnice TOWER se systémem Plug&Make, komunikace sub-GHz, LoRaWAN, Sigfox či NB-IoT a záložky aplikace HARDWARIO Playground."
+description: "Teorie k lekci L102: moduly stavebnice TOWER se systémem Plug&Make, komunikace sub-GHz, LoRaWAN, Sigfox či NB-IoT a stránky aplikace TOWER Playground."
 title_meta: "Teorie (L102: IoT stavebnice TOWER)"
 ---
 import Image from '@theme/IdealImage';
@@ -17,7 +17,7 @@ import Image from '@theme/IdealImage';
 * Systém Plug&Make, díky kterému se moduly skládají bez pájení a drátování ([videonávod](https://www.youtube.com/watch?v=OCPPKXzCBg0))
 * Bezdrátové řešení s velmi nízkou spotřebou energie, díky čemuž je instalace snadná a jednotky vydrží běžet z baterií i několik let
 * Otevřený (open-source) přístup, který umožňuje integraci s dalšími platformami: [GitHub](https://github.com/hardwario)
-* Vzorový firmware k okamžitému použití: [GitHub](https://github.com/hardwario)
+* Vzorový firmware k okamžitému použití: [GitHub](https://github.com/hardwario/tower)
 * Široká nabídka modelů krabiček pro 3D tisk, včetně služby 3D tisku ([e-shop](https://www.hardwario.store/cs/accessories/enclosures))
 * Podrobné návody a technická podpora, které pomáhají zákazníkům při práci se stavebnicí ([dokumentace](https://docs.hardwario.com/tower/))
 
@@ -36,28 +36,34 @@ import Image from '@theme/IdealImage';
   </div>
 </div>
 
-## Popis aplikace Playground
+## Popis aplikace TOWER Playground
 
-**HARDWARIO Playground** je aplikace pro nahrávání firmwaru, párování sestav a programování funkcí IoT stavebnice HARDWARIO TOWER. Je dostupná pro počítače s operačními systémy Windows, Linux, Ubuntu a Apple macOS.
+**TOWER Playground** je aplikace pro nahrávání firmwaru, párování sestav a programování funkcí IoT stavebnice HARDWARIO TOWER. Je dostupná pro počítače s operačními systémy Windows, Linux a Apple macOS.
 
-V aplikaci **HARDWARIO Playground** můžete:
+V aplikaci **TOWER Playground** můžete:
 
 * připojit svou krabičku (IoT sestavu) k počítači,
 * upravovat a nastavovat funkce své sestavy,
-* nahrávat do sestavy firmware (pokud nevíte, co to je, podívejte se [sem](https://docs.hardwario.com/tower/firmware-development/firmware-quick-start/)),
+* nahrávat do sestavy firmware (pokud nevíte, co to je, podívejte se [sem](https://docs.hardwario.com/cs/tower/tower-playground/devices/)),
 * nebo v přehledných grafech a vizualizacích sledovat, co sestava dělá.
 
 <div class="container">
   <div class="row">
-    <Image img={require('./tower-diagram.avif')} alt="Záložka Functions v aplikaci HARDWARIO Playground s flow Node-RED a uzly MQTT pro climate-monitor"/>
+    <Image img={require('./tower-playground.webp')} alt="Přehled v aplikaci TOWER Playground s kartami několika sestav: termostat, relé s LED páskem, detektor pohybu a tlačítko"/>
   </div>
 </div>
 
-### Záložky aplikace Playground
+### Stránky aplikace TOWER Playground
 
-1. **Devices** je ze všech záložek nejdůležitější. Spárujete v ní sestavu s USB donglem (Radio Dongle), a tím i s počítačem, a pak už můžete vesele tvořit. 
-2. **Bridge** je záložka pro připojení speciálního modulu Bridge Module.
-3. **Functions** je záložka, kde jednoduchým přetahováním takzvaných uzlů určíte, jak se má sestava chovat v různých situacích, třeba když stisknete tlačítko nebo se změní okolní teplota. Toto jednoduché programování běží v prostředí Node-RED, o kterém se víc dozvíte [tady](https://docs.hardwario.com/tower/desktop-programming/node-red-programming/).
-4. Na záložce **Dashboard** časem uvidíte aktivitu své krabičky v přehledných barevných grafech. Chcete sledovat, jak v učebně klesala a stoupala teplota? Žádný problém. Jak vytvořit povedený dashboard, popisuje [návod](https://docs.hardwario.com/tower/desktop-programming/data-visualization), který jsme pro vás připravili.
-5. Na záložce **Messages** uvidíte každou hodnotu, kterou sestava zaznamená, ať už jde o stisk tlačítka, změnu polohy, nebo naměřenou teplotu.
-6. A nakonec tu máme záložku **Firmware**. Tady na pár kliknutí nahrajete do modulu Core Module firmware, tedy program, který zařízení řídí. Víc o firmwaru se dozvíte [tady](https://docs.hardwario.com/tower/firmware-development/firmware-quick-start/).
+1. Na stránce **Přehled** uvidíte aktivitu své krabičky v přehledných barevných grafech. Každá spárovaná sestava tu má svou kartu. Chcete sledovat, jak v učebně klesala a stoupala teplota? Žádný problém. Jak se s grafy pracuje, popisuje [návod](https://docs.hardwario.com/cs/tower/tower-playground/dashboard/), který jsme pro vás připravili.
+2. **Uzly** jsou ze všech stránek nejdůležitější. Spárujete na nich sestavu s USB donglem (Radio Dongle), a tím i s počítačem, pojmenujete ji a nastavíte, a pak už můžete vesele tvořit. Každé spárované sestavě říká aplikace uzel.
+3. Na stránce **Pravidla** v jednoduchém formuláři určíte, co se má stát samo, třeba že se po stisku tlačítka rozsvítí světlo.
+4. **Flows** je stránka, kde jednoduchým přetahováním takzvaných bloků určíte, jak se má sestava chovat v různých situacích, třeba když stisknete tlačítko nebo se změní okolní teplota. Toto jednoduché programování běží v prostředí Node-RED, o kterém se víc dozvíte [tady](https://docs.hardwario.com/cs/tower/tower-playground/flows/). Můžete si v něm vytvořit i vlastní dashboard.
+5. **Historie** uchovává všechny naměřené hodnoty a události, porovná sestavy mezi sebou a data vyexportuje pro tabulkový procesor.
+6. Na stránce **Zprávy** uvidíte každou hodnotu, kterou sestava zaznamená, ať už jde o stisk tlačítka, změnu polohy, nebo naměřenou teplotu. Můžete tu poslat i vlastní zprávu.
+7. Na stránce **Zařízení** na pár kliknutí nahrajete do Radio Dongle a do modulu Core Module firmware, tedy program, který zařízení řídí. Víc o firmwaru se dozvíte [tady](https://docs.hardwario.com/cs/tower/tower-playground/devices/).
+8. **Konzole** ukazuje, co o své práci hlásí deska připojená kabelem USB. Využijete ji hlavně při psaní vlastního firmwaru.
+9. Na stránce **Propojení** zjistíte, jak ke svým sestavám připojit další programy.
+10. A nakonec tu máme **Nastavení** a **Příručku**.
+
+Bridge Module, který připojuje moduly a tagy k počítači kabelem USB, má vlastní aplikaci: [TOWER Bridge](https://docs.hardwario.com/cs/tower/tower-bridge/).
