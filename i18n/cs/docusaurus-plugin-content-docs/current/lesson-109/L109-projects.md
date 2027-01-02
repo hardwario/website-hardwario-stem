@@ -45,7 +45,7 @@ Studenti zkoušejí další projekty k tématu lekce nebo hledají nápady metod
   >
     <div style={{ display: 'flex', alignItems: 'center' }}>
       <Image img={require('./stem-soil-sensor.avif')} alt="Senzor půdní vlhkosti v květináči s kvetoucí rostlinou"
-      style={{ width: '40px', height: '40px', marginRight: '12px', objectFit: 'cover' }}
+      style={{ width: '40px', height: '40px', flexShrink: 0, marginRight: '12px', objectFit: 'cover' }}
       />
       <div>
         <strong>Measure Soil Moisture with HARDWARIO IoT Kit</strong>
@@ -88,7 +88,7 @@ Studenti zkoušejí další projekty k tématu lekce nebo hledají nápady metod
   >
     <div style={{ display: 'flex', alignItems: 'center' }}>
       <Image img={require('./stem-soil-sensor-arduino.avif')} alt="Půdní senzor v květináči vedle desek ESP32, Arduino Uno a ESP8266"
-      style={{ width: '40px', height: '40px', marginRight: '12px', objectFit: 'cover' }}
+      style={{ width: '40px', height: '40px', flexShrink: 0, marginRight: '12px', objectFit: 'cover' }}
       />
       <div>
         <strong>Soil Sensor with Arduino / ESP8266 / ESP32</strong>
@@ -130,7 +130,7 @@ Studenti zkoušejí další projekty k tématu lekce nebo hledají nápady metod
   >
     <div style={{ display: 'flex', alignItems: 'center' }}>
       <Image img={require('./stem-soil-humidity-monitoring.avif')} alt="Sonda půdního senzoru zapíchnutá v záhonu mezi afrikány"
-      style={{ width: '40px', height: '40px', marginRight: '12px', borderRadius: '8px', objectFit: 'cover' }}
+      style={{ width: '40px', height: '40px', flexShrink: 0, marginRight: '12px', borderRadius: '8px', objectFit: 'cover' }}
       />
       <div>
         <strong>Soil humidity monitoring using LoRaWAN and HARDWARIO</strong>
