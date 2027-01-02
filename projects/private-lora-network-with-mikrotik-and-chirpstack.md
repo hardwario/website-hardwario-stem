@@ -10,11 +10,11 @@ This tutorial explains how to set up a private LoRaWAN network with the MikroTik
 
 ## MikroTik wAP LR8 Kit Quick Start
 
-Connect to the MikroTik following the official [wAP LR8 kit quick guide](https://help.mikrotik.com/docs/spaces/QG/pages/15303333/Quick+Guide+G17-a+-+wAP+LR8+kit). The first connection works over Wi-Fi only; we'll change that later.
+Connect to the MikroTik following the official [wAP LR8 kit quick guide](https://manual.mikrotik.com/hardware/quick-guide-g17-a-wap-lr8-kit/). The first connection works over Wi-Fi only; we'll change that later.
 
 :::info
 
-If you ever need to reset the MikroTik to factory settings, [follow these instructions](https://help.mikrotik.com/docs/spaces/ROS/pages/24805498/RouterOS+configuration+reset). Watch the right green LED: the Wi-Fi LED under the power jack.
+If you ever need to reset the MikroTik to factory settings, [follow these instructions](https://manual.mikrotik.com/docs/getting-started/configuration-management/routeros-configuration-reset/). Watch the right green LED: the Wi-Fi LED under the power jack.
 
 There is another green LED inside the unit, on the LoRa card, which blinks after startup and can be confusing. Ignore that one.
 
