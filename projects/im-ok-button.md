@@ -16,9 +16,9 @@ All you need is the **box with a button** and the **USB dongle**, so the basic H
 
 ## Get it started in Node-RED
 
-1. Assemble the Start Set and pair it. The Core Module needs the **twr-radio-push-button** firmware. If you don't know how to download the firmware or what it is, [you'll find out here](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/).
+1. Assemble the Start Set and pair it. The Core Module needs the **twr-radio-push-button** firmware. If you don't know how to download the firmware or what it is, [you'll find out here](https://docs.hardwario.com/tower/previous-generation/#installing-firmware).
 
-2. In Playground, click the **Functions tab**, where you'll find the [Node-RED](https://docs.hardwario.com/tower/desktop-programming/node-red-programming/) programming workspace.
+2. In Playground, click the **Functions tab**, where you'll find the [Node-RED](https://docs.hardwario.com/tower/previous-generation/) programming workspace.
 
 3. Place a light purple bubble, also called a node, on the Node-RED workspace. You'll find it on the left as **mqtt in** in the **network** section.
 

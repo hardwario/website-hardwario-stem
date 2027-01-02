@@ -17,11 +17,17 @@ Pokud máte Sadu Start, budete k ní potřebovat ještě [**PIR Module**](https:
 ## Stáhněte si nový firmware
 
 1. Pokud jste to ještě neudělali, sestavte Sadu Motion.
-2. Do modulu Core Module nahrajte speciální firmware **twr-radio-burglar-alarm** (najdete ho mezi ostatním firmwarem v Playgroundu). Díky tomuto firmwaru krabička odhalí zloděje. 👂
+2. Do modulu Core Module nahrajte speciální firmware **twr-radio-burglar-alarm**. Díky tomuto firmwaru krabička odhalí zloděje. 👂
+
+:::caution
+
+Firmware **twr-radio-burglar-alarm** už se nedá stáhnout. Projekt funguje jen s modulem Core Module, ve kterém už je nahraný.
+
+:::
 
 ![Sestavení Sady Motion](./img/thief-trap/image20.png)
 
-**Náš tip**: Nevíte, jak si firmware stáhnout nebo co to je? [Najdete to tady](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/).
+**Náš tip**: Nevíte, jak si firmware stáhnout nebo co to je? [Najdete to tady](https://docs.hardwario.com/tower/previous-generation/#installing-firmware).
 
 3. Spárujte modul Core Module s USB donglem. Hned po spárování uvidíte, že se alias modulu Core Module změnil na **burglar-alarm**.
 
@@ -61,7 +67,7 @@ Krabička se s vaším telefonem propojí přes aplikaci **Blynk IoT**, kam vám
 
 ## Načtěte v Node-RED přepínač alarmu
 
-1. V Playgroundu klikněte na **záložku Functions**, kde je programovací plocha [Node-RED](https://docs.hardwario.com/tower/desktop-programming/node-red-programming/). 🤖
+1. V Playgroundu klikněte na **záložku Functions**, kde je programovací plocha [Node-RED](https://docs.hardwario.com/tower/previous-generation/). 🤖
 2. Pusťte se do programování rovnou po hlavě. První uzel totiž bude obsahovat malý kousek JavaScriptu. Na plochu ho vložíte jako uzel **Function** ze stejnojmenné sekce.
 
 Dvakrát na něj klikněte a do pole **Name** napište název uzlu: Int parser.

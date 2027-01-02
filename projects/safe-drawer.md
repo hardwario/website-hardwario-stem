@@ -18,9 +18,9 @@ You only need a **box with a button** and a **Radio Dongle**, so the basic HARDW
 
 1. Flash the special **twr-radio-move-detector-x-axis** firmware to the Core Module (you'll find it among the other firmware in Playground). It makes the box more sensitive to movement. 👌
 
-**Our tip:** Don't know how to get the firmware or what it is? [Find out here](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/).
+**Our tip:** Don't know how to get the firmware or what it is? [Find out here](https://docs.hardwario.com/tower/previous-generation/#installing-firmware).
 
-2. [Pair the Core Module with the Radio Dongle](https://docs.hardwario.com/tower/desktop-programming/radio-network-management/#pairing-new-devices). Right after pairing, you'll see the Core Module's alias change to **x-axis-detector**.
+2. [Pair the Core Module with the Radio Dongle](https://docs.hardwario.com/tower/previous-generation/#pairing-a-node). Right after pairing, you'll see the Core Module's alias change to **x-axis-detector**.
 
 <div class="container">
   <div class="row">
@@ -58,7 +58,7 @@ Your box reports to your phone through the **Blynk IoT** app. 📱 You'll set up
 
 ## Set up the message in Node-RED
 
-1. In Playground, click the **Functions tab**, home of the [Node-RED](https://docs.hardwario.com/tower/desktop-programming/node-red-programming/) programming canvas.
+1. In Playground, click the **Functions tab**, home of the [Node-RED](https://docs.hardwario.com/tower/previous-generation/) programming canvas.
 
 2. Start as always: first place an **mqtt in** node from the network section on the canvas.
 

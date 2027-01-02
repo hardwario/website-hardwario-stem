@@ -67,7 +67,7 @@ In this step, you'll run the **Playground** app. It manages the Radio Dongle and
 
 :::info
 
-If you can't see the Radio Dongle among the devices, see the [Troubleshooting](https://docs.hardwario.com/tower/firmware-development/firmware-quick-start/#troubleshooting) section.
+If you can't see the Radio Dongle among the devices, see the [Troubleshooting](https://docs.hardwario.com/tower/previous-generation/#building-the-firmware) section.
 
 :::
 
@@ -163,8 +163,8 @@ This **Push Button** project shows the basics in a few simple steps. Learn more 
 
 * Check out other HARDWARIO [**projects**](projects-overview.md).
 * Take a look at the [**module overview**](https://docs.hardwario.com/tower/hardware-modules/).
-* Learn how to control LEDs and relays with [**MQTT**](https://docs.hardwario.com/tower/mqtt-protocol/) and the [**HARDWARIO MQTT topics**](https://docs.hardwario.com/tower/mqtt-protocol/topics-reference/).
-* Try other [**integrations**](https://docs.hardwario.com/tower/category/platform-integrations/) with **Grafana**, **Blynk**, **IFTTT**, **Ubidots** and more.
-* Use your [**Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/) or another single-board computer (SBC) as a server.
-* [**Flash other firmware**](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/) or [**write your own firmware**](https://docs.hardwario.com/tower/firmware-sdk/) for the **Core Module**.
+* Learn how to control LEDs and relays with [**MQTT**](https://docs.hardwario.com/tower/previous-generation/#mqtt-topics) and the [**HARDWARIO MQTT topics**](https://docs.hardwario.com/tower/previous-generation/#mqtt-topics).
+* Try other [**integrations**](https://docs.hardwario.com/tower/previous-generation/) with **Grafana**, **Blynk**, **IFTTT**, **Ubidots** and more.
+* Use your [**Raspberry Pi**](https://docs.hardwario.com/tower/previous-generation/#on-a-server) or another single-board computer (SBC) as a server.
+* [**Flash other firmware**](https://docs.hardwario.com/tower/previous-generation/#installing-firmware) or [**write your own firmware**](https://docs.hardwario.com/tower/previous-generation/#building-the-firmware) for the **Core Module**.
 * Check the [**Core Module pinout**](https://docs.hardwario.com/tower/hardware-modules/header-pinout/#core-module-pinout) and add your own buttons, relays and sensors.

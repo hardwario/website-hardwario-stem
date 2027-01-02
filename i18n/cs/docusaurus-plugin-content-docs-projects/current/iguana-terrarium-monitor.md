@@ -18,7 +18,7 @@ Pokud máte Sadu Start, budete k ní potřebovat ještě [Climate Module](https:
 
 ## Připravte si krabičku
 
-1. Sestavte a spárujte Sadu Clime. Pokud to děláte poprvé, [máme pro vás jednoduchou příručku](/mini-course/lesson-1/). Postup je stejný jako u Sady Start. Do modulu Core Module potřebujete firmware **twr-radio-climate-monitor**. Pokud nevíte, jak si firmware stáhnout nebo co to je, <a href="https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/" target="_blank">najdete to tady</a>.
+1. Sestavte a spárujte Sadu Clime. Pokud to děláte poprvé, [máme pro vás jednoduchou příručku](/mini-course/lesson-1/). Postup je stejný jako u Sady Start. Do modulu Core Module potřebujete firmware **twr-radio-climate-monitor**. Pokud nevíte, jak si firmware stáhnout nebo co to je, <a href="https://docs.hardwario.com/tower/previous-generation/#installing-firmware" target="_blank">najdete to tady</a>.
 2. Změny teploty, osvětlenosti, vlhkosti a tlaku vzduchu uvidíte v Playgroundu v záložce **Messages**.
 
 <div class="container"> <div class="row"> <Image img={require('./img/iguana-terrarium-monitor/iguana-terrarium-monitor-1.webp')} alt="Záložka Messages v Playgroundu s topicy climate-monitor a hodnotami teploty, orientace a přítomnosti"/> </div> </div>

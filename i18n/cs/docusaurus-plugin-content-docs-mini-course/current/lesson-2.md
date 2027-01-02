@@ -28,7 +28,7 @@ Vytvořte program, který zpracuje výstupy z **PIR Module**.
 :::info
 
 Tento text nenahrazuje úplnou dokumentaci **Node-RED**.
-Chcete-li proniknout hlouběji, doporučujeme [oficiální příklady](https://docs.hardwario.com/tower/desktop-programming/node-red-programming/).
+Chcete-li proniknout hlouběji, doporučujeme [oficiální příklady](https://docs.hardwario.com/tower/previous-generation/).
 
 :::
 

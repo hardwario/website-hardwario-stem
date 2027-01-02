@@ -16,8 +16,8 @@ Stačí vám k tomu základní [**Sada Start**](https://www.hardwario.store/cs/t
 
 ## Rozjeďte to v Node-RED
 
-1. Sestavte Sadu Start a spárujte ji. Do modulu Core Module budete potřebovat firmware **twr-radio-push-button**. Pokud to děláte poprvé nebo nevíte, co to firmware vlastně je a jak ho nahrát, připravili jsme pro vás [jednoduchý návod](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/).
-2. V Playgroundu klikněte na záložku **Functions**, kde najdete programovací prostředí [Node-RED](https://docs.hardwario.com/tower/desktop-programming/node-red-programming/). 🤖
+1. Sestavte Sadu Start a spárujte ji. Do modulu Core Module budete potřebovat firmware **twr-radio-push-button**. Pokud to děláte poprvé nebo nevíte, co to firmware vlastně je a jak ho nahrát, připravili jsme pro vás [jednoduchý návod](https://docs.hardwario.com/tower/previous-generation/#installing-firmware).
+2. V Playgroundu klikněte na záložku **Functions**, kde najdete programovací prostředí [Node-RED](https://docs.hardwario.com/tower/previous-generation/). 🤖
 3. Z palety vlevo přetáhněte na plochu Node-RED uzel **mqtt in** ze sekce **network**.
 
 <div class="container">

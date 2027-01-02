@@ -28,11 +28,11 @@ This guide walks you through the **Radio Climate Monitor** project. At the end, 
 * One of the following:
   
   * **HARDWARIO Playground** installed \(recommended\).
-    See [**Playground Installation**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/) for details.
+    See [**Playground Installation**](https://docs.hardwario.com/tower/previous-generation/) for details.
   * **Raspberry Pi** with the **HARDWARIO Raspbian** distribution.
-    See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/server-raspberry-pi/) for details.
+    See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/previous-generation/#on-a-server) for details.
   * **HARDWARIO Toolchain** installed.
-    See [**Command Line Tools**](https://docs.hardwario.com/tower/command-line-tools/) for details.
+    See [**Command Line Tools**](https://docs.hardwario.com/tower/previous-generation/#keeping-an-existing-network-running) for details.
 
 ## Firmware Upload
 
@@ -220,6 +220,6 @@ You'll find enclosures for TOWER kits in the [**Enclosures**](https://www.hardwa
 
 ### Related Documents
 
-* [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/server-raspberry-pi/)
-* [**Command Line Tools**](https://docs.hardwario.com/tower/command-line-tools/)
-* [**Grafana Visualization**](https://docs.hardwario.com/tower/platform-integrations/grafana-visualization/#example-output-for-wireless-climate-monitor-and-wireless-co2-monitor-projects)
+* [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/previous-generation/#on-a-server)
+* [**Command Line Tools**](https://docs.hardwario.com/tower/previous-generation/#keeping-an-existing-network-running)
+* [**Grafana Visualization**](https://docs.hardwario.com/tower/previous-generation/#history)

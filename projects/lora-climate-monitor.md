@@ -31,7 +31,7 @@ The firmware appears in the list only after you tick **Show all**.
 
 ## LoRa Configuration
 
-To configure the LoRa keys, follow the [LoRa AT Commands Configuration](https://docs.hardwario.com/tower/radio-communication/lora-at-commands/) guide.
+To configure the LoRa keys, follow the [LoRa AT Commands Configuration](https://docs.hardwario.com/tower/previous-generation/#lora) guide.
 
 ## Transmitting the Data
 
@@ -44,7 +44,7 @@ The LoRa Climate Monitor sends a LoRa packet:
 
 ## Reading the Data
 
-The data is encoded in the LoRa message, and you get the values back by extracting the right bits; the [README.md file](https://github.com/bigclownlabs/bcf-lora-climate-monitor/blob/master/README.md#buffer) explains how. You can also use `decode.py`, a Python [script in the repository](https://github.com/bigclownlabs/bcf-lora-climate-monitor). The same directory also contains `ttn.js`, which decodes the values directly in the TTN backend so you can pass them on, for example straight to Ubidots.
+The data is encoded in the LoRa message, and you get the values back by extracting the right bits; the [README.md file](https://github.com/hardwario/tower-legacy/blob/main/applications/twr-lora-climate-monitor/README.md#buffer) explains how. You can also use `decode.py`, a Python [script in the repository](https://github.com/hardwario/tower-legacy/tree/main/applications/twr-lora-climate-monitor). The same directory also contains `ttn.js`, which decodes the values directly in the TTN backend so you can pass them on, for example straight to Ubidots.
 
 Pass the received HEX string to `decode.py` as a parameter:
 

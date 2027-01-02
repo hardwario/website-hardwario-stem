@@ -39,11 +39,11 @@ This guide walks you through the **Radio VOC sensor** project. At the end, you'l
 * One of the following:
 
     * **HARDWARIO Playground** installed (recommended).
-      See [**Playground Installation**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/) for details.
+      See [**Playground Installation**](https://docs.hardwario.com/tower/previous-generation/) for details.
     * **Raspberry Pi** with the **HARDWARIO Raspbian** distribution.
-      See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/server-raspberry-pi/) for details.
+      See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/previous-generation/#on-a-server) for details.
     * **HARDWARIO Toolchain** installed.
-      See [**Command Line Tools**](https://docs.hardwario.com/tower/command-line-tools/) for details.
+      See [**Command Line Tools**](https://docs.hardwario.com/tower/previous-generation/#keeping-an-existing-network-running) for details.
 
 ### Firmware Upload {#firmware-upload}
 
@@ -53,7 +53,7 @@ You'll upload the firmware to the **Core Module** with **HARDWARIO Playground**.
 
 #### Step 2: Upload the firmware
 
-Start HARDWARIO Playground, select the `bcf-radio-voc-sensor` firmware on the Firmware tab and upload it to the **Core Module**:
+Download the firmware [`twr-radio-voc-sensor`](https://github.com/hubpav/twr-radio-voc-sensor/releases/download/v1.2.0/twr-radio-voc-sensor-v1.2.0.bin). Start HARDWARIO Playground, open the file on the **Firmware** tab with the button with three dots next to **Show all**, and upload it to the **Core Module**.
 
 :::warning[Flashing Core Module R1 and R2]
 
@@ -289,5 +289,5 @@ Your project is finished, congratulations!
 
 ### Related Documents {#related-documents}
 
-* [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/server-raspberry-pi/)
-* [**Command Line Tools**](https://docs.hardwario.com/tower/command-line-tools/)
+* [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/previous-generation/#on-a-server)
+* [**Command Line Tools**](https://docs.hardwario.com/tower/previous-generation/#keeping-an-existing-network-running)

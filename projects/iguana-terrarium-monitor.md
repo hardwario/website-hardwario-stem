@@ -17,7 +17,7 @@ If you already have the Start Set, you will also need the [Climate Module](https
 
 ## Prepare the box
 
-1. Assemble and pair the Clime Set. If this is your first time, [we have a simple guide for you](/mini-course/lesson-1/); the steps are the same as for the Start Set. The Core Module needs the **twr-radio-climate-monitor** firmware. If you don't know how to get the firmware or what it is, <a href="https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/" target="_blank">you'll find out here</a>.
+1. Assemble and pair the Clime Set. If this is your first time, [we have a simple guide for you](/mini-course/lesson-1/); the steps are the same as for the Start Set. The Core Module needs the **twr-radio-climate-monitor** firmware. If you don't know how to get the firmware or what it is, <a href="https://docs.hardwario.com/tower/previous-generation/#installing-firmware" target="_blank">you'll find out here</a>.
 
 
 2. You'll see the temperature, illuminance, humidity and air pressure change in the **Messages** tab in Playground.

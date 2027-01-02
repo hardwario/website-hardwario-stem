@@ -14,11 +14,11 @@ Connect your HARDWARIO TOWER modules, install HARDWARIO Playground and start mea
 
 ## 1. HARDWARIO Playground
 
-HARDWARIO Playground is a universal tool for working with the HARDWARIO kit, available for Windows, macOS and Linux. It lets you program visually and watch the state of your sensors in real time. You will find more in the [official documentation](https://docs.hardwario.com/tower/desktop-programming/about-playground/).
+HARDWARIO Playground is a universal tool for working with the HARDWARIO kit, available for Windows, macOS and Linux. It lets you program visually and watch the state of your sensors in real time. You will find more in the [official documentation](https://docs.hardwario.com/tower/previous-generation/).
 
 :::info
 
-You can download Playground from the [Download](https://docs.hardwario.com/tower/desktop-programming/playground-installation/) page. Choose the version for your operating system, download the installer and follow the installation wizard.
+You can download Playground from the [Download](https://docs.hardwario.com/tower/previous-generation/) page. Choose the version for your operating system, download the installer and follow the installation wizard.
 
 :::
 

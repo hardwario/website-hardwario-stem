@@ -16,7 +16,7 @@ Budete potřebovat **krabičku s tlačítkem a USB dongle**. Vystačíte si tedy
 
 ## Rozjeďte to v Node-RED
 
-1. Sadu Start sestavte a [spárujte](https://docs.hardwario.com/tower/desktop-programming/radio-network-management/#pairing-new-devices). Do modulu Core Module potřebujete firmware **radio-8-ball**.
+1. Sadu Start sestavte a [spárujte](https://docs.hardwario.com/tower/previous-generation/#pairing-a-node). Do modulu Core Module potřebujete firmware [**twr-radio-8-ball**](https://github.com/SmejkalJakub/twr-radio-8-ball/releases/download/v1.1.1/twr-radio-8-ball-v1.1.1.bin) ([jak ho nahrát](https://docs.hardwario.com/tower/previous-generation/#installing-firmware)).
 
 Po nahrání firmwaru uvidíte, že se Alias vašeho zařízení na záložce Devices změnil na **Future teller**.
 
