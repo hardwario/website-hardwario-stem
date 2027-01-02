@@ -44,7 +44,7 @@ Po vložení baterií se červená LED na modulu Core Module na 2 sekundy rozsv�
 
 V tomto kroku spustíte aplikaci **Playground**. Ta spravuje Radio Dongle a tlačítko Push Button a pomocí **Node-RED** všechno propojí.
 
-### Krok 1: Stáhněte a spusťte nejnovější [**HARDWARIO Playground**](https://github.com/hardwario/hardwario-playground/releases/latest)
+### Krok 1: Stáhněte a spusťte nejnovější [**HARDWARIO Playground**](https://github.com/hardwario/tower-legacy/releases/latest)
 
 <div class="container">
   <div class="row">

@@ -10,7 +10,7 @@ The goal of the **HARDWARIO TOWER IoT Kit** lesson is to show, within a single c
 
 ## What will you need for the lesson?
 
-* A computer with the [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases) application installed
+* A computer with the [HARDWARIO Playground](https://github.com/hardwario/tower-legacy/releases/latest) application installed
 * A projector or large monitor
 * [Start Set](https://www.hardwario.store/tower/start-set) from the HARDWARIO TOWER IoT kit
 * Optionally, [other sets](https://www.hardwario.store/tower) from the HARDWARIO TOWER IoT kit

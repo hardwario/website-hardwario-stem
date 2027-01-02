@@ -10,7 +10,7 @@ Cílem lekce **IoT osvětlení** je představit studentům výhody tzv. chytréh
 
 ## Co budete v rámci lekce potřebovat?
 
-* Počítač s nainstalovanou aplikací [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases)
+* Počítač s nainstalovanou aplikací [HARDWARIO Playground](https://github.com/hardwario/tower-legacy/releases/latest)
 * Projektor nebo větší monitor
 * [Sadu Start](https://www.hardwario.store/cs/tower/start-set) IoT stavebnice HARDWARIO TOWER
 * [Sadu Control](https://www.hardwario.store/cs/tower/control-set) IoT stavebnice HARDWARIO TOWER

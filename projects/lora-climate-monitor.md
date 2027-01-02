@@ -19,7 +19,7 @@ To receive the data, you can use The Things Network, a community network.
 
 ## Firmware Upload
 
-### Step 1: Download the latest [**HARDWARIO Playground**](https://github.com/hardwario/hardwario-playground/releases/latest)
+### Step 1: Download the latest [**HARDWARIO Playground**](https://github.com/hardwario/tower-legacy/releases/latest)
 
 ### Step 2: Connect the Core Module to your computer
 

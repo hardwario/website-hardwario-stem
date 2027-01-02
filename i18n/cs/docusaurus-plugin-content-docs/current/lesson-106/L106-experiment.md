@@ -41,7 +41,7 @@ Postavte si jednotku podle [videonávodu](https://www.youtube.com/watch?v=OCPPKX
 
 ### Nahrání firmwaru
 
-Připojte Core Module USB kabelem k počítači. V aplikaci Playground (pokud ji ještě nemáte, [stáhněte](https://github.com/hardwario/hardwario-playground/releases) si ji a nainstalujte) otevřete záložku **Firmware**, vyhledejte firmware **twr-radio-vibration-monitor** a nahrajte ho do modulu Core Module. 
+Připojte Core Module USB kabelem k počítači. V aplikaci Playground (pokud ji ještě nemáte, [stáhněte](https://github.com/hardwario/tower-legacy/releases/latest) si ji a nainstalujte) otevřete záložku **Firmware**, vyhledejte firmware **twr-radio-vibration-monitor** a nahrajte ho do modulu Core Module. 
 
 :::info
 

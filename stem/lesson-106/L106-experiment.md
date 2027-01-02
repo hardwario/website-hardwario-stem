@@ -41,7 +41,7 @@ Assemble the unit following the [video tutorial](https://www.youtube.com/watch?v
 
 ### Uploading the firmware
 
-Connect the Core Module to your computer with a USB cable. In the Playground application (if you don’t have it yet, [download](https://github.com/hardwario/hardwario-playground/releases) and install it), open the **Firmware** tab, search for the **twr-radio-vibration-monitor** firmware and upload it to the Core Module.
+Connect the Core Module to your computer with a USB cable. In the Playground application (if you don’t have it yet, [download](https://github.com/hardwario/tower-legacy/releases/latest) and install it), open the **Firmware** tab, search for the **twr-radio-vibration-monitor** firmware and upload it to the Core Module.
 
 :::info
 

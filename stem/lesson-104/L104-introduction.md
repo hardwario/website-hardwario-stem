@@ -12,6 +12,6 @@ During the lesson, students build and program a temperature and humidity sensor 
 
 ## What will you need for the lesson?
 
-* A computer with the [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases) application installed
+* A computer with the [HARDWARIO Playground](https://github.com/hardwario/tower-legacy/releases/latest) application installed
 * A projector or large monitor
 * [Bridge Set](https://www.hardwario.store/tower/bridge-set) from the HARDWARIO TOWER IoT kit

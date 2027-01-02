@@ -78,7 +78,7 @@ In this experiment, we will control an LED strip with a button and by the measur
 
 ## Connecting the Units to the Playground
 
-*(If you don’t have the application yet, [download](https://github.com/hardwario/hardwario-playground/releases) and install it.)*
+*(If you don’t have the application yet, [download](https://github.com/hardwario/tower-legacy/releases/latest) and install it.)*
 
 1. Plug the **Radio Dongle** into a USB port on your computer
 2. Open the **Playground** application and go to the **Devices** tab
