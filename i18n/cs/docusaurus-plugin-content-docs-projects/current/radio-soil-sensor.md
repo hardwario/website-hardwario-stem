@@ -48,15 +48,15 @@ Tento návod vás provede projektem **Bezdrátový půdní senzor**. Vlhkost pů
   * 1x [**Battery Module**](https://www.hardwario.store/cs/tower/battery-module)
   * 1x [**Radio Dongle**](https://www.hardwario.store/cs/tower/radio-dongle)
 
-* Budete potřebovat **Raspberry Pi** s nainstalovanou distribucí **HARDWARIO Raspbian**. Postup najdete v dokumentu [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/).
+* Budete potřebovat **Raspberry Pi** s nainstalovanou distribucí **HARDWARIO Raspbian**. Postup najdete v dokumentu [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/previous-generation/#on-a-server).
 
-Naměřená data se budou ukládat a zobrazovat v Grafaně na [**Raspberry Pi**](https://www.hardwario.store/cs/raspberry-pi/cm4108016). Můžete použít i svůj počítač, stačí postupovat podle dokumentu [**Instalace aplikace HARDWARIO Playground**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/).
+Naměřená data se budou ukládat a zobrazovat v Grafaně na [**Raspberry Pi**](https://www.hardwario.store/cs/raspberry-pi/cm4108016). Můžete použít i svůj počítač, stačí postupovat podle dokumentu [**Instalace aplikace HARDWARIO Playground**](https://docs.hardwario.com/tower/previous-generation/).
 
 ## Připojení k Raspberry Pi
 
 Konfiguraci, služby i nahrávání firmwaru budete dělat na **Raspberry Pi**. Počítač vám poslouží jen k připojení k **SSH serveru Raspberry Pi** a k webovému rozhraní **Grafana**.
 
-Postupujte podle dokumentu [**Přihlášení k Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/login-guide/), kde najdete návod, jak v síti zjistit **IP adresu Raspberry Pi** a připojit se k **SSH serveru**.
+Postupujte podle dokumentu [**Přihlášení k Raspberry Pi**](https://docs.hardwario.com/tower/previous-generation/#on-a-server), kde najdete návod, jak v síti zjistit **IP adresu Raspberry Pi** a připojit se k **SSH serveru**.
 
 ## Nahrání firmwaru
 
@@ -198,7 +198,7 @@ Sada je sestavená, takže můžeme začít se základním propojením s **Grafa
 
 ### Krok 1: Nainstalujte závislosti
 
-Na **Raspberry Pi** nainstalujte **Grafanu** a databázi **InfluxDB**. Postup podrobně popisuje dokument [**Vizualizace v Grafaně**](https://docs.hardwario.com/tower/platform-integrations/grafana-visualization).
+Na **Raspberry Pi** nainstalujte **Grafanu** a databázi **InfluxDB**. Postup podrobně popisuje dokument [**Vizualizace v Grafaně**](https://docs.hardwario.com/tower/previous-generation/).
 
 ### Krok 2: Upravte konfiguraci
 
@@ -290,5 +290,5 @@ Nakonec v **Grafaně** klikněte na tlačítko **Save**, aby nastavení zůstalo
 
 ### Související dokumenty {#related-documents}
 
-* [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/)
-* [**Přihlášení k Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/login-guide)
+* [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/previous-generation/#on-a-server)
+* [**Přihlášení k Raspberry Pi**](https://docs.hardwario.com/tower/previous-generation/#on-a-server)

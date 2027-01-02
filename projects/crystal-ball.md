@@ -16,7 +16,7 @@ You will need the **box with a button and a USB dongle**, so the basic HARDWARIO
 
 ## Make it happen in Node-RED
 
-1. Assemble the Start Set and [pair it](https://docs.hardwario.com/tower/desktop-programming/radio-network-management/#pairing-new-devices). The Core Module needs the **radio-8-ball** firmware.
+1. Assemble the Start Set and [pair it](https://docs.hardwario.com/tower/previous-generation/#pairing-a-node). The Core Module needs the [**twr-radio-8-ball**](https://github.com/SmejkalJakub/twr-radio-8-ball/releases/download/v1.1.1/twr-radio-8-ball-v1.1.1.bin) firmware ([how to upload it](https://docs.hardwario.com/tower/previous-generation/#installing-firmware)).
 
 Once the firmware is uploaded, you'll see that the Alias of your device on the Devices tab has changed to **Future teller**.
 

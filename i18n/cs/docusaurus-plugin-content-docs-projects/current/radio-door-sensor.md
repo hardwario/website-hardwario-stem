@@ -52,7 +52,7 @@ Krabičku můžete opatřit magnetem, takže ji snadno připevníte, a na bateri
 
 :::info
 
-Radio Dongle můžete připojit také k Raspberry Pi nebo jinému jednodeskovému počítači. Postup najdete v dokumentu [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/).
+Radio Dongle můžete připojit také k Raspberry Pi nebo jinému jednodeskovému počítači. Postup najdete v dokumentu [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/previous-generation/#on-a-server).
 
 :::
 

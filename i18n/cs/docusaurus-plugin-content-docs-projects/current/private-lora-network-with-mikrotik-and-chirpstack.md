@@ -11,11 +11,11 @@ Tento návod popisuje, jak postavit soukromou síť LoRaWAN se sadou MikroTik wA
 
 ## Rychlý start se sadou MikroTik wAP LR8
 
-K zařízení MikroTik se připojte podle oficiálního [rychlého návodu k sadě wAP LR8](https://help.mikrotik.com/docs/spaces/QG/pages/15303333/Quick+Guide+G17-a+-+wAP+LR8+kit). Poprvé se můžete připojit jen přes Wi-Fi, to později změníme.
+K zařízení MikroTik se připojte podle oficiálního [rychlého návodu k sadě wAP LR8](https://manual.mikrotik.com/hardware/quick-guide-g17-a-wap-lr8-kit/). Poprvé se můžete připojit jen přes Wi-Fi, to později změníme.
 
 :::info
 
-Pokud budete potřebovat obnovit tovární nastavení zařízení MikroTik, [postupujte podle těchto pokynů](https://help.mikrotik.com/docs/spaces/ROS/pages/24805498/RouterOS+configuration+reset). Řiďte se přitom správnou zelenou LED: je to LED Wi-Fi pod napájecím konektorem.
+Pokud budete potřebovat obnovit tovární nastavení zařízení MikroTik, [postupujte podle těchto pokynů](https://manual.mikrotik.com/docs/getting-started/configuration-management/routeros-configuration-reset/). Řiďte se přitom správnou zelenou LED: je to LED Wi-Fi pod napájecím konektorem.
 
 Uvnitř jednotky je na kartě LoRa další zelená LED, která po spuštění bliká a trochu mate. Tou se neřiďte.
 
@@ -77,7 +77,7 @@ Pak podle [těchto kroků v návodu ChirpStack](https://www.chirpstack.io/guides
 
 ## Užitečné odkazy a návody
 
-[Konfigurace sady HARDWARIO LoRa pomocí příkazů AT](https://docs.hardwario.com/tower/radio-communication/lora-at-commands/)
+[Konfigurace sady HARDWARIO LoRa pomocí příkazů AT](https://docs.hardwario.com/tower/previous-generation/#lora)
 
 [HARDWARIO LoRa Tester with LCD & GPS](https://www.hackster.io/160709/lora-tester-with-lcd-gps-open-configurable-low-power-4a5b61), další informace najdete i v našem e-shopu.
 

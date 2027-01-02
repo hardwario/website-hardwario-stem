@@ -29,11 +29,11 @@ This guide walks you through the **Radio Push Button** project. You'll work with
 * One of the following:
 
   * **HARDWARIO Playground** installed (recommended).
-    See [**Playground Installation**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/) for details.
+    See [**Playground Installation**](https://docs.hardwario.com/tower/previous-generation/) for details.
   * **Raspberry Pi** with the **HARDWARIO Raspbian** distribution.
-    See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/server-raspberry-pi/) for details.
+    See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/previous-generation/#on-a-server) for details.
   * **HARDWARIO Toolchain** installed.
-    See [**Command Line Tools**](https://docs.hardwario.com/tower/command-line-tools/) for details.
+    See [**Command Line Tools**](https://docs.hardwario.com/tower/previous-generation/#keeping-an-existing-network-running) for details.
 
 ## Firmware Upload
 
@@ -412,5 +412,5 @@ You should now get a push notification whenever you press the button.
 
 ## Related Documents
 
-* [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/server-raspberry-pi/)
-* [**Command Line Tools**](https://docs.hardwario.com/tower/command-line-tools/)
+* [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/previous-generation/#on-a-server)
+* [**Command Line Tools**](https://docs.hardwario.com/tower/previous-generation/#keeping-an-existing-network-running)

@@ -230,3 +230,12 @@ html[data-theme='dark'] .docusaurus-highlight-code-line {
 .navbar [class*='iconLanguage'] {
   translate: 0 0.0625rem;
 }
+
+/* The logo's own proportions: its place in the bar is kept before the file is there, so the menu beside it
+   does not jump to the right. */
+.navbar__logo img {
+  aspect-ratio: auto 166 / 40;
+}
+[data-theme='dark'] .navbar__logo img {
+  aspect-ratio: auto 450 / 105;
+}

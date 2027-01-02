@@ -33,7 +33,7 @@ The firmware appears in the list only after you tick **Show all**.
 
 ## LoRa Configuration
 
-To configure the LoRa keys, follow the [LoRa AT Commands Configuration](https://docs.hardwario.com/tower/radio-communication/lora-at-commands/#lora-configuration) guide.
+To configure the LoRa keys, follow the [LoRa AT Commands Configuration](https://docs.hardwario.com/tower/previous-generation/#lora) guide.
 
 ## Transmitting the Data
 

@@ -17,11 +17,11 @@ All you need is the **box with a button** and the **USB dongle**, so the basic H
 ## Download new firmware
 
 1. If you haven't done it yet, assemble the Start Set.
-2. Upload the new **bcf radio spinning game** firmware to the Core Module (you'll find it in Playground among the other firmware). It makes the box react to spinning. 👌
+2. Upload the new [**twr-radio-spinning-game**](https://github.com/SmejkalJakub/twr-radio-spinning-game/releases/download/v1.1.0/twr-radio-spinning-game-v1.1.0.bin) firmware to the Core Module ([how to upload it](https://docs.hardwario.com/tower/previous-generation/#installing-firmware)). It makes the box react to spinning. 👌
 
 
 
-3. <a href="https://docs.hardwario.com/tower/desktop-programming/radio-network-management/#pairing-new-devices" target="_blank">Pair the Core Module with the USB dongle.</a> Right after pairing, you'll see that its Alias has changed to **rotation-g-meter**.
+3. <a href="https://docs.hardwario.com/tower/previous-generation/#pairing-a-node" target="_blank">Pair the Core Module with the USB dongle.</a> Right after pairing, you'll see that its Alias has changed to **rotation-g-meter**.
 
 <div class="container"> <div class="row"> <Image img={require('./img/highest-centrifugal-force/highest-centrifugal-force-1.webp')} alt="Playground Devices tab: the paired device row with alias rotation-g-meter:0 highlighted"/> </div> </div>
 

@@ -29,7 +29,7 @@ Create a program that processes the outputs of the **PIR Module**.
 :::info
 
 This text does not replace the full **Node-RED** documentation.  
-To go deeper, we recommend the [official examples](https://docs.hardwario.com/tower/desktop-programming/node-red-programming/).
+To go deeper, we recommend the [official examples](https://docs.hardwario.com/tower/previous-generation/).
 
 :::
 

@@ -18,7 +18,7 @@ Hru **navrhněte učiteli fyziky** jako zpestření hodiny, nebo si ji s kamará
 
 ## Připravte si krabičku
 
-1. Sestavte a spárujte Sadu Start. Do modulu Core Module potřebujete firmware **twr-radio-push-button**. Pokud nevíte, jak si firmware stáhnout nebo co to je, [najdete to tady](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/).
+1. Sestavte a spárujte Sadu Start. Do modulu Core Module potřebujete firmware **twr-radio-push-button**. Pokud nevíte, jak si firmware stáhnout nebo co to je, [najdete to tady](https://docs.hardwario.com/tower/previous-generation/#installing-firmware).
 
 2. Změny teploty uvidíte v Playgroundu v záložce **Messages**.
 
@@ -26,7 +26,7 @@ Hru **navrhněte učiteli fyziky** jako zpestření hodiny, nebo si ji s kamará
 
 ## Nastavte si Node-RED
 
-1. Nejnižší nebo nejvyšší teplotu budete zaznamenávat na vlastním ukazateli. Začněte na počítači bublinami v [Node-RED](https://docs.hardwario.com/tower/desktop-programming/node-red-programming/). Nejdřív v Playgroundu klikněte na záložku **Functions**.
+1. Nejnižší nebo nejvyšší teplotu budete zaznamenávat na vlastním ukazateli. Začněte na počítači bublinami v [Node-RED](https://docs.hardwario.com/tower/previous-generation/). Nejdřív v Playgroundu klikněte na záložku **Functions**.
 
 2. Na prázdnou plochu umístěte světle fialový uzel (bublinu) s názvem **mqtt in**. Najdete ho v sekci network.
 

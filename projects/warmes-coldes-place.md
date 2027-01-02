@@ -18,7 +18,7 @@ With this project, you'll learn to **measure temperature with IoT and show it on
 
 ## Get your box ready
 
-1. Assemble and pair the Start Set. The Core Module needs the **twr-radio-push-button** firmware. If you don't know how to get the firmware or what it is, [you'll find out here](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/).
+1. Assemble and pair the Start Set. The Core Module needs the **twr-radio-push-button** firmware. If you don't know how to get the firmware or what it is, [you'll find out here](https://docs.hardwario.com/tower/previous-generation/#installing-firmware).
 
 2. You'll see the temperature change in the **Messages** tab in Playground.
 
@@ -26,7 +26,7 @@ With this project, you'll learn to **measure temperature with IoT and show it on
 
 ## Set up Node-RED
 
-1. You'll record the lowest or highest temperature on your own gauge. Start on your computer with the bubbles in [Node-RED](https://docs.hardwario.com/tower/desktop-programming/node-red-programming/). First, click the **Functions** tab in Playground.
+1. You'll record the lowest or highest temperature on your own gauge. Start on your computer with the bubbles in [Node-RED](https://docs.hardwario.com/tower/previous-generation/). First, click the **Functions** tab in Playground.
 
 2. Place a light purple node (a bubble) called **mqtt in** on the empty canvas. You'll find it in the network section.
 

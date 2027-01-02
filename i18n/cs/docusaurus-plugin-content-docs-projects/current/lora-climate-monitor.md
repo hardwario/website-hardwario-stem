@@ -31,7 +31,7 @@ Tento firmware se v seznamu zobrazí, až zaškrtnete **Show all**.
 
 ## Konfigurace LoRa
 
-Klíče LoRa nakonfigurujete podle návodu [Konfigurace LoRa pomocí příkazů AT](https://docs.hardwario.com/tower/radio-communication/lora-at-commands/).
+Klíče LoRa nakonfigurujete podle návodu [Konfigurace LoRa pomocí příkazů AT](https://docs.hardwario.com/tower/previous-generation/#lora).
 
 ## Přenos dat
 
@@ -46,7 +46,7 @@ LoRa Climate Monitor odešle paket LoRa v těchto případech:
 ## Čtení dat
 
 
-Data jsou zakódovaná ve zprávě LoRa. Hodnoty z ní získáte, když vyberete správné bity; postup popisuje soubor [README.md](https://github.com/bigclownlabs/bcf-lora-climate-monitor/blob/master/README.md#buffer). Můžete také použít `decode.py`, pythonový [skript v repozitáři](https://github.com/bigclownlabs/bcf-lora-climate-monitor). Ve stejném adresáři je i `ttn.js`, kterým můžete hodnoty dekódovat přímo v backendu TTN a poslat je například rovnou do Ubidots.
+Data jsou zakódovaná ve zprávě LoRa. Hodnoty z ní získáte, když vyberete správné bity; postup popisuje soubor [README.md](https://github.com/hardwario/tower-legacy/blob/main/applications/twr-lora-climate-monitor/README.md#buffer). Můžete také použít `decode.py`, pythonový [skript v repozitáři](https://github.com/hardwario/tower-legacy/tree/main/applications/twr-lora-climate-monitor). Ve stejném adresáři je i `ttn.js`, kterým můžete hodnoty dekódovat přímo v backendu TTN a poslat je například rovnou do Ubidots.
 
 Přijatý řetězec HEX předejte skriptu `decode.py` jako parametr:
 

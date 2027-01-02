@@ -18,11 +18,17 @@ If you already have the Start Set, you will also need the [**PIR Module**](https
 
 1. If you haven't done so yet, assemble the Motion Set.
 
-2. Flash the special **twr-radio-burglar-alarm** firmware to the Core Module (you'll find it among the other firmware in Playground). With this firmware, the box catches intruders. 👂
+2. Flash the special **twr-radio-burglar-alarm** firmware to the Core Module. With this firmware, the box catches intruders. 👂
+
+:::caution
+
+The **twr-radio-burglar-alarm** firmware can no longer be downloaded. The project works only with a Core Module that already has it.
+
+:::
 
 ![Motion Set assembly](./img/thief-trap/image20.png)
 
-**Our tip**: Don't know how to get the firmware or what it is? [Find out here](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/).
+**Our tip**: Don't know how to get the firmware or what it is? [Find out here](https://docs.hardwario.com/tower/previous-generation/#installing-firmware).
 
 3. Pair the Core Module with the Radio Dongle. Right after pairing, you'll see the Core Module's alias change to **burglar-alarm**.
 
@@ -64,7 +70,7 @@ Your box connects to your phone through the **Blynk IoT** app, where the alarm a
 
 ## Read the alarm switch in Node-RED
 
-1. In Playground, click the **Functions tab**, home of the [Node-RED](https://docs.hardwario.com/tower/desktop-programming/node-red-programming/) programming canvas. 🤖
+1. In Playground, click the **Functions tab**, home of the [Node-RED](https://docs.hardwario.com/tower/previous-generation/) programming canvas. 🤖
 2. Dive right into programming. The first node holds a small piece of JavaScript. Place it on the canvas as a **Function** node from the section of the same name.
 
 Double-click it and type the node name in the **Name** field: Int parser.

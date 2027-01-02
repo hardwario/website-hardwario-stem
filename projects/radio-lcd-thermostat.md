@@ -28,11 +28,11 @@ This guide walks you through the **Radio LCD Thermostat** project. With this gad
 * One of the following:
 
   * **HARDWARIO Playground** installed \(recommended\).
-    See [**Playground Installation**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/) for details.
+    See [**Playground Installation**](https://docs.hardwario.com/tower/previous-generation/) for details.
   * **Raspberry Pi** with the **HARDWARIO Raspbian** distribution.
-    See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/server-raspberry-pi/) for details.
+    See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/previous-generation/#on-a-server) for details.
   * **HARDWARIO Firmware Tool** installed.
-    See [**Firmware Flashing Tool**](https://docs.hardwario.com/tower/command-line-tools/firmware-tool/) for details.
+    See [**Firmware Flashing Tool**](https://docs.hardwario.com/tower/previous-generation/#keeping-an-existing-network-running) for details.
 
 ## Firmware Upload
 
@@ -202,5 +202,5 @@ Radio communication is now verified.
 
 ## Related Documents
 
-* [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/server-raspberry-pi/)
-* [**Command Line Tools**](https://docs.hardwario.com/tower/command-line-tools/)
+* [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/previous-generation/#on-a-server)
+* [**Command Line Tools**](https://docs.hardwario.com/tower/previous-generation/#keeping-an-existing-network-running)

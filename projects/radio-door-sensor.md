@@ -52,7 +52,7 @@ The enclosure can take a magnet, so it is easy to mount, and the sensor runs on 
 
 :::info
 
-You can also connect the Radio Dongle to a Raspberry Pi or another single-board computer. See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/server-raspberry-pi/) for details.
+You can also connect the Radio Dongle to a Raspberry Pi or another single-board computer. See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/previous-generation/#on-a-server) for details.
 
 :::
 

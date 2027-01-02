@@ -17,9 +17,9 @@ You only need a **box with a button** and a **Radio Dongle**, so the basic HARDW
 ## Download the new firmware
 
 1. If you haven't done so yet, assemble the Start Set.
-2. Flash the special **bcf-radio-still-position-detector** firmware to the Core Module (you'll find it among the other firmware in Playground). It makes the box much more sensitive to movement and measures how much time passes between movements. 👌
-   **Our tip:** Don't know how to get the firmware or what it is? [Find out here](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/).
-3. [Pair the Core Module](https://docs.hardwario.com/tower/desktop-programming/radio-network-management/#pairing-new-devices) with the Radio Dongle. Right after pairing, you'll see the Core Module's alias change to **still-position-detector**.
+2. Flash the special [**twr-radio-still-position-detector**](https://github.com/SmejkalJakub/twr-radio-still-position-detector/releases/download/v1.1.0/twr-radio-still-position-detector-v1.1.0.bin) firmware to the Core Module. It makes the box much more sensitive to movement and measures how much time passes between movements. 👌
+   **Our tip:** Don't know how to get the firmware or what it is? [Find out here](https://docs.hardwario.com/tower/previous-generation/#installing-firmware).
+3. [Pair the Core Module](https://docs.hardwario.com/tower/previous-generation/#pairing-a-node) with the Radio Dongle. Right after pairing, you'll see the Core Module's alias change to **still-position-detector**.
 
 <div class="container">
   <div class="row">
@@ -29,7 +29,7 @@ You only need a **box with a button** and a **Radio Dongle**, so the basic HARDW
 
 ## Get it going in Node-RED
 
-1. In Playground, click the **Functions tab**, home of the [Node-RED](https://docs.hardwario.com/tower/desktop-programming/node-red-programming/) programming canvas.
+1. In Playground, click the **Functions tab**, home of the [Node-RED](https://docs.hardwario.com/tower/previous-generation/) programming canvas.
 2. Start as always: first place an **mqtt in** node from the network section on the canvas.
 
 Double-click it and copy this topic into the **Topic** field. The box uses it to send the time spent in one position:

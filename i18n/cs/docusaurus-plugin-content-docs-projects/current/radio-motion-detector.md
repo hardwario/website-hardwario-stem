@@ -28,11 +28,11 @@ Tento návod vás provede projektem **Bezdrátový detektor pohybu**. S detektor
 * Jedna z následujících možností:
 
   * Nainstalovaný **HARDWARIO Playground** \(doporučeno\).
-    Více informací najdete v dokumentu [**Instalace aplikace HARDWARIO Playground**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/).
+    Více informací najdete v dokumentu [**Instalace aplikace HARDWARIO Playground**](https://docs.hardwario.com/tower/previous-generation/).
   * **Raspberry Pi** s distribucí **HARDWARIO Raspbian**.
-    Více informací najdete v dokumentu [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/).
+    Více informací najdete v dokumentu [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/previous-generation/#on-a-server).
   * Nainstalovaný **HARDWARIO Firmware Tool**.
-    Více informací najdete v dokumentu [**Nástroj pro nahrávání firmwaru**](https://docs.hardwario.com/tower/command-line-tools/firmware-tool/).
+    Více informací najdete v dokumentu [**Nástroj pro nahrávání firmwaru**](https://docs.hardwario.com/tower/previous-generation/#keeping-an-existing-network-running).
 
 ## Nahrání firmwaru
 
@@ -417,5 +417,5 @@ Teď by vám měla přijít push notifikace pokaždé, když detektor zachytí p
 
 ### Související dokumenty {#related-documents}
 
-* [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/)
-* [**Nástroje příkazové řádky**](https://docs.hardwario.com/tower/command-line-tools/)
+* [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/previous-generation/#on-a-server)
+* [**Nástroje příkazové řádky**](https://docs.hardwario.com/tower/previous-generation/#keeping-an-existing-network-running)

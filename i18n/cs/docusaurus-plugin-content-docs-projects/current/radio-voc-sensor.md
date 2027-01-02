@@ -39,13 +39,13 @@ Tento návod vás provede projektem **Bezdrátový senzor VOC**. V prostředí *
 
 * Jedna z následujících možností:
     * Nainstalovaný **HARDWARIO Playground** (doporučeno).
-      Více informací najdete v dokumentu [**Instalace aplikace HARDWARIO Playground**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/).
+      Více informací najdete v dokumentu [**Instalace aplikace HARDWARIO Playground**](https://docs.hardwario.com/tower/previous-generation/).
 
     * **Raspberry Pi** s distribucí **HARDWARIO Raspbian**.
-      Více informací najdete v dokumentu [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/).
+      Více informací najdete v dokumentu [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/previous-generation/#on-a-server).
 
     * Nainstalovaný **HARDWARIO Toolchain**.
-      Více informací najdete v dokumentu [**Nástroje příkazové řádky**](https://docs.hardwario.com/tower/command-line-tools/).
+      Více informací najdete v dokumentu [**Nástroje příkazové řádky**](https://docs.hardwario.com/tower/previous-generation/#keeping-an-existing-network-running).
 
 ### Nahrání firmwaru {#firmware-upload}
 
@@ -55,7 +55,7 @@ Firmware nahrajete do modulu **Core Module** v aplikaci **HARDWARIO Playground**
 
 #### Krok 2: Nahrajte firmware
 
-Spusťte HARDWARIO Playground, na záložce Firmware vyberte firmware `bcf-radio-voc-sensor` a nahrajte ho do modulu **Core Module**:
+Stáhněte si firmware [`twr-radio-voc-sensor`](https://github.com/hubpav/twr-radio-voc-sensor/releases/download/v1.2.0/twr-radio-voc-sensor-v1.2.0.bin). Spusťte HARDWARIO Playground, na záložce **Firmware** otevřete stažený soubor tlačítkem se třemi tečkami vedle volby **Show all** a nahrajte ho do modulu **Core Module**.
 
 :::warning[Nahrávání firmwaru do Core Module R1 a R2]
 
@@ -291,5 +291,5 @@ Projekt je hotový, gratulujeme!
 
 ### Související dokumenty {#related-documents}
 
-* [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/)
-* [**Nástroje příkazové řádky**](https://docs.hardwario.com/tower/command-line-tools/)
+* [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/previous-generation/#on-a-server)
+* [**Nástroje příkazové řádky**](https://docs.hardwario.com/tower/previous-generation/#keeping-an-existing-network-running)
