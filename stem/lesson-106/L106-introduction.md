@@ -9,6 +9,6 @@ The **IoT Vibration Monitor** lesson introduces students to one of the most comm
 
 ## What will you need for the lesson?
 
-* A computer with the [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases) application installed
+* A computer with the [HARDWARIO Playground](https://github.com/hardwario/tower-legacy/releases/latest) application installed
 * A projector or large monitor
 * [Start Set](https://www.hardwario.store/tower/start-set) from the HARDWARIO TOWER IoT kit

@@ -40,7 +40,7 @@ Assemble the unit following the [video tutorial](https://www.youtube.com/watch?v
 
 ### Connecting the Units to the Playground
 
-(If you do not have the app on your computer yet, [download](https://github.com/hardwario/hardwario-playground/releases) and install it.)
+(If you do not have the app on your computer yet, [download](https://github.com/hardwario/tower-legacy/releases/latest) and install it.)
 
 * Plug the **Radio Dongle** into a USB port on the computer
 * Open the Playground app and go to the **Devices** tab

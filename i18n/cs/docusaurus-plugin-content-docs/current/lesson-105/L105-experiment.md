@@ -53,7 +53,7 @@ Postavte si jednotku podle [videonávodu](https://www.youtube.com/watch?v=jGxjl5
 
 **Instalace aplikace Playground**
 
-[Stáhněte si aplikaci HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases) a nainstalujte ji do počítače.
+[Stáhněte si aplikaci HARDWARIO Playground](https://github.com/hardwario/tower-legacy/releases/latest) a nainstalujte ji do počítače.
 
 ### Připojení jednotky do Playgroundu
 

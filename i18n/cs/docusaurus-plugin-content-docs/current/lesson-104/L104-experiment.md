@@ -66,7 +66,7 @@ Humidity Tag zasuňte do pravého dolního rohu Bridge Module. Bridge Module pak
 
 ##### Instalace aplikace Playground
 
-Stáhněte si aplikaci [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases) a nainstalujte ji do počítače.
+Stáhněte si aplikaci [HARDWARIO Playground](https://github.com/hardwario/tower-legacy/releases/latest) a nainstalujte ji do počítače.
 
 #### Připojení jednotek do Playgroundu
 

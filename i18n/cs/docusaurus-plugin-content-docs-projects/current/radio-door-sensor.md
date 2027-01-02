@@ -58,7 +58,7 @@ Radio Dongle můžete připojit také k Raspberry Pi nebo jinému jednodeskovém
 
 ## Stažení HARDWARIO Playground
 
-Stáhněte si nejnovější verzi [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases/latest) pro svůj operační systém. Po stažení spusťte aplikaci Playground.
+Stáhněte si nejnovější verzi [HARDWARIO Playground](https://github.com/hardwario/tower-legacy/releases/latest) pro svůj operační systém. Po stažení spusťte aplikaci Playground.
 
 
 <div class="container">

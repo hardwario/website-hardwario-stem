@@ -53,7 +53,7 @@ Assemble the unit following the [video tutorial](https://www.youtube.com/watch?v
 
 **Installing the Playground app**
 
-[Download the HARDWARIO Playground app](https://github.com/hardwario/hardwario-playground/releases) and install it on your computer.
+[Download the HARDWARIO Playground app](https://github.com/hardwario/tower-legacy/releases/latest) and install it on your computer.
 
 ### Connecting the Unit to the Playground
 
