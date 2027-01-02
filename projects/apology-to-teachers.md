@@ -16,8 +16,8 @@ All you need is the basic HARDWARIO [**Start Set**](https://www.hardwario.store/
 
 ## Make it happen in Node-RED
 
-1. Assemble the Start Set and pair it. The Core Module needs the **twr-radio-push-button** firmware. If you're doing this for the first time, or you're not sure what firmware is and how to upload it, we've prepared [a simple guide](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/).
-2. In Playground, click the **Functions** tab, where you'll find the [Node-RED](https://docs.hardwario.com/tower/desktop-programming/node-red-programming/) programming workspace. 🤖
+1. Assemble the Start Set and pair it. The Core Module needs the **twr-radio-push-button** firmware. If you're doing this for the first time, or you're not sure what firmware is and how to upload it, we've prepared [a simple guide](https://docs.hardwario.com/tower/previous-generation/#installing-firmware).
+2. In Playground, click the **Functions** tab, where you'll find the [Node-RED](https://docs.hardwario.com/tower/previous-generation/) programming workspace. 🤖
 3. From the palette on the left, drag the **mqtt in** node from the **network** section onto the Node-RED workspace.
 
 <div class="container">

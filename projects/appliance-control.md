@@ -32,7 +32,7 @@ If you already have a **Radio Dongle** from another set, you can skip this step.
 
 
 
-1. Open HARDWARIO Playground on your computer. If you don't have it yet, install it by following [this](https://docs.hardwario.com/tower/desktop-programming/playground-installation/#download) guide.
+1. Open HARDWARIO Playground on your computer. If you don't have it yet, install it by following [this](https://docs.hardwario.com/tower/previous-generation/#downloads) guide.
 2. In Playground, open the **Devices** tab.
 3. Plug the USB Radio Dongle into your computer. It appears at the top, in the **Radio Dongle** dropdown.
 4. Click **Connect** and the radio network starts automatically.

@@ -12,7 +12,7 @@ This project teaches you to **measure temperature with IoT and show it on a char
 
 ## Prepare the box
 
-1. Assemble and pair the Start Set. The Core Module needs the **twr-radio-push-button** firmware. If you don't know how to get the firmware or what it is, [you'll find out here](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/).
+1. Assemble and pair the Start Set. The Core Module needs the **twr-radio-push-button** firmware. If you don't know how to get the firmware or what it is, [you'll find out here](https://docs.hardwario.com/tower/previous-generation/#installing-firmware).
 2. You'll see the temperature change in the **Messages** tab in Playground.
 
 ![Playground Messages tab with temperature messages](./img/kennel-temperature-monitor/image5.png)

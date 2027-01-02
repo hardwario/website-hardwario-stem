@@ -16,17 +16,17 @@ You only need a **box with a button** and a **Radio Dongle**, so the basic HARDW
 
 ## Download the new firmware
 
-1. Flash the new **bcf-radio-washing-machine-monitor** firmware to the Core Module (you'll find it among the other firmware in Playground). It makes the box more sensitive to the washing machine's vibrations. 🔃
+1. Flash the new [**twr-radio-washing-machine-monitor**](https://github.com/SmejkalJakub/twr-radio-washing-machine-monitor/releases/download/v1.1.0/twr-radio-washing-machine-monitor-v1.1.0.bin) firmware to the Core Module. It makes the box more sensitive to the washing machine's vibrations. 🔃
 
-**Our tip:** Don't know how to get the firmware or what it is? [Find out here](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/).
+**Our tip:** Don't know how to get the firmware or what it is? [Find out here](https://docs.hardwario.com/tower/previous-generation/#installing-firmware).
 
-2. [Pair the Core Module with the Radio Dongle](https://docs.hardwario.com/tower/desktop-programming/radio-network-management/#pairing-new-devices). Right after pairing, you'll see the Core Module's alias change to **washing-machine-detector**. 👌
+2. [Pair the Core Module with the Radio Dongle](https://docs.hardwario.com/tower/previous-generation/#pairing-a-node). Right after pairing, you'll see the Core Module's alias change to **washing-machine-detector**. 👌
 
 ![Playground device list with the paired washing-machine-detector](./img/smart-washing-machine/image4.png)
 
 ## Get it going in Node-RED
 
-1. In Playground, click the **Functions tab**, home of the [Node-RED](https://docs.hardwario.com/tower/desktop-programming/node-red-programming) programming canvas. 🤖
+1. In Playground, click the **Functions tab**, home of the [Node-RED](https://docs.hardwario.com/tower/previous-generation/) programming canvas. 🤖
 2. Start as always: first place an **mqtt in** node from the network section on the canvas.
 
 Double-click it and copy this topic into the **Topic** field. The box uses it to report that the washing machine has stopped shaking:
@@ -68,9 +68,9 @@ Confirm with **Done**.
 
 ## Prepare the Blynk IoT app
 
-1. If you don't have an account yet, create one in the [Blynk IoT](https://blynk.io) app. [This guide](https://docs.hardwario.com/tower/platform-integrations/blynk-app/) shows how, and also how to create templates and datastreams. You'll need both.
+1. If you don't have an account yet, create one in the [Blynk IoT](https://blynk.io) app. [This guide](https://docs.hardwario.com/tower/previous-generation/) shows how, and also how to create templates and datastreams. You'll need both.
 
-2. Next, create a device template, again following [the same guide](https://docs.hardwario.com/tower/platform-integrations/blynk-app/). If you already have a template from previous projects, feel free to reuse it.
+2. Next, create a device template, again following [the same guide](https://docs.hardwario.com/tower/previous-generation/). If you already have a template from previous projects, feel free to reuse it.
 
 3. Now set up a new datastream. In the template detail, click the **Datastreams** tab and then **Edit** in the top right. A **+ New Datastream** button appears. Click it, choose **Virtual Pin**, and a dialog opens:
 
@@ -86,7 +86,7 @@ Confirm with **Done**.
 
 ## Create a device
 
-If you don't have a device yet, create one from your template. We describe how [in the guide you already know](https://docs.hardwario.com/tower/platform-integrations/blynk-app/).
+If you don't have a device yet, create one from your template. We describe how [in the guide you already know](https://docs.hardwario.com/tower/previous-generation/).
 
 ## Create an automation
 
@@ -112,7 +112,7 @@ If you don't have a device yet, create one from your template. We describe how [
 
 ## Set up the phone
 
-1. Time to steal your mom's or dad's phone for a minute and set up Blynk IoT on it. If you're new to Blynk, [**check out the guide**](https://docs.hardwario.com/tower/platform-integrations/blynk-app/).
+1. Time to steal your mom's or dad's phone for a minute and set up Blynk IoT on it. If you're new to Blynk, [**check out the guide**](https://docs.hardwario.com/tower/previous-generation/).
 
 2. Sign in to Blynk with your account.
 

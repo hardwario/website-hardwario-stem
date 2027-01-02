@@ -18,10 +18,10 @@ Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte
 
 1. Pokud jste to ještě neudělali, sestavte Sadu Start.
 
-2. Do modulu Core Module nahrajte speciální firmware **bcf-radio-still-position-detector** (najdete ho mezi ostatním firmwarem v Playgroundu). S tímto firmwarem bude krabička mnohem citlivější na pohyb a změří, kolik času mezi pohyby uběhne. 👌
-**Náš tip:** Nevíte, jak si firmware stáhnout nebo co to je? [Najdete to tady](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/).
+2. Do modulu Core Module nahrajte speciální firmware [**twr-radio-still-position-detector**](https://github.com/SmejkalJakub/twr-radio-still-position-detector/releases/download/v1.1.0/twr-radio-still-position-detector-v1.1.0.bin). S tímto firmwarem bude krabička mnohem citlivější na pohyb a změří, kolik času mezi pohyby uběhne. 👌
+**Náš tip:** Nevíte, jak si firmware stáhnout nebo co to je? [Najdete to tady](https://docs.hardwario.com/tower/previous-generation/#installing-firmware).
 
-3. [Spárujte modul Core Module](https://docs.hardwario.com/tower/desktop-programming/radio-network-management/#pairing-new-devices) s USB donglem. Hned po spárování uvidíte, že se alias modulu Core Module změnil na **still-position-detector**.
+3. [Spárujte modul Core Module](https://docs.hardwario.com/tower/previous-generation/#pairing-a-node) s USB donglem. Hned po spárování uvidíte, že se alias modulu Core Module změnil na **still-position-detector**.
 
 <div class="container">
   <div class="row">
@@ -32,7 +32,7 @@ Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte
 
 ## Rozjeďte to v Node-RED
 
-1. V Playgroundu klikněte na **záložku Functions**, kde je programovací plocha [Node-RED](https://docs.hardwario.com/tower/desktop-programming/node-red-programming/).
+1. V Playgroundu klikněte na **záložku Functions**, kde je programovací plocha [Node-RED](https://docs.hardwario.com/tower/previous-generation/).
 2. Začněte jako vždy: na plochu nejdřív umístěte uzel **mqtt in** ze sekce network.
 
 Dvakrát na něj klikněte a do řádku **Topic** zkopírujte tento topic, přes který krabička posílá čas strávený v jedné poloze:

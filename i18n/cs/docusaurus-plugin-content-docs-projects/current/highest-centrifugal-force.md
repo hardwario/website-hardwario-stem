@@ -17,10 +17,10 @@ Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte
 ## Stáhněte si nový firmware
 
 1. Pokud jste to ještě neudělali, sestavte Sadu Start.
-2. Do modulu Core Module nahrajte nový firmware **bcf radio spinning game** (najdete ho v Playgroundu mezi ostatními firmwary). Díky němu bude krabička reagovat na otáčení. 👌
+2. Do modulu Core Module nahrajte nový firmware [**twr-radio-spinning-game**](https://github.com/SmejkalJakub/twr-radio-spinning-game/releases/download/v1.1.0/twr-radio-spinning-game-v1.1.0.bin) ([jak ho nahrát](https://docs.hardwario.com/tower/previous-generation/#installing-firmware)). Díky němu bude krabička reagovat na otáčení. 👌
 
 
-3. <a href="https://docs.hardwario.com/tower/desktop-programming/radio-network-management/#pairing-new-devices" target="_blank">Modul Core Module spárujte s USB donglem.</a> Hned po spárování uvidíte, že se jeho Alias změnil na **rotation-g-meter**.
+3. <a href="https://docs.hardwario.com/tower/previous-generation/#pairing-a-node" target="_blank">Modul Core Module spárujte s USB donglem.</a> Hned po spárování uvidíte, že se jeho Alias změnil na **rotation-g-meter**.
 
 
 <div class="container"> <div class="row"> <Image img={require('./img/highest-centrifugal-force/highest-centrifugal-force-1.webp')} alt="Záložka Devices v Playgroundu: řádek spárovaného zařízení se zvýrazněným aliasem rotation-g-meter:0"/> </div> </div>

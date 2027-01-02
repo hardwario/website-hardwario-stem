@@ -77,7 +77,7 @@ Pak podle [těchto kroků v návodu ChirpStack](https://www.chirpstack.io/guides
 
 ## Užitečné odkazy a návody
 
-[Konfigurace sady HARDWARIO LoRa pomocí příkazů AT](https://docs.hardwario.com/tower/radio-communication/lora-at-commands/)
+[Konfigurace sady HARDWARIO LoRa pomocí příkazů AT](https://docs.hardwario.com/tower/previous-generation/#lora)
 
 [HARDWARIO LoRa Tester with LCD & GPS](https://www.hackster.io/160709/lora-tester-with-lcd-gps-open-configurable-low-power-4a5b61), další informace najdete i v našem e-shopu.
 

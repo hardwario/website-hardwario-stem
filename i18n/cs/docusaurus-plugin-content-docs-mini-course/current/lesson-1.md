@@ -14,11 +14,11 @@ Zapojte moduly HARDWARIO TOWER, nainstalujte HARDWARIO Playground a začněte m�
 
 ## 1. HARDWARIO Playground
 
-HARDWARIO Playground je univerzální nástroj pro práci se stavebnicí HARDWARIO, dostupný pro Windows, macOS i Linux. Umožňuje vizuálně programovat a sledovat stav senzorů v reálném čase. Více informací najdete v [oficiální dokumentaci](https://docs.hardwario.com/tower/desktop-programming/about-playground/).
+HARDWARIO Playground je univerzální nástroj pro práci se stavebnicí HARDWARIO, dostupný pro Windows, macOS i Linux. Umožňuje vizuálně programovat a sledovat stav senzorů v reálném čase. Více informací najdete v [oficiální dokumentaci](https://docs.hardwario.com/tower/previous-generation/).
 
 :::info
 
-Playground si můžete stáhnout na stránce [Download](https://docs.hardwario.com/tower/desktop-programming/playground-installation/). Vyberte si verzi podle svého operačního systému, stáhněte instalační soubor a postupujte podle průvodce instalací.
+Playground si můžete stáhnout na stránce [Download](https://docs.hardwario.com/tower/previous-generation/). Vyberte si verzi podle svého operačního systému, stáhněte instalační soubor a postupujte podle průvodce instalací.
 
 :::
 

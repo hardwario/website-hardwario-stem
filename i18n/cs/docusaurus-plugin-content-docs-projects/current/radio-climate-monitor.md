@@ -29,11 +29,11 @@ Tento návod vás provede projektem **Bezdrátový monitor klimatu**. V prostře
 * Jedna z těchto možností:
 
   * Nainstalovaný **HARDWARIO Playground** \(doporučeno\).
-    Více informací najdete v dokumentu [**Instalace aplikace HARDWARIO Playground**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/).
+    Více informací najdete v dokumentu [**Instalace aplikace HARDWARIO Playground**](https://docs.hardwario.com/tower/previous-generation/).
   * **Raspberry Pi** s distribucí **HARDWARIO Raspbian**.
-    Více informací najdete v dokumentu [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/).
+    Více informací najdete v dokumentu [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/previous-generation/#on-a-server).
   * Nainstalovaný **HARDWARIO Toolchain**.
-    Více informací najdete v dokumentu [**Nástroje příkazové řádky**](https://docs.hardwario.com/tower/command-line-tools/).
+    Více informací najdete v dokumentu [**Nástroje příkazové řádky**](https://docs.hardwario.com/tower/previous-generation/#keeping-an-existing-network-running).
 
 ## Nahrání firmwaru
 
@@ -218,6 +218,6 @@ Krabičky pro sestavy TOWER najdete v e-shopu v kategorii [**Krabičky**](https:
 
 ### Související dokumenty {#related-documents}
 
-* [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/)
-* [**Nástroje příkazové řádky**](https://docs.hardwario.com/tower/command-line-tools/)
-* [**Vizualizace v Grafaně**](https://docs.hardwario.com/tower/platform-integrations/grafana-visualization/#example-output-for-wireless-climate-monitor-and-wireless-co2-monitor-projects)
+* [**Instalace na Raspberry Pi**](https://docs.hardwario.com/tower/previous-generation/#on-a-server)
+* [**Nástroje příkazové řádky**](https://docs.hardwario.com/tower/previous-generation/#keeping-an-existing-network-running)
+* [**Vizualizace v Grafaně**](https://docs.hardwario.com/tower/previous-generation/#history)

@@ -48,15 +48,15 @@ This guide walks you through the **Radio Soil Sensor** project. You'll view, sto
   * 1x [**Battery Module**](https://www.hardwario.store/tower/battery-module)
   * 1x [**Radio Dongle**](https://www.hardwario.store/tower/radio-dongle)
 
-* You'll need a **Raspberry Pi** with the **HARDWARIO Raspbian** distribution installed. See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/server-raspberry-pi/) for instructions.
+* You'll need a **Raspberry Pi** with the **HARDWARIO Raspbian** distribution installed. See [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/previous-generation/#on-a-server) for instructions.
 
-The measured data is stored and visualized in Grafana on the [**Raspberry Pi**](https://www.hardwario.store/raspberry-pi/cm4108016). You can also use your computer instead; just follow [**Playground Installation**](https://docs.hardwario.com/tower/desktop-programming/playground-installation/).
+The measured data is stored and visualized in Grafana on the [**Raspberry Pi**](https://www.hardwario.store/raspberry-pi/cm4108016). You can also use your computer instead; just follow [**Playground Installation**](https://docs.hardwario.com/tower/previous-generation/).
 
 ## Connecting to the Raspberry Pi
 
 You'll do all the configuration, run the services and flash the firmware on the **Raspberry Pi**. Your computer only connects to the **Raspberry Pi SSH** server and the **Grafana** web interface.
 
-Follow the [**Raspberry Pi Login**](https://docs.hardwario.com/tower/server-raspberry-pi/login-guide) guide, which shows how to find the **Raspberry Pi IP address** on your network and connect to the **SSH server**.
+Follow the [**Raspberry Pi Login**](https://docs.hardwario.com/tower/previous-generation/#on-a-server) guide, which shows how to find the **Raspberry Pi IP address** on your network and connect to the **SSH server**.
 
 ## Firmware Upload
 
@@ -198,7 +198,7 @@ With the kit assembled, let's set up a basic integration with **Grafana**.
 
 ### Step 1: Install dependencies
 
-Install **Grafana** and the **InfluxDB** database on your **Raspberry Pi** as described in [**Grafana Visualization**](https://docs.hardwario.com/tower/platform-integrations/grafana-visualization/).
+Install **Grafana** and the **InfluxDB** database on your **Raspberry Pi** as described in [**Grafana Visualization**](https://docs.hardwario.com/tower/previous-generation/).
 
 ### Step 2: Edit config
 
@@ -291,5 +291,5 @@ Finally, click **Save** in **Grafana** so your configuration is still there the 
 
 ### Related Documents {#related-documents}
 
-* [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/server-raspberry-pi/)
-* [**Raspberry Pi Login**](https://docs.hardwario.com/tower/server-raspberry-pi/login-guide)
+* [**Raspberry Pi Installation**](https://docs.hardwario.com/tower/previous-generation/#on-a-server)
+* [**Raspberry Pi Login**](https://docs.hardwario.com/tower/previous-generation/#on-a-server)

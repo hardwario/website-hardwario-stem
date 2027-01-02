@@ -33,7 +33,7 @@ Tento firmware se v seznamu zobrazí, až zaškrtnete **Show all**.
 
 ## Konfigurace LoRa
 
-Klíče LoRa nakonfigurujete podle návodu [Konfigurace LoRa pomocí příkazů AT](https://docs.hardwario.com/tower/radio-communication/lora-at-commands/#lora-configuration).
+Klíče LoRa nakonfigurujete podle návodu [Konfigurace LoRa pomocí příkazů AT](https://docs.hardwario.com/tower/previous-generation/#lora).
 
 ## Přenos dat
 

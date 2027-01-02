@@ -64,7 +64,7 @@ V tomto kroku spustíte aplikaci **Playground**. Ta spravuje Radio Dongle a tla�
 
 :::info
 
-Pokud Radio Dongle mezi zařízeními nevidíte, podívejte se do kapitoly [Řešení problémů](https://docs.hardwario.com/tower/firmware-development/firmware-quick-start/#troubleshooting).
+Pokud Radio Dongle mezi zařízeními nevidíte, podívejte se do kapitoly [Řešení problémů](https://docs.hardwario.com/tower/previous-generation/#building-the-firmware).
 
 :::
 
@@ -160,8 +160,8 @@ Cílem projektu **Push Button** je ukázat základy v několika jednoduchých kr
 
 * Podívejte se na další [**projekty**](projects-overview.md) HARDWARIO.
 * Prohlédněte si [**přehled modulů**](https://docs.hardwario.com/tower/hardware-modules/).
-* Naučte se, jak pomocí [**MQTT**](https://docs.hardwario.com/tower/mqtt-protocol/) a [**HARDWARIO MQTT topics**](https://docs.hardwario.com/tower/mqtt-protocol/topics-reference/) ovládat LED a relé.
-* Vyzkoušejte další [**integrace**](https://docs.hardwario.com/tower/category/platform-integrations/): **Grafana**, **Blynk**, **IFTTT**, **Ubidots** a další.
-* Použijte svůj [**Raspberry Pi**](https://docs.hardwario.com/tower/server-raspberry-pi/) nebo jiný jednodeskový počítač \(SBC\) jako server.
-* [**Nahrajte jiný firmware**](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/) nebo si [**napište vlastní firmware**](https://docs.hardwario.com/tower/firmware-sdk/) pro modul **Core Module**.
+* Naučte se, jak pomocí [**MQTT**](https://docs.hardwario.com/tower/previous-generation/#mqtt-topics) a [**HARDWARIO MQTT topics**](https://docs.hardwario.com/tower/previous-generation/#mqtt-topics) ovládat LED a relé.
+* Vyzkoušejte další [**integrace**](https://docs.hardwario.com/tower/previous-generation/): **Grafana**, **Blynk**, **IFTTT**, **Ubidots** a další.
+* Použijte svůj [**Raspberry Pi**](https://docs.hardwario.com/tower/previous-generation/#on-a-server) nebo jiný jednodeskový počítač \(SBC\) jako server.
+* [**Nahrajte jiný firmware**](https://docs.hardwario.com/tower/previous-generation/#installing-firmware) nebo si [**napište vlastní firmware**](https://docs.hardwario.com/tower/previous-generation/#building-the-firmware) pro modul **Core Module**.
 * Zkontrolujte [**zapojení pinů modulu Core Module**](https://docs.hardwario.com/tower/hardware-modules/header-pinout/#core-module-pinout) a připojte vlastní tlačítka, relé a senzory.

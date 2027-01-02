@@ -17,17 +17,17 @@ Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte
 ## Stáhněte si nový firmware
 
 
-1. Do modulu Core Module nahrajte nový firmware **bcf-radio-washing-machine-monitor** (najdete ho mezi ostatním firmwarem v Playgroundu). Díky tomuto firmwaru bude krabička citlivěji vnímat otřesy pračky. 🔃
+1. Do modulu Core Module nahrajte nový firmware [**twr-radio-washing-machine-monitor**](https://github.com/SmejkalJakub/twr-radio-washing-machine-monitor/releases/download/v1.1.0/twr-radio-washing-machine-monitor-v1.1.0.bin). Díky tomuto firmwaru bude krabička citlivěji vnímat otřesy pračky. 🔃
 
-**Náš tip:** Nevíte, jak si firmware stáhnout nebo co to je? [Najdete to tady](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/).
+**Náš tip:** Nevíte, jak si firmware stáhnout nebo co to je? [Najdete to tady](https://docs.hardwario.com/tower/previous-generation/#installing-firmware).
 
-2. [Spárujte modul Core Module s USB donglem](https://docs.hardwario.com/tower/desktop-programming/radio-network-management/#pairing-new-devices). Hned po spárování uvidíte, že se alias modulu Core Module změnil na **washing-machine-detector**. 👌
+2. [Spárujte modul Core Module s USB donglem](https://docs.hardwario.com/tower/previous-generation/#pairing-a-node). Hned po spárování uvidíte, že se alias modulu Core Module změnil na **washing-machine-detector**. 👌
 
 ![Seznam zařízení v Playgroundu se spárovaným washing-machine-detector](./img/smart-washing-machine/image4.png)
 
 ## Rozjeďte to v Node-RED
 
-1. V Playgroundu klikněte na **záložku Functions**, kde je programovací plocha [Node-RED](https://docs.hardwario.com/tower/desktop-programming/node-red-programming). 🤖
+1. V Playgroundu klikněte na **záložku Functions**, kde je programovací plocha [Node-RED](https://docs.hardwario.com/tower/previous-generation/). 🤖
 
 2. Začněte jako vždy: na plochu nejdřív umístěte **uzel mqtt in** ze sekce network.
 Dvakrát na něj klikněte a do řádku **Topic** zkopírujte tento topic, přes který krabička ohlásí, že se pračka přestala otřásat:
@@ -68,9 +68,9 @@ Potvrďte tlačítkem **Done**.
 
 ## Připravte si aplikaci Blynk IoT
 
-1. Pokud ještě účet nemáte, vytvořte si ho v aplikaci [Blynk IoT](https://blynk.io). Postup najdete v [tomto návodu](https://docs.hardwario.com/tower/platform-integrations/blynk-app/), kde se dozvíte i to, jak se vytvářejí šablony a datastreamy. Budete potřebovat obojí.
+1. Pokud ještě účet nemáte, vytvořte si ho v aplikaci [Blynk IoT](https://blynk.io). Postup najdete v [tomto návodu](https://docs.hardwario.com/tower/previous-generation/), kde se dozvíte i to, jak se vytvářejí šablony a datastreamy. Budete potřebovat obojí.
 
-2. Dále vytvořte šablonu zařízení, opět podle [stejného návodu](https://docs.hardwario.com/tower/platform-integrations/blynk-app/). Pokud už máte šablonu z předchozích projektů, klidně ji použijte.
+2. Dále vytvořte šablonu zařízení, opět podle [stejného návodu](https://docs.hardwario.com/tower/previous-generation/). Pokud už máte šablonu z předchozích projektů, klidně ji použijte.
 
 3. Teď nastavte nový datastream. V detailu šablony klikněte na záložku **Datastreams** a vpravo nahoře na **Edit**. Objeví se tlačítko **+ New Datastream**. Klikněte na něj, vyberte **Virtual Pin** a otevře se dialogové okno:
 
@@ -86,7 +86,7 @@ Potvrďte tlačítkem **Done**.
 
 ## Založte zařízení
 
-Pokud ještě zařízení nemáte, založte si ho z vytvořené šablony. Postup popisujeme [v návodu, který už znáte](https://docs.hardwario.com/tower/platform-integrations/blynk-app/).
+Pokud ještě zařízení nemáte, založte si ho z vytvořené šablony. Postup popisujeme [v návodu, který už znáte](https://docs.hardwario.com/tower/previous-generation/).
 
 ## Vytvořte automatizaci
 
@@ -112,7 +112,7 @@ Pokud ještě zařízení nemáte, založte si ho z vytvořené šablony. Postup
 
 ## Nastavte mobil
 
-1. Je čas ukrást mámě nebo tátovi na chvíli mobil a nastavit jim Blynk IoT. Pokud s Blynkem ještě neumíte, [**podívejte se na návod**](https://docs.hardwario.com/tower/platform-integrations/blynk-app/).
+1. Je čas ukrást mámě nebo tátovi na chvíli mobil a nastavit jim Blynk IoT. Pokud s Blynkem ještě neumíte, [**podívejte se na návod**](https://docs.hardwario.com/tower/previous-generation/).
 
 2. V Blynku se přihlaste svým účtem.
 

@@ -18,9 +18,9 @@ Budete potřebovat jen **krabičku s tlačítkem** a **USB dongle**. Vystačíte
 
 1. Do modulu Core Module nahrajte speciální firmware **twr-radio-move-detector-x-axis** (najdete ho mezi ostatním firmwarem v Playgroundu). Díky tomuto firmwaru bude krabička citlivější na pohyb. 👌
 
-**Náš tip:** Nevíte, jak si firmware stáhnout nebo co to je? [Najdete to tady](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/).
+**Náš tip:** Nevíte, jak si firmware stáhnout nebo co to je? [Najdete to tady](https://docs.hardwario.com/tower/previous-generation/#installing-firmware).
 
-2. [Spárujte modul Core Module s USB donglem](https://docs.hardwario.com/tower/desktop-programming/radio-network-management/#pairing-new-devices). Hned po spárování uvidíte, že se alias modulu Core Module změnil na **x-axis-detector**.
+2. [Spárujte modul Core Module s USB donglem](https://docs.hardwario.com/tower/previous-generation/#pairing-a-node). Hned po spárování uvidíte, že se alias modulu Core Module změnil na **x-axis-detector**.
 
 <div class="container">
   <div class="row">
@@ -58,7 +58,7 @@ Krabička se vám bude hlásit na mobil přes aplikaci **Blynk IoT**. 📱 Nasta
 
 ## Nastavte zprávu v Node-RED
 
-1. V Playgroundu klikněte na **záložku Functions**, kde je programovací plocha [Node-RED](https://docs.hardwario.com/tower/desktop-programming/node-red-programming/).
+1. V Playgroundu klikněte na **záložku Functions**, kde je programovací plocha [Node-RED](https://docs.hardwario.com/tower/previous-generation/).
 
 2. Začněte jako vždy: na plochu nejdřív umístěte **uzel mqtt in** ze sekce network.
 

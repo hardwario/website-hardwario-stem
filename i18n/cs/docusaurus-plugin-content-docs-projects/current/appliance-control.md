@@ -29,7 +29,7 @@ Než začnete, zkontrolujte si, že máte vše, co projekt potřebuje.
 
 Pokud už máte **Radio Dongle** z jiné sady, můžete tento krok přeskočit.
 
-1. Otevřete na počítači aplikaci HARDWARIO Playground. Pokud ji ještě nemáte, nainstalujte si ji podle [tohoto](https://docs.hardwario.com/tower/desktop-programming/playground-installation/#download) návodu.
+1. Otevřete na počítači aplikaci HARDWARIO Playground. Pokud ji ještě nemáte, nainstalujte si ji podle [tohoto](https://docs.hardwario.com/tower/previous-generation/#downloads) návodu.
 2. V Playgroundu otevřete záložku **Devices**.
 3. Zapojte USB Radio Dongle do počítače. Objeví se nahoře v rozbalovacím seznamu **Radio Dongle**.
 4. Klikněte na **Connect** a rádiová síť se automaticky spustí.

@@ -76,7 +76,7 @@ Then follow [these steps in the ChirpStack guide](https://www.chirpstack.io/guid
 
 ## Useful Links and Guides
 
-[Configuring the HARDWARIO LoRa Kit with AT Commands](https://docs.hardwario.com/tower/radio-communication/lora-at-commands/)
+[Configuring the HARDWARIO LoRa Kit with AT Commands](https://docs.hardwario.com/tower/previous-generation/#lora)
 
 [HARDWARIO LoRa Tester with LCD & GPS](https://www.hackster.io/160709/lora-tester-with-lcd-gps-open-configurable-low-power-4a5b61); you'll find more information in our store as well.
 
