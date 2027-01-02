@@ -12,7 +12,7 @@ import Image from '@theme/IdealImage';
 
 ### Experiment Description
 
-We will use the HARDWARIO TOWER kit to build an indoor air quality monitor. It will measure the concentration of carbon dioxide (CO2) and volatile organic compounds (VOC), the temperature and the relative humidity. It will communicate wirelessly with the computer through the Radio Dongle plugged into a USB port. We will display the measured data in the HARDWARIO Playground app, more precisely on the dashboard of the Node-RED environment built into it.
+We will use the HARDWARIO TOWER kit to build an indoor air quality monitor. It will measure the concentration of carbon dioxide (CO2) and volatile organic compounds (VOC), the temperature and the relative humidity. It will communicate wirelessly with the computer through the Radio Dongle plugged into a USB port. We will display the measured data in the TOWER Playground app, more precisely on the dashboard of the Node-RED environment built into it.
 
 In this experiment, we will learn:
 
@@ -26,10 +26,9 @@ In this experiment, we will learn:
 
 
 1. Building the monitoring unit
-2. Installing the Playground app
-3. Connecting the unit to Playground
-4. Setting up the monitoring functions and data display
-5. Measuring temperature, humidity, CO2 and VOC
+2. Connecting the unit to TOWER Playground
+3. Setting up the monitoring functions and data display
+4. Measuring temperature, humidity, CO2 and VOC
 
 **Building the monitoring unit**
 
@@ -51,38 +50,48 @@ In this experiment, we will learn:
 
 Assemble the unit following the [video tutorial](https://www.youtube.com/watch?v=jGxjl5v7kqE).
 
-**Installing the Playground app**
+### Connecting the Unit to TOWER Playground
 
-[Download the HARDWARIO Playground app](https://github.com/hardwario/tower-legacy/releases/latest) and install it on your computer.
+The app has to be installed, and the Radio Dongle and the Core Module need their firmware. Both are done before the lesson, see [Before the lesson](L105-introduction.md#before-the-lesson).
 
-### Connecting the Unit to the Playground
-
-* On the **Firmware** tab, upload the `twr-radio-air-quality-monitor` firmware to the Core Module ([guide](https://docs.hardwario.com/tower/desktop-programming/firmware-flashing/))
 * Plug the **Radio Dongle** into a USB port on the computer
-* Open the Playground app and go to the **Devices** tab
-* Select your Radio Dongle from the list of USB devices and click **Connect**
-* Click **Start pairing**
-* Insert the batteries into the unit. Once paired, the unit appears as `air-quality-monitor:0`.
+* Open TOWER Playground and wait until the menu says **Gateway online** at the bottom
+* Insert the batteries into the unit, if they are not in it yet. The display turns on
+* Open **Nodes** and click **Pair a node**
+* Hold the right button of the LCD Module until a menu opens on the display. The **Pair** item is selected in it: hold the right button once more to confirm. The display says **pairing** and, once the unit is paired, **paired**.
+* Name the unit and open **Dashboard**. Its card shows the measured values, the CO2 concentration about a minute after the start.
 
 **Setting up the monitoring functions and data display**
 
-* Switch to the **Functions** tab
-* Import this flow:
+* Open **Flows**
+* In the menu of the editor (top right), choose **Import**, paste this flow and confirm with **Import**:
 
 ```json
-[{"id":"2c41a2bd.aa36ae","type":"tab","label":"IAQ Monitor","disabled":false,"info":""},{"id":"8203aaee.220c58","type":"mqtt in","z":"2c41a2bd.aa36ae","name":"","topic":"node/air-quality-monitor:0/battery/-/voltage","qos":"2","datatype":"auto","broker":"67fc6ccd.e460d4","nl":false,"rap":false,"inputs":0,"x":330,"y":80,"wires":[["c2882634.6eba68"]]},{"id":"302aef24.2e89a","type":"mqtt in","z":"2c41a2bd.aa36ae","name":"","topic":"node/air-quality-monitor:0/co2-meter/-/concentration","qos":"2","datatype":"auto","broker":"67fc6ccd.e460d4","nl":false,"rap":false,"inputs":0,"x":390,"y":180,"wires":[["4d2b292b.1832b8"]]},{"id":"c20126e0.8e7338","type":"mqtt in","z":"2c41a2bd.aa36ae","name":"","topic":"node/air-quality-monitor:0/thermometer/0:1/temperature","qos":"2","datatype":"auto","broker":"67fc6ccd.e460d4","nl":false,"rap":false,"inputs":0,"x":410,"y":280,"wires":[["38569570.b364ca"]]},{"id":"1a91cdd2.5a6892","type":"mqtt in","z":"2c41a2bd.aa36ae","name":"","topic":"node/air-quality-monitor:0/hygrometer/0:4/relative-humidity","qos":"2","datatype":"auto","broker":"67fc6ccd.e460d4","nl":false,"rap":false,"inputs":0,"x":320,"y":360,"wires":[["52201a4f.691954"]]},{"id":"c2882634.6eba68","type":"ui_gauge","z":"2c41a2bd.aa36ae","name":"","group":"57ff470b.93fdf8","order":6,"width":"3","height":"3","gtype":"gage","title":"Voltage","label":"V","format":"{{value}}","min":0,"max":10,"colors":["#00b500","#e6e600","#ca3838"],"seg1":"","seg2":"","x":710,"y":80,"wires":[]},{"id":"4d2b292b.1832b8","type":"ui_gauge","z":"2c41a2bd.aa36ae","name":"","group":"57ff470b.93fdf8","order":1,"width":"3","height":"3","gtype":"gage","title":"CO2 concentration","label":"ppm","format":"{{value}}","min":0,"max":"3000","colors":["#00b500","#e6e600","#ca3838"],"seg1":"","seg2":"","x":710,"y":180,"wires":[]},{"id":"38569570.b364ca","type":"ui_gauge","z":"2c41a2bd.aa36ae","name":"","group":"57ff470b.93fdf8","order":2,"width":"3","height":"3","gtype":"gage","title":"Temperature","label":"°C","format":"{{value}}","min":0,"max":"40","colors":["#00b500","#e6e600","#ca3838"],"seg1":"","seg2":"","x":710,"y":280,"wires":[]},{"id":"52201a4f.691954","type":"ui_gauge","z":"2c41a2bd.aa36ae","name":"","group":"57ff470b.93fdf8","order":3,"width":"3","height":"3","gtype":"gage","title":"Humidity","label":"%","format":"{{value}}","min":0,"max":"100","colors":["#00b500","#e6e600","#ca3838"],"seg1":"","seg2":"","x":720,"y":360,"wires":[]},{"id":"9d36bbee.e2cd08","type":"mqtt in","z":"2c41a2bd.aa36ae","name":"","topic":"node/air-quality-monitor:0/voc-lp-sensor/0:0/tvoc","qos":"2","datatype":"auto","broker":"46ddad92.b27704","nl":false,"rap":false,"inputs":0,"x":360,"y":480,"wires":[["58b50f2f.eedd3"]]},{"id":"58b50f2f.eedd3","type":"ui_gauge","z":"2c41a2bd.aa36ae","name":"","group":"57ff470b.93fdf8","order":0,"width":0,"height":0,"gtype":"gage","title":"TVOC","label":"units","format":"{{value}} ppb","min":0,"max":"200","colors":["#00b500","#e6e600","#ca3838"],"seg1":"","seg2":"","x":710,"y":480,"wires":[]},{"id":"67fc6ccd.e460d4","type":"mqtt-broker","broker":"127.0.0.1","port":"1883","clientid":"","usetls":false,"compatmode":true,"keepalive":"60","cleansession":true,"birthTopic":"","birthQos":"0","birthPayload":"","willTopic":"","willQos":"0","willPayload":""},{"id":"57ff470b.93fdf8","type":"ui_group","name":"Default","tab":"11207769.c31889","order":1,"disp":true,"width":"6","collapse":false},{"id":"46ddad92.b27704","type":"mqtt-broker","name":"","broker":"127.0.0.1","port":"1883","clientid":"","usetls":false,"compatmode":true,"keepalive":"60","cleansession":true,"birthTopic":"","birthQos":"0","birthPayload":"","closeTopic":"","closeQos":"0","closePayload":"","willTopic":"","willQos":"0","willPayload":""},{"id":"11207769.c31889","type":"ui_tab","name":"Home","icon":"dashboard"}]
+[{"id":"air","type":"tab","label":"Air quality","disabled":false,"info":"","env":[]},{"id":"air-group","type":"ui-group","name":"Air quality","page":"tower-page","width":"6","height":"1","order":2,"showTitle":true,"className":"","visible":"true","disabled":"false","groupType":"default"},{"id":"air-co2","type":"mqtt in","z":"air","name":"","topic":"tower/nodes/+/state/co2","qos":"1","datatype":"auto-detect","broker":"tower-broker","nl":false,"rap":true,"rh":0,"inputs":0,"x":180,"y":60,"wires":[["air-co2-gauge"]]},{"id":"air-co2-gauge","type":"ui-gauge","z":"air","name":"","group":"air-group","order":1,"value":"payload.value","valueType":"msg","width":"3","height":"3","gtype":"gauge-half","gstyle":"rounded","title":"CO₂","alwaysShowTitle":false,"floatingTitlePosition":"top-left","units":"ppm","icon":"","prefix":"","suffix":"","segments":[{"from":"0","color":"#0d74ce","text":"","textType":"value"}],"min":0,"max":3000,"sizeThickness":16,"sizeGap":4,"sizeKeyThickness":8,"styleRounded":true,"styleGlow":false,"className":"","x":490,"y":60,"wires":[[]]},{"id":"air-voc","type":"mqtt in","z":"air","name":"","topic":"tower/nodes/+/state/tvoc","qos":"1","datatype":"auto-detect","broker":"tower-broker","nl":false,"rap":true,"rh":0,"inputs":0,"x":180,"y":120,"wires":[["air-voc-gauge"]]},{"id":"air-voc-gauge","type":"ui-gauge","z":"air","name":"","group":"air-group","order":2,"value":"payload.value","valueType":"msg","width":"3","height":"3","gtype":"gauge-half","gstyle":"rounded","title":"TVOC","alwaysShowTitle":false,"floatingTitlePosition":"top-left","units":"ppb","icon":"","prefix":"","suffix":"","segments":[{"from":"0","color":"#0d74ce","text":"","textType":"value"}],"min":0,"max":1000,"sizeThickness":16,"sizeGap":4,"sizeKeyThickness":8,"styleRounded":true,"styleGlow":false,"className":"","x":490,"y":120,"wires":[[]]},{"id":"air-t","type":"mqtt in","z":"air","name":"","topic":"tower/nodes/+/state/temperature/system","qos":"1","datatype":"auto-detect","broker":"tower-broker","nl":false,"rap":true,"rh":0,"inputs":0,"x":180,"y":180,"wires":[["air-t-gauge"]]},{"id":"air-t-gauge","type":"ui-gauge","z":"air","name":"","group":"air-group","order":3,"value":"payload.value","valueType":"msg","width":"3","height":"3","gtype":"gauge-half","gstyle":"rounded","title":"Temperature","alwaysShowTitle":false,"floatingTitlePosition":"top-left","units":"°C","icon":"","prefix":"","suffix":"","segments":[{"from":"0","color":"#0d74ce","text":"","textType":"value"}],"min":0,"max":40,"sizeThickness":16,"sizeGap":4,"sizeKeyThickness":8,"styleRounded":true,"styleGlow":false,"className":"","x":490,"y":180,"wires":[[]]},{"id":"air-h","type":"mqtt in","z":"air","name":"","topic":"tower/nodes/+/state/humidity","qos":"1","datatype":"auto-detect","broker":"tower-broker","nl":false,"rap":true,"rh":0,"inputs":0,"x":180,"y":240,"wires":[["air-h-gauge"]]},{"id":"air-h-gauge","type":"ui-gauge","z":"air","name":"","group":"air-group","order":4,"value":"payload.value","valueType":"msg","width":"3","height":"3","gtype":"gauge-half","gstyle":"rounded","title":"Humidity","alwaysShowTitle":false,"floatingTitlePosition":"top-left","units":"%","icon":"","prefix":"","suffix":"","segments":[{"from":"0","color":"#0d74ce","text":"","textType":"value"}],"min":0,"max":100,"sizeThickness":16,"sizeGap":4,"sizeKeyThickness":8,"styleRounded":true,"styleGlow":false,"className":"","x":490,"y":240,"wires":[[]]}]
 ```
 
-
 * Click **Deploy** to apply the changes
-* Switch to the **Messages** tab. If everything went well, you will see incoming messages from the unit.
-* Switch to the **Dashboard** tab. If everything went well, you will see gauges with the current temperature, humidity, CO2 and VOC readings.
+
+<div class="container">
+  <div class="row">
+    <Image img={require('./air-quality-flow.webp')} alt="The flow Air quality in Node-RED: the topics of CO₂, TVOC, temperature and humidity, each connected to a gauge"/>
+  </div>
+</div>
+
+* Above the editor, switch to **Dashboard**. You will see gauges with the current temperature, humidity, CO2 and VOC readings.
+
+<div class="container">
+  <div class="row">
+    <Image img={require('./air-quality-dashboard.webp')} alt="The dashboard with four gauges: CO₂ 912 ppm, TVOC 74 ppb, temperature 24.31 °C and humidity 45.2%"/>
+  </div>
+</div>
 
 *Note:*
-1. *To make the unit send data sooner, breathe on it.*
-2. *The unit measures the temperature and humidity every 2 seconds, VOC every 5 seconds and CO2 every minute.*
-3. *The unit sends the data every 15 minutes.*
-4. *If, since the last transmission, the temperature changes by at least 0.2 °C, the relative humidity by at least 5%, CO2 by at least 50 ppm or TVOC by at least 5 ppb, the unit sends the data immediately.*
+1. *To see new values sooner, breathe on the unit.*
+2. *The unit measures the temperature, humidity and VOC every minute and CO2 every 5 minutes.*
+3. *The unit sends the data every 15 minutes at the latest.*
+4. *If, since the last transmission, the temperature changes by at least 0.5 °C, the relative humidity by at least 2%, CO2 by at least 50 ppm or TVOC by at least 50 ppb, the unit sends the new value right after measuring it.*
+5. *The VOC sensor takes the cleanest air of the past hours as zero, so the value says how much worse the air is now.*
 
 ### Measuring temperature, humidity, CO2 and VOC
 
@@ -109,7 +118,7 @@ Experiment 1 can be followed by connecting the monitor to Google Sheets. The dat
 
 In this experiment, we will learn:
 
-* how to connect Google Sheets to the Playground app
+* how to connect Google Sheets to the TOWER Playground app
 * how to create clear charts that show how the measured values depend on the class timetable and the number of students in the classroom
 
 ### Experiment Steps
@@ -138,29 +147,25 @@ function doPost(e) {
 * Under **Execute as**, select **Me**. Under **Who has access**, select the option that lets anyone use the app without signing in. Then click **Deploy**.
 * Authorize the project's access to your Google account. If a warning says that the app isn't verified, select **Advanced** and then **Go to `<your project name>` (unsafe)**, and allow the access.
 * Copy the **web app URL** that is displayed (**Ctrl + C**); you will need it later. Then close the dialog.
-* In the **Playground** app, go to the **Functions** tab and import this **flow**.
+* In TOWER Playground, open **Flows** and import this **flow**:
 
 ```json
-[{"id":"1fa190de.6bf34f","type":"mqtt in","z":"2c41a2bd.aa36ae","name":"","topic":"node/air-quality-monitor:0/co2-meter/-/concentration","qos":"2","datatype":"auto","broker":"d0869e74.d39d3","x":230,"y":380,"wires":[["1058eb8d.695774"]]},{"id":"fdb48a87.f1bde8","type":"mqtt in","z":"2c41a2bd.aa36ae","name":"","topic":"node/air-quality-monitor:0/thermometer/0:1/temperature","qos":"2","datatype":"auto","broker":"d0869e74.d39d3","x":240,"y":420,"wires":[["d2a76868.4a1a88"]]},{"id":"ad8c529f.84e79","type":"mqtt in","z":"2c41a2bd.aa36ae","name":"","topic":"node/air-quality-monitor:0/hygrometer/0:4/relative-humidity","qos":"2","broker":"d0869e74.d39d3","x":250,"y":460,"wires":[["92c2dca0.e7b93"]]},{"id":"f011b140.62712","type":"mqtt in","z":"2c41a2bd.aa36ae","name":"","topic":"node/air-quality-monitor:0/voc-lp-sensor/0:0/tvoc","qos":"2","datatype":"auto","broker":"a1e2fc41.c77ce","x":210,"y":500,"wires":[["5d4d663a.f49858"]]},{"id":"f6f1904c.f411e","type":"function","z":"2c41a2bd.aa36ae","name":"Data Parser","func":"msg.payload = flow.get(\"co2\") + \";\" + flow.get(\"temp\") + \";\" +\n              flow.get(\"humidity\") + \";\" + flow.get(\"tvoc\");\nmsg.payload = { val: msg.payload,\n                type: 'rawData'};\n msg.headers = {'content-type':'application/x-www-form-urlencoded'};\nreturn msg;","outputs":1,"noerr":0,"x":790,"y":440,"wires":[["992d7e0f.3141e"]]},{"id":"1058eb8d.695774","type":"change","z":"2c41a2bd.aa36ae","name":"","rules":[{"t":"set","p":"co2","pt":"flow","to":"payload","tot":"msg"}],"action":"","property":"","from":"","to":"","reg":false,"x":530,"y":380,"wires":[["f6f1904c.f411e"]]},{"id":"d2a76868.4a1a88","type":"change","z":"2c41a2bd.aa36ae","name":"","rules":[{"t":"set","p":"temp","pt":"flow","to":"payload","tot":"msg"}],"action":"","property":"","from":"","to":"","reg":false,"x":530,"y":420,"wires":[["f6f1904c.f411e"]]},{"id":"92c2dca0.e7b93","type":"change","z":"2c41a2bd.aa36ae","name":"","rules":[{"t":"set","p":"humidity","pt":"flow","to":"payload","tot":"msg"}],"action":"","property":"","from":"","to":"","reg":false,"x":540,"y":460,"wires":[["f6f1904c.f411e"]]},{"id":"5d4d663a.f49858","type":"change","z":"2c41a2bd.aa36ae","name":"","rules":[{"t":"set","p":"tvoc","pt":"flow","to":"payload","tot":"msg"}],"action":"","property":"","from":"","to":"","reg":false,"x":530,"y":500,"wires":[["f6f1904c.f411e"]]},{"id":"2e286fc4.213ca","type":"inject","z":"2c41a2bd.aa36ae","name":"","topic":"","payload":"-1","payloadType":"num","repeat":"","crontab":"","once":true,"onceDelay":0.1,"x":130,"y":300,"wires":[["980aadd7.47307","2e69ab31.67fa74","a6a27021.dbb98","7dd059ea.b9bd08"]]},{"id":"980aadd7.47307","type":"change","z":"2c41a2bd.aa36ae","name":"","rules":[{"t":"set","p":"co2","pt":"flow","to":"payload","tot":"msg"}],"action":"","property":"","from":"","to":"","reg":false,"x":390,"y":200,"wires":[[]]},{"id":"2e69ab31.67fa74","type":"change","z":"2c41a2bd.aa36ae","name":"","rules":[{"t":"set","p":"temp","pt":"flow","to":"payload","tot":"msg"}],"action":"","property":"","from":"","to":"","reg":false,"x":390,"y":240,"wires":[[]]},{"id":"a6a27021.dbb98","type":"change","z":"2c41a2bd.aa36ae","name":"","rules":[{"t":"set","p":"humidity","pt":"flow","to":"payload","tot":"msg"}],"action":"","property":"","from":"","to":"","reg":false,"x":400,"y":280,"wires":[[]]},{"id":"7dd059ea.b9bd08","type":"change","z":"2c41a2bd.aa36ae","name":"","rules":[{"t":"set","p":"tvoc","pt":"flow","to":"payload","tot":"msg"}],"action":"","property":"","from":"","to":"","reg":false,"x":390,"y":320,"wires":[[]]},{"id":"992d7e0f.3141e","type":"http request","z":"2c41a2bd.aa36ae","name":"","method":"POST","ret":"txt","paytoqs":false,"url":"","tls":"","persist":false,"proxy":"","authType":"","x":910,"y":280,"wires":[[]]},{"id":"d0869e74.d39d3","type":"mqtt-broker","z":"","broker":"127.0.0.1","port":"1883","clientid":"","usetls":false,"compatmode":true,"keepalive":"60","cleansession":true,"birthTopic":"","birthQos":"0","birthPayload":"","willTopic":"","willQos":"0","willPayload":""},{"id":"a1e2fc41.c77ce","type":"mqtt-broker","z":"","name":"","broker":"127.0.0.1","port":"1883","clientid":"","usetls":false,"compatmode":true,"keepalive":"60","cleansession":true,"birthTopic":"","birthQos":"0","birthPayload":"","closeTopic":"","closeQos":"0","closePayload":"","willTopic":"","willQos":"0","willPayload":""}]
+[{"id":"sheets","type":"tab","label":"Google Sheets","disabled":false,"info":"","env":[]},{"id":"sheets-0","type":"mqtt in","z":"sheets","name":"","topic":"tower/nodes/+/state/co2","qos":"1","datatype":"auto-detect","broker":"tower-broker","nl":false,"rap":true,"rh":0,"inputs":0,"x":180,"y":60,"wires":[["sheets-keep"]]},{"id":"sheets-1","type":"mqtt in","z":"sheets","name":"","topic":"tower/nodes/+/state/temperature/system","qos":"1","datatype":"auto-detect","broker":"tower-broker","nl":false,"rap":true,"rh":0,"inputs":0,"x":180,"y":120,"wires":[["sheets-keep"]]},{"id":"sheets-2","type":"mqtt in","z":"sheets","name":"","topic":"tower/nodes/+/state/humidity","qos":"1","datatype":"auto-detect","broker":"tower-broker","nl":false,"rap":true,"rh":0,"inputs":0,"x":180,"y":180,"wires":[["sheets-keep"]]},{"id":"sheets-3","type":"mqtt in","z":"sheets","name":"","topic":"tower/nodes/+/state/tvoc","qos":"1","datatype":"auto-detect","broker":"tower-broker","nl":false,"rap":true,"rh":0,"inputs":0,"x":180,"y":240,"wires":[["sheets-keep"]]},{"id":"sheets-keep","type":"function","z":"sheets","name":"last values","func":"// Keeps the last value of each quantity.\nflow.set(msg.topic.split(\"/state/\")[1], msg.payload.value);\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":470,"y":150,"wires":[["sheets-wait"]]},{"id":"sheets-wait","type":"trigger","z":"sheets","name":"2 s without news","op1":"","op2":"","op1type":"nul","op2type":"payl","duration":"2","extend":true,"overrideDelay":false,"units":"s","reset":"","bytopic":"all","topic":"topic","outputs":1,"x":660,"y":150,"wires":[["sheets-row"]]},{"id":"sheets-row","type":"function","z":"sheets","name":"Data Parser","func":"// One row of the spreadsheet: CO2;temperature;humidity;TVOC. -1: nothing measured yet.\nconst last = (name) => flow.get(name) ?? -1;\nmsg.payload = {\n    val: [last(\"co2\"), last(\"temperature/system\"), last(\"humidity\"), last(\"tvoc\")].join(\";\"),\n};\nmsg.headers = { \"content-type\": \"application/x-www-form-urlencoded\" };\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":850,"y":150,"wires":[["sheets-send"]]},{"id":"sheets-send","type":"http request","z":"sheets","name":"","method":"POST","ret":"txt","paytoqs":"ignore","url":"","tls":"","persist":false,"proxy":"","insecureHTTPParser":false,"authType":"","senderr":false,"headers":[],"x":1020,"y":150,"wires":[[]]}]
 ```
 
 <div class="container">
   <div class="row">
-    <Image img={require('./stem-experiment-image.png')} alt="Imported Node-RED flow: sensor topics set flow variables that the Data Parser joins and sends via http request"/>
+    <Image img={require('./google-sheets-flow.webp')} alt="The imported flow in Node-RED: four sensor topics lead to the block last values, then to Data Parser, which sends them with http request"/>
   </div>
 </div>
 
 
-* In the flow, double-click the **http request** node, paste your project URL into the **URL** field, append the following **snippet** to it and click **Done**
-* The upper part of the flow with the **-1 node** only sets default values in case some sensors have not sent any data yet.
-
-```text
-?val={{{payload}}}
-```
+* In the flow, double-click the **http request** block, paste your web app URL into the **URL** field and click **Done**
+* The **last values** block keeps the last value of each quantity. Two seconds after the last message, **Data Parser** makes one row for the spreadsheet out of them.
 
 <div class="container">
   <div class="row">
-    <Image img={require('./stem-experiment-code.png')} alt="Edit http request node dialog with method POST and the URL field for the Google script address"/>
+    <Image img={require('./google-sheets-url.webp')} alt="The settings of the http request block with the method POST and the address of the Google script in the URL field"/>
   </div>
 </div>
 

@@ -1,7 +1,7 @@
 ---
 slug: iot-indoor-air-quality-monitor
 title: 'L105: IoT monitor kvality vnitřního klimatu'
-description: "Lekce o kvalitě vnitřního klimatu: studenti sestaví monitor CO2, VOC, teploty a vlhkosti a data zobrazí v aplikaci Playground a v Tabulkách Google."
+description: "Lekce o kvalitě vnitřního klimatu: studenti sestaví monitor CO2, VOC, teploty a vlhkosti a data zobrazí v TOWER Playground a v Tabulkách Google."
 ---
 import Image from '@theme/IdealImage';
 
