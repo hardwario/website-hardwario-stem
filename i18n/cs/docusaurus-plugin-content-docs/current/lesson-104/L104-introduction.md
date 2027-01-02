@@ -15,11 +15,9 @@ Během lekce studenti sestaví a naprogramují senzor teploty a vlhkosti a namě
 * Počítač s nainstalovanými aplikacemi [TOWER Bridge](https://docs.hardwario.com/cs/tower/tower-bridge/installation/) a [TOWER Playground](https://docs.hardwario.com/cs/tower/tower-playground/installation/)
 * Projektor nebo větší monitor
 * [Sadu Bridge](https://www.hardwario.store/cs/tower/bridge-set) IoT stavebnice HARDWARIO TOWER
-* Radio Dongle, například ze [Sady Start](https://www.hardwario.store/cs/tower/start-set)
 
 ## Před lekcí {#before-the-lesson}
 
-Každý počítač připravte jednou, trvá to několik minut:
+Každý počítač připravte jednou: v aplikaci TOWER Playground otevřete **Flows** a klikněte na **Zapnout Flows**. Poprvé to trvá až minutu.
 
-1. Zasuňte Radio Dongle do počítače, v aplikaci TOWER Playground otevřete **Zařízení** a klikněte na **Nahrát bránu**. MQTT broker aplikace, který v lekci použijeme, běží spolu s bránou.
-2. Otevřete **Flows** a klikněte na **Zapnout Flows**. Poprvé to trvá až minutu.
+Aplikace píše, že čeká na Radio Dongle. Tahle lekce ho nepotřebuje: Bridge Module je připojený kabelem.
