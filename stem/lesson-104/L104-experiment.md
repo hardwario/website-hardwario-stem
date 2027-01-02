@@ -66,7 +66,7 @@ Insert the Humidity Tag into the bottom right corner of the Bridge Module. Then 
 
 ##### Installing the Playground app
 
-Download the [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases) app and install it on your computer.
+Download the [HARDWARIO Playground](https://github.com/hardwario/tower-legacy/releases/latest) app and install it on your computer.
 
 #### Connecting the Units to the Playground
 

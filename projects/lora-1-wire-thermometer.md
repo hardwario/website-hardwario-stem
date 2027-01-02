@@ -21,7 +21,7 @@ To receive the data, you can use The Things Network, a community network.
 
 ## Firmware Upload
 
-### Step 1: Download the latest [**HARDWARIO Playground**](https://github.com/hardwario/hardwario-playground/releases/latest)
+### Step 1: Download the latest [**HARDWARIO Playground**](https://github.com/hardwario/tower-legacy/releases/latest)
 
 ### Step 2: Connect the Core Module to your computer
 
@@ -46,7 +46,7 @@ The thermometer sends a LoRa packet:
 
 ## Reading the Data
 
-The data is encoded in the LoRa message, and you get the values back by extracting the right bits. The Python script `decode.py` in the [firmware repository](https://github.com/hardwario/twr-lora-1wire-thermometer) does this for you.
+The data is encoded in the LoRa message, and you get the values back by extracting the right bits. The Python script `decode.py` in the [firmware repository](https://github.com/hardwario/tower-legacy/tree/main/applications/twr-lora-1wire-thermometer) does this for you.
 
 Pass the received HEX string to `decode.py` as a parameter:
 

@@ -80,7 +80,7 @@ V experimentu budeme LED pásek ovládat tlačítkem a podle naměřené teploty
 
 
 ## Připojení jednotek do Playgroundu  
-*(Pokud aplikaci ještě nemáte, [stáhněte](https://github.com/hardwario/hardwario-playground/releases) si ji a nainstalujte.)*
+*(Pokud aplikaci ještě nemáte, [stáhněte](https://github.com/hardwario/tower-legacy/releases/latest) si ji a nainstalujte.)*
 
 1. Zasuňte do USB portu svého počítače **Radio Dongle**
 2. Otevřete aplikaci **Playground** a přejděte na záložku **Devices**

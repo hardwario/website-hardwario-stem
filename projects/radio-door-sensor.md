@@ -58,7 +58,7 @@ You can also connect the Radio Dongle to a Raspberry Pi or another single-board 
 
 ## Download HARDWARIO Playground
 
-Download the latest [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases/latest) for your operating system and run it.
+Download the latest [HARDWARIO Playground](https://github.com/hardwario/tower-legacy/releases/latest) for your operating system and run it.
 
 
 <div class="container">

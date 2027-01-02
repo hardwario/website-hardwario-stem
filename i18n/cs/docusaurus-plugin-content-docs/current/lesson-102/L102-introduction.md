@@ -10,7 +10,7 @@ Cílem lekce **IoT stavebnice HARDWARIO TOWER** je během jedné vyučovací hod
 
 ## Co budete v rámci lekce potřebovat?
 
-* Počítač s nainstalovanou aplikací [HARDWARIO Playground](https://github.com/hardwario/hardwario-playground/releases)
+* Počítač s nainstalovanou aplikací [HARDWARIO Playground](https://github.com/hardwario/tower-legacy/releases/latest)
 * Projektor nebo větší monitor
 * [Sadu Start](https://www.hardwario.store/cs/tower/start-set) IoT stavebnice HARDWARIO TOWER
 * Volitelně [další sady](https://www.hardwario.store/cs/tower) IoT stavebnice HARDWARIO TOWER

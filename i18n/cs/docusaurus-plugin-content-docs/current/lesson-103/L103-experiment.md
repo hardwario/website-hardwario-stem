@@ -40,7 +40,7 @@ Postavte si jednotku podle [videonávodu](https://www.youtube.com/watch?v=OCPPKX
 
 ### Připojení jednotek do Playgroundu
 
-(Pokud aplikaci ještě nemáte v počítači, [stáhněte](https://github.com/hardwario/hardwario-playground/releases) si ji a nainstalujte.)
+(Pokud aplikaci ještě nemáte v počítači, [stáhněte](https://github.com/hardwario/tower-legacy/releases/latest) si ji a nainstalujte.)
 
 * Zasuňte **Radio Dongle** do USB portu počítače
 * Otevřete aplikaci Playground a přejděte na záložku **Devices**

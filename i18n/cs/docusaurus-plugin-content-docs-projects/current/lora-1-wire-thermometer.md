@@ -21,7 +21,7 @@ K příjmu dat můžete použít komunitní síť The Things Network.
 
 ## Nahrání firmwaru
 
-### Krok 1: Stáhněte si nejnovější verzi [**HARDWARIO Playground**](https://github.com/hardwario/hardwario-playground/releases/latest)
+### Krok 1: Stáhněte si nejnovější verzi [**HARDWARIO Playground**](https://github.com/hardwario/tower-legacy/releases/latest)
 
 ### Krok 2: Připojte modul Core Module k počítači
 
@@ -46,7 +46,7 @@ Teploměr odešle paket LoRa v těchto případech:
 
 ## Čtení dat
 
-Data jsou zakódovaná ve zprávě LoRa. Hodnoty z ní získáte, když vyberete správné bity. Udělá to za vás pythonový skript `decode.py` v [repozitáři firmwaru](https://github.com/hardwario/twr-lora-1wire-thermometer).
+Data jsou zakódovaná ve zprávě LoRa. Hodnoty z ní získáte, když vyberete správné bity. Udělá to za vás pythonový skript `decode.py` v [repozitáři firmwaru](https://github.com/hardwario/tower-legacy/tree/main/applications/twr-lora-1wire-thermometer).
 
 Přijatý řetězec HEX předejte skriptu `decode.py` jako parametr:
 

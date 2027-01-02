@@ -46,7 +46,7 @@ When you insert the batteries, the red LED on the Core Module lights up for 2 se
 
 In this step, you'll run the **Playground** app. It manages the Radio Dongle and the push button and connects everything through **Node-RED**.
 
-### Step 1: Download and run the latest [**HARDWARIO Playground**](https://github.com/hardwario/hardwario-playground/releases/latest)
+### Step 1: Download and run the latest [**HARDWARIO Playground**](https://github.com/hardwario/tower-legacy/releases/latest)
 
 
 <div class="container">
