@@ -45,7 +45,7 @@ Students try out more projects on the lesson topic or look for ideas using the I
   >
     <div style={{ display: 'flex', alignItems: 'center' }}>
       <Image img={require('./stem-soil-sensor.avif')} alt="Soil moisture sensor in a potted flowering plant"
-      style={{ width: '40px', height: '40px', marginRight: '12px' }}
+      style={{ width: '40px', height: '40px', marginRight: '12px', objectFit: 'cover' }}
       />
       <div>
         <strong>Measure Soil Moisture with HARDWARIO IoT Kit</strong>
@@ -88,7 +88,7 @@ Students try out more projects on the lesson topic or look for ideas using the I
   >
     <div style={{ display: 'flex', alignItems: 'center' }}>
       <Image img={require('./stem-soil-sensor-arduino.avif')} alt="Soil sensor in a potted plant next to ESP32, Arduino Uno, and ESP8266 boards"
-      style={{ width: '40px', height: '40px', marginRight: '12px' }}
+      style={{ width: '40px', height: '40px', marginRight: '12px', objectFit: 'cover' }}
       />
       <div>
         <strong>Soil Sensor with Arduino / ESP8266 / ESP32</strong>
@@ -130,7 +130,7 @@ Students try out more projects on the lesson topic or look for ideas using the I
   >
     <div style={{ display: 'flex', alignItems: 'center' }}>
       <Image img={require('./stem-soil-humidity-monitoring.avif')} alt="Soil sensor probe inserted in a flower bed among marigold plants"
-      style={{ width: '40px', height: '40px', marginRight: '12px', borderRadius: '8px' }}
+      style={{ width: '40px', height: '40px', marginRight: '12px', borderRadius: '8px', objectFit: 'cover' }}
       />
       <div>
         <strong>Soil humidity monitoring using LoRaWAN and HARDWARIO</strong>
