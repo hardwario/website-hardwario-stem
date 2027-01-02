@@ -1,7 +1,7 @@
 ---
 slug: iot-temperature-and-humidity-monitor-experiment
 title: Experiment
-description: "Experiment k lekci L104: studenti zasunou Humidity Tag do modulu Bridge Module, připojí ho přes USB a teplotu a vlhkost zobrazí v grafech v Node-RED."
+description: "Experiment k lekci L104: studenti zasunou Humidity Tag do modulu Bridge Module, připojí ho přes USB, přečtou v TOWER Bridge a hodnoty zobrazí v Node-RED."
 title_meta: "Experiment (L104: IoT teploměr a vlhkoměr)"
 ---
 import Image from '@theme/IdealImage';
@@ -14,18 +14,18 @@ import Image from '@theme/IdealImage';
 
 Ze stavebnice HARDWARIO TOWER si postavíme senzor teploty a relativní vlhkosti. 
 
-Senzor bude s počítačem komunikovat přes Bridge Module připojený do USB portu. Teplotu a vlhkost bude měřit Humidity Tag zasunutý do Bridge Module. Naměřená data zobrazíme v aplikaci HARDWARIO Playground, přesněji na dashboardu prostředí Node-RED, které je v ní vestavěné. 
+Senzor bude s počítačem komunikovat přes Bridge Module připojený do USB portu. Teplotu a vlhkost bude měřit Humidity Tag zasunutý do Bridge Module. Aplikace TOWER Bridge je z něj přečte a pošle jako zprávy MQTT do aplikace TOWER Playground. V ní je zobrazíme na dashboardu vestavěného prostředí Node-RED. 
 
 V rámci experimentu pochopíme:
 
-* jak se v aplikaci Playground pracuje se zprávami MQTT
+* jak jedna aplikace posílá zprávy MQTT druhé
 * jak se v prostředí Node-RED nastavuje dashboard
 
 ### Kroky experimentu
 
 1. Seznámení s moduly Bridge Module a Humidity Tag, postavení senzoru
-2. Instalace aplikace Playground
-3. Připojení senzoru k Playgroundu a zachycení zpráv
+2. Čtení senzoru v aplikaci TOWER Bridge
+3. Odesílání naměřených hodnot do TOWER Playground
 4. Vytvoření flow a nastavení dashboardu
 
 #### Seznámení s moduly Bridge Module a Humidity Tag, postavení senzoru
@@ -64,55 +64,55 @@ Humidity Tag zasuňte do pravého dolního rohu Bridge Module. Bridge Module pak
 </div>
 *Sestava: Bridge Module a Humidity Tag*
 
-##### Instalace aplikace Playground
+#### Čtení senzoru v aplikaci TOWER Bridge
 
-Stáhněte si aplikaci [HARDWARIO Playground](https://github.com/hardwario/tower-legacy/releases/latest) a nainstalujte ji do počítače.
-
-#### Připojení jednotek do Playgroundu
-
-* Připojte Bridge Module do USB portu počítače
-* Otevřete aplikaci Playground a přejděte na záložku **Bridge**
-* Klikněte na **Enable Bridge**
-* **Update interval** nechte na hodnotě 5 (sekund)
-* Zobrazí se tabulka s naměřenými daty
+* Otevřete aplikaci TOWER Bridge. Bridge Module a Humidity Tag najde během několika sekund
+* Na stránce **Přehled** uvidíte teplotu a vlhkost, každou s grafem
+* Vpravo nahoře nastavte **Interval** na 5 s
 
 <div class="container">
   <div class="row">
-    <Image img={require('./bridge-playground.webp')} alt="Záložka Bridge v Playgroundu se zapnutým bridge a tabulkou naměřených hodnot vlhkosti a teploty"/>
+    <Image img={require('./tower-bridge.webp')} alt="Přehled v aplikaci TOWER Bridge s grafy teploty a vlhkosti z několika připojených modulů, vpravo nahoře interval"/>
   </div>
 </div>
+
+#### Odesílání naměřených hodnot do TOWER Playground
+
+* Otevřete TOWER Playground a počkejte, až bude v nabídce **Brána je online** (viz [Před lekcí](L104-introduction.md#before-the-lesson)). Obě aplikace nechte spuštěné
+* V aplikaci TOWER Bridge otevřete **Nastavení** a v části **MQTT** zapněte **Zapnout MQTT**
+* Do pole **Adresa brokeru** napište `127.0.0.1`, tedy adresu tohoto počítače. **Port** nechte na hodnotě 1883. Jméno ani heslo nejsou potřeba
+* Stav pod přepínačem řekne, že je aplikace připojená
+* V aplikaci TOWER Playground otevřete **Zprávy**. Uvidíte zprávy `tower/temperature/0` a `tower/humidity/0` s naměřenými hodnotami. Číslo na konci je kanál Bridge Module, na kterém je senzor; může to být i 1
 
 ##### Nastavení funkcí monitoringu a zobrazení dat
 
-* Přepněte se na záložku **Functions**
-* Zkopírujte do schránky tento flow:
+* V aplikaci TOWER Playground otevřete **Flows**
+* V nabídce editoru (vpravo nahoře) zvolte **Import**, vložte tento flow a potvrďte tlačítkem **Import**:
 
-```json 
-[{"id":"3abff9d8.b382f6","type":"mqtt in","z":"5e735a3a.6d0924","name":"","topic":"bridge/temperature","qos":"2","datatype":"auto","broker":"29fba84a.b2af58","x":150,"y":140,"wires":[["ae7df5a9.f87318","ba206b2d.1032f8"]]},{"id":"865a72d.1fca39","type":"mqtt in","z":"5e735a3a.6d0924","name":"","topic":"bridge/humidity","qos":"2","datatype":"auto","broker":"29fba84a.b2af58","x":140,"y":280,"wires":[["727425ab.1b3b8c","3f04c699.25eeea"]]},{"id":"43fed9b5.b16bc8","type":"debug","z":"5e735a3a.6d0924","name":"","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"false","statusVal":"","statusType":"auto","x":410,"y":60,"wires":[]},{"id":"598fe371.8d843c","type":"mqtt in","z":"5e735a3a.6d0924","name":"","topic":"#","qos":"2","datatype":"auto","broker":"29fba84a.b2af58","x":110,"y":60,"wires":[["43fed9b5.b16bc8"]]},{"id":"ae7df5a9.f87318","type":"ui_chart","z":"5e735a3a.6d0924","name":"Temperature","group":"2808e3ab.f0c00c","order":0,"width":"6","height":"6","label":"Temperature","chartType":"line","legend":"false","xformat":"HH:mm:ss","interpolate":"linear","nodata":"","dot":false,"ymin":"0","ymax":"50","removeOlder":1,"removeOlderPoints":"","removeOlderUnit":"3600","cutout":0,"useOneColor":false,"useUTC":false,"colors":["#1f77b4","#aec7e8","#ff7f0e","#2ca02c","#98df8a","#d62728","#ff9896","#9467bd","#c5b0d5"],"useOldStyle":false,"outputs":1,"x":410,"y":140,"wires":[[]]},{"id":"727425ab.1b3b8c","type":"ui_chart","z":"5e735a3a.6d0924","name":"Humidity","group":"2808e3ab.f0c00c","order":0,"width":0,"height":0,"label":"Humidity","chartType":"line","legend":"false","xformat":"HH:mm:ss","interpolate":"linear","nodata":"","dot":false,"ymin":"0","ymax":"100","removeOlder":1,"removeOlderPoints":"","removeOlderUnit":"3600","cutout":0,"useOneColor":false,"useUTC":false,"colors":["#1f77b4","#aec7e8","#ff7f0e","#2ca02c","#98df8a","#d62728","#ff9896","#9467bd","#c5b0d5"],"useOldStyle":false,"outputs":1,"x":400,"y":280,"wires":[[]]},{"id":"ba206b2d.1032f8","type":"ui_gauge","z":"5e735a3a.6d0924","name":"Temperature","group":"6815d7cb.7800e8","order":2,"width":0,"height":0,"gtype":"gage","title":"Temperature","label":"°C","format":"{{value}}","min":0,"max":"50","colors":["#00b500","#e6e600","#ca3838"],"seg1":"25","seg2":"30","x":410,"y":200,"wires":[]},{"id":"3f04c699.25eeea","type":"ui_gauge","z":"5e735a3a.6d0924","name":"Humidity","group":"6815d7cb.7800e8","order":2,"width":0,"height":0,"gtype":"gage","title":"Humidity","label":"%","format":"{{value}}","min":0,"max":"100","colors":["#00b500","#e6e600","#ca3838"],"seg1":"40","seg2":"60","x":400,"y":340,"wires":[]},{"id":"29fba84a.b2af58","type":"mqtt-broker","z":"","broker":"127.0.0.1","port":"1883","clientid":"","usetls":false,"compatmode":true,"keepalive":"60","cleansession":true,"birthTopic":"","birthQos":"0","birthPayload":"","willTopic":"","willQos":"0","willPayload":""},{"id":"2808e3ab.f0c00c","type":"ui_group","z":"","name":"Default","tab":"3e10db66.c8f514","order":1,"disp":true,"width":"6","collapse":false},{"id":"6815d7cb.7800e8","type":"ui_group","z":"","name":"Default","tab":"d96f0e09.23f3c","order":1,"disp":true,"width":"6","collapse":true},{"id":"3e10db66.c8f514","type":"ui_tab","z":"","name":"Charts","icon":"dashboard","disabled":false,"hidden":false},{"id":"d96f0e09.23f3c","type":"ui_tab","z":"","name":"Gauges","icon":"dashboard","disabled":false,"hidden":false}]
+```json
+[{"id":"thermo","type":"tab","label":"Monitor místnosti","disabled":false,"info":"","env":[]},{"id":"thermo-charts","type":"ui-group","name":"Grafy","page":"tower-page","width":"6","height":"1","order":2,"showTitle":true,"className":"","visible":"true","disabled":"false","groupType":"default"},{"id":"thermo-gauges","type":"ui-group","name":"Budíky","page":"tower-page","width":"6","height":"1","order":3,"showTitle":true,"className":"","visible":"true","disabled":"false","groupType":"default"},{"id":"thermo-t","type":"mqtt in","z":"thermo","name":"","topic":"tower/temperature/+","qos":"1","datatype":"auto-detect","broker":"tower-broker","nl":false,"rap":true,"rh":0,"inputs":0,"x":180,"y":80,"wires":[["thermo-t-chart","thermo-t-gauge"]]},{"id":"thermo-t-chart","type":"ui-chart","z":"thermo","name":"","group":"thermo-charts","label":"Teplota (°C)","order":1,"chartType":"line","category":"Teplota (°C)","categoryType":"str","xAxisLabel":"","xAxisProperty":"","xAxisPropertyType":"timestamp","xAxisType":"time","xAxisFormat":"","xAxisFormatType":"auto","xmin":"","xmax":"","yAxisLabel":"","yAxisProperty":"payload","yAxisPropertyType":"msg","ymin":"","ymax":"","bins":10,"action":"append","stackSeries":false,"pointShape":"circle","pointRadius":3,"showLegend":false,"removeOlder":"1","removeOlderUnit":"3600","removeOlderPoints":"","colors":["#d97706","#d97706","#16a34a","#dc2626","#7c3aed","#0891b2","#be185d","#65a30d","#57534e"],"textColor":["#666666"],"textColorDefault":true,"gridColor":["#e5e5e5"],"gridColorDefault":true,"width":"6","height":"6","className":"","interpolation":"linear","x":500,"y":60,"wires":[[]]},{"id":"thermo-t-gauge","type":"ui-gauge","z":"thermo","name":"","group":"thermo-gauges","order":1,"value":"payload","valueType":"msg","width":"3","height":"3","gtype":"gauge-half","gstyle":"rounded","title":"Teplota","alwaysShowTitle":false,"floatingTitlePosition":"top-left","units":"°C","icon":"","prefix":"","suffix":"","segments":[{"from":"0","color":"#d97706","text":"","textType":"value"}],"min":0,"max":50,"sizeThickness":16,"sizeGap":4,"sizeKeyThickness":8,"styleRounded":true,"styleGlow":false,"className":"","x":500,"y":120,"wires":[[]]},{"id":"thermo-h","type":"mqtt in","z":"thermo","name":"","topic":"tower/humidity/+","qos":"1","datatype":"auto-detect","broker":"tower-broker","nl":false,"rap":true,"rh":0,"inputs":0,"x":180,"y":200,"wires":[["thermo-h-chart","thermo-h-gauge"]]},{"id":"thermo-h-chart","type":"ui-chart","z":"thermo","name":"","group":"thermo-charts","label":"Vlhkost (%)","order":2,"chartType":"line","category":"Vlhkost (%)","categoryType":"str","xAxisLabel":"","xAxisProperty":"","xAxisPropertyType":"timestamp","xAxisType":"time","xAxisFormat":"","xAxisFormatType":"auto","xmin":"","xmax":"","yAxisLabel":"","yAxisProperty":"payload","yAxisPropertyType":"msg","ymin":"","ymax":"","bins":10,"action":"append","stackSeries":false,"pointShape":"circle","pointRadius":3,"showLegend":false,"removeOlder":"1","removeOlderUnit":"3600","removeOlderPoints":"","colors":["#0d74ce","#d97706","#16a34a","#dc2626","#7c3aed","#0891b2","#be185d","#65a30d","#57534e"],"textColor":["#666666"],"textColorDefault":true,"gridColor":["#e5e5e5"],"gridColorDefault":true,"width":"6","height":"6","className":"","interpolation":"linear","x":500,"y":180,"wires":[[]]},{"id":"thermo-h-gauge","type":"ui-gauge","z":"thermo","name":"","group":"thermo-gauges","order":2,"value":"payload","valueType":"msg","width":"3","height":"3","gtype":"gauge-half","gstyle":"rounded","title":"Vlhkost","alwaysShowTitle":false,"floatingTitlePosition":"top-left","units":"%","icon":"","prefix":"","suffix":"","segments":[{"from":"0","color":"#0d74ce","text":"","textType":"value"}],"min":0,"max":100,"sizeThickness":16,"sizeGap":4,"sizeKeyThickness":8,"styleRounded":true,"styleGlow":false,"className":"","x":500,"y":240,"wires":[[]]}]
 ```
 
-* V pravém horním rohu najdete hamburger menu a v něm položku **Import**
-<div class="container">
-  <div class="row">
-    <Image img={require('./playground-import.png')} alt="Otevřené hamburger menu v Node-RED se zvýrazněnou volbou Import"/>
-  </div>
-</div>
-
-* Do zobrazeného pole vložte zkopírovaný flow ze schránky a klikněte na **Import**
 * Změny potvrďte tlačítkem **Deploy**
-* Přepněte se na záložku **Dashboard**. Pokud vše proběhlo správně, uvidíte v nabídce dvě sekce, **Charts** a **Gauges**, s grafy a budíky teploty a vlhkosti. 
 
 <div class="container">
   <div class="row">
-    <Image img={require('./temperature-and-humidity-graph.avif')} alt="Sekce Charts na dashboardu se spojnicovými grafy teploty a vlhkosti v čase"/>
+    <Image img={require('./temperature-and-humidity-flow.webp')} alt="Flow Monitor místnosti v Node-RED: topicy teploty a vlhkosti, každý spojený s grafem a budíkem"/>
   </div>
 </div>
 
+* Nad editorem se přepněte na **Dashboard**. Uvidíte dvě sekce, **Grafy** a **Budíky**, s grafy a budíky teploty a vlhkosti
+
 <div class="container">
   <div class="row">
-    <Image img={require('./temperature-and-humidity-gauges.avif')} alt="Sekce Gauges na dashboardu s budíky teploty a vlhkosti a aktuálními hodnotami"/>
+    <Image img={require('./temperature-and-humidity-dashboard.webp')} alt="Dashboard s grafy teploty a vlhkosti vlevo a jejich budíky vpravo"/>
   </div>
-</div><br></br>
+</div>
+
+### Jak flow funguje
+
+* Fialový blok (**mqtt in**) přijímá zprávy s topicem, který je na něm napsaný. Znak plus zastupuje libovolný kanál Bridge Module.
+* Modré bloky (**chart** a **gauge**) ukazují přijaté číslo na dashboardu, jednou v čase a jednou jako aktuální hodnotu.
 
 *Pozn.:*  
-*Když na Humidity Tag dýchnete, uvidíte, jak se hodnoty teploty a vlhkosti v reálném čase mění.*
+*Když na Humidity Tag dýchnete, uvidíte, jak se hodnoty teploty a vlhkosti během několika sekund změní.*
