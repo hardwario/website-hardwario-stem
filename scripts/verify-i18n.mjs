@@ -68,6 +68,7 @@ function linkTargets(text, fileDir) {
  * differences are not drift and are folded away before comparing:
  * - the store's page in the locale (www.hardwario.store/cs/…),
  * - www.hardwario.com's page in the locale (/cs/…),
+ * - the documentation's page in the locale (docs.hardwario.com/cs/…),
  * - a Wikipedia article in the reader's language (the title is localized too, so any
  *   Wikipedia link stands for any other),
  * - this site's own pages with the locale prefix (/cs/projects/… is /projects/… in cs),
@@ -77,6 +78,7 @@ function sameTarget(url, locale) {
   let u = url
     .replace(new RegExp(`^(https://www\\.hardwario\\.store)/${locale}(?=[/?#]|$)`), '$1')
     .replace(new RegExp(`^(https://www\\.hardwario\\.com)/${locale}(?=[/?#]|$)`), '$1')
+    .replace(new RegExp(`^(https://docs\\.hardwario\\.com)/${locale}(?=[/?#]|$)`), '$1')
     .replace(new RegExp(`^/${locale}(?=/)`), '');
   if (/^https?:\/\/[a-z-]+\.(?:m\.)?wikipedia\.org\/wiki\//i.test(u)) return 'wikipedia';
   return u.replace(/\/(?=[?#]|$)/, '');
